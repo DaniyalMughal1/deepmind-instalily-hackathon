@@ -1,0 +1,443 @@
+{
+  "epidemic": {
+    "observables": [
+      "daily_cases",
+      "hospital_load"
+    ],
+    "bounds": {
+      "school_closure": [
+        0.0,
+        1.0
+      ],
+      "mask_mandate": [
+        0.0,
+        1.0
+      ],
+      "vaccination_rate": [
+        0.0,
+        0.003
+      ]
+    },
+    "controls": [
+      "school_closure",
+      "mask_mandate",
+      "vaccination_rate"
+    ],
+    "r": {
+      "mask_mandate": 0.0,
+      "school_closure": 0.0,
+      "vaccination_rate": 0.0
+    },
+    "p": {
+      "mask_mandate": 1.0,
+      "school_closure": 1.0,
+      "vaccination_rate": 0.003
+    },
+    "prior_class": "SLOW"
+  },
+  "market": {
+    "observables": [
+      "price",
+      "volume",
+      "depth"
+    ],
+    "bounds": {
+      "interest_rate": [
+        0.0,
+        0.1
+      ],
+      "transaction_tax": [
+        0.0,
+        0.05
+      ]
+    },
+    "controls": [
+      "interest_rate",
+      "transaction_tax"
+    ],
+    "r": {
+      "interest_rate": 0.0,
+      "transaction_tax": 0.0
+    },
+    "p": {
+      "interest_rate": 0.1,
+      "transaction_tax": 0.05
+    },
+    "prior_class": "MEDIUM"
+  },
+  "traffic": {
+    "observables": [
+      "flow_a",
+      "flow_b",
+      "speed_a",
+      "speed_b"
+    ],
+    "bounds": {
+      "signal_timing": [
+        0.1,
+        0.9
+      ],
+      "lane_closure": [
+        0.0,
+        0.75
+      ],
+      "toll": [
+        0.0,
+        5.0
+      ],
+      "ramp_metering": [
+        0.0,
+        1.0
+      ],
+      "freight_priority": [
+        0.0,
+        1.0
+      ],
+      "clearance_effort": [
+        0.0,
+        1.0
+      ]
+    },
+    "controls": [
+      "signal_timing",
+      "lane_closure",
+      "toll",
+      "ramp_metering",
+      "freight_priority",
+      "clearance_effort"
+    ],
+    "r": {
+      "clearance_effort": 1.0,
+      "freight_priority": 0.5,
+      "lane_closure": 0.0,
+      "ramp_metering": 0.0,
+      "signal_timing": 0.5,
+      "toll": 5.0
+    },
+    "p": {
+      "clearance_effort": 0.0,
+      "freight_priority": 1.0,
+      "lane_closure": 0.65,
+      "ramp_metering": 1.0,
+      "signal_timing": 0.15,
+      "toll": 0.0
+    },
+    "prior_class": "MEDIUM"
+  },
+  "power_grid": {
+    "observables": [
+      "load",
+      "frequency",
+      "renewable_share"
+    ],
+    "bounds": {
+      "price_signal": [
+        0.0,
+        2.0
+      ],
+      "reserve_dispatch": [
+        0.0,
+        150.0
+      ],
+      "charging_allowance": [
+        0.0,
+        1.0
+      ],
+      "interconnector": [
+        0.0,
+        1.0
+      ]
+    },
+    "controls": [
+      "price_signal",
+      "reserve_dispatch",
+      "charging_allowance",
+      "interconnector"
+    ],
+    "r": {
+      "charging_allowance": 1.0,
+      "interconnector": 1.0,
+      "price_signal": 1.5,
+      "reserve_dispatch": 0.0
+    },
+    "p": {
+      "charging_allowance": 0.0,
+      "interconnector": 0.2,
+      "price_signal": 0.0,
+      "reserve_dispatch": 150.0
+    },
+    "prior_class": "MEDIUM"
+  },
+  "supply_chain": {
+    "observables": [
+      "shipments",
+      "inventory_supplier",
+      "inventory_retail"
+    ],
+    "bounds": {
+      "order_quantity": [
+        0.0,
+        80.0
+      ],
+      "lead_time_buy": [
+        0.0,
+        1.0
+      ],
+      "product_mix": [
+        0.0,
+        1.0
+      ],
+      "production_effort": [
+        0.0,
+        1.5
+      ],
+      "receiving_effort": [
+        0.0,
+        1.5
+      ],
+      "maintenance": [
+        0.0,
+        1.0
+      ]
+    },
+    "controls": [
+      "order_quantity",
+      "lead_time_buy",
+      "product_mix",
+      "production_effort",
+      "receiving_effort",
+      "maintenance"
+    ],
+    "r": {
+      "lead_time_buy": 1.0,
+      "maintenance": 1.0,
+      "order_quantity": 0.0,
+      "product_mix": 0.5,
+      "production_effort": 1.0,
+      "receiving_effort": 1.5
+    },
+    "p": {
+      "lead_time_buy": 0.2,
+      "maintenance": 0.0,
+      "order_quantity": 80.0,
+      "product_mix": 0.8,
+      "production_effort": 1.5,
+      "receiving_effort": 0.35
+    },
+    "prior_class": "MEDIUM"
+  },
+  "wildlife": {
+    "observables": [
+      "prey_north",
+      "predator_north",
+      "prey_south",
+      "predator_south"
+    ],
+    "bounds": {
+      "hunting_quota": [
+        0.0,
+        8.0
+      ],
+      "habitat_protection": [
+        0.0,
+        1.0
+      ],
+      "corridor_access": [
+        0.0,
+        1.0
+      ]
+    },
+    "controls": [
+      "hunting_quota",
+      "habitat_protection",
+      "corridor_access"
+    ],
+    "r": {
+      "corridor_access": 0.0,
+      "habitat_protection": 1.0,
+      "hunting_quota": 0.0
+    },
+    "p": {
+      "corridor_access": 1.0,
+      "habitat_protection": 0.1,
+      "hunting_quota": 7.0
+    },
+    "prior_class": "SLOW"
+  },
+  "reservoir": {
+    "observables": [
+      "level",
+      "inflow",
+      "outflow",
+      "quality"
+    ],
+    "bounds": {
+      "release_rate": [
+        0.0,
+        12.0
+      ],
+      "irrigation_allocation": [
+        0.0,
+        8.0
+      ],
+      "withdrawal_depth": [
+        0.0,
+        1.0
+      ],
+      "aeration": [
+        0.0,
+        1.0
+      ]
+    },
+    "controls": [
+      "release_rate",
+      "irrigation_allocation",
+      "withdrawal_depth",
+      "aeration"
+    ],
+    "r": {
+      "aeration": 1.0,
+      "irrigation_allocation": 0.0,
+      "release_rate": 2.0,
+      "withdrawal_depth": 0.0
+    },
+    "p": {
+      "aeration": 0.0,
+      "irrigation_allocation": 8.0,
+      "release_rate": 12.0,
+      "withdrawal_depth": 1.0
+    },
+    "prior_class": "SLOW"
+  },
+  "ad_auction": {
+    "observables": [
+      "win_rate",
+      "spend",
+      "conversions"
+    ],
+    "bounds": {
+      "bid": [
+        0.0,
+        5.0
+      ],
+      "budget_cap": [
+        0.0,
+        100.0
+      ],
+      "targeting_breadth": [
+        0.1,
+        1.0
+      ]
+    },
+    "controls": [
+      "bid",
+      "budget_cap",
+      "targeting_breadth"
+    ],
+    "r": {
+      "bid": 1.5,
+      "budget_cap": 20.0,
+      "targeting_breadth": 0.55
+    },
+    "p": {
+      "bid": 5.0,
+      "budget_cap": 100.0,
+      "targeting_breadth": 0.775
+    },
+    "prior_class": "MEDIUM"
+  },
+  "social_contagion": {
+    "observables": [
+      "adopters_a",
+      "adopters_b"
+    ],
+    "bounds": {
+      "seeding": [
+        0.0,
+        10.0
+      ],
+      "incentive": [
+        0.0,
+        2.0
+      ],
+      "bridge_outreach": [
+        0.0,
+        1.0
+      ]
+    },
+    "controls": [
+      "seeding",
+      "incentive",
+      "bridge_outreach"
+    ],
+    "r": {
+      "bridge_outreach": 0.0,
+      "incentive": 0.0,
+      "seeding": 0.0
+    },
+    "p": {
+      "bridge_outreach": 0.6,
+      "incentive": 2.0,
+      "seeding": 9.0
+    },
+    "prior_class": "SLOW"
+  },
+  "hospital_queue": {
+    "observables": [
+      "wait_time",
+      "queue",
+      "discharges"
+    ],
+    "bounds": {
+      "staffing": [
+        1.0,
+        20.0
+      ],
+      "elective_scheduling": [
+        0.0,
+        20.0
+      ],
+      "diagnostic_allocation": [
+        0.1,
+        0.8
+      ],
+      "urgent_priority": [
+        0.0,
+        1.0
+      ],
+      "overtime": [
+        0.0,
+        1.0
+      ],
+      "followup_capacity": [
+        0.0,
+        1.0
+      ]
+    },
+    "controls": [
+      "staffing",
+      "elective_scheduling",
+      "diagnostic_allocation",
+      "urgent_priority",
+      "overtime",
+      "followup_capacity"
+    ],
+    "r": {
+      "diagnostic_allocation": 0.4,
+      "elective_scheduling": 0.0,
+      "followup_capacity": 1.0,
+      "overtime": 0.0,
+      "staffing": 20.0,
+      "urgent_priority": 0.6
+    },
+    "p": {
+      "diagnostic_allocation": 0.75,
+      "elective_scheduling": 20.0,
+      "followup_capacity": 0.0,
+      "overtime": 1.0,
+      "staffing": 5.0,
+      "urgent_priority": 1.0
+    },
+    "prior_class": "MEDIUM"
+  }
+}

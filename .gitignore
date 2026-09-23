@@ -1,0 +1,12 @@
+# secrets never live in the repo
+*.env
+.env*
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+# transient
+data/locks/
+build/_harness_tmp/
