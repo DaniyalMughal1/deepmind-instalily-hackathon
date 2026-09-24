@@ -69,6 +69,7 @@ def main():
     s.add_argument("--system", required=True)
     s.add_argument("--score", type=float, required=True)
     s.add_argument("--ok", action="store_true", help="scored as expected (primary tier clearly ran)")
+    s.add_argument("--receipt", default=None, help="portal receipt number")
     sub.add_parser("status")
     args = ap.parse_args()
 
@@ -78,7 +79,8 @@ def main():
     elif args.cmd == "scored":
         b = built(args.zip)
         append({"event": "scored", "zip": args.zip, "phase": b["phase"], "system": args.system,
-                "folder_sha": b["folders"][args.system], "score": args.score, "ok": args.ok})
+                "folder_sha": b["folders"][args.system], "score": args.score, "ok": args.ok,
+                **({"receipt": args.receipt} if args.receipt else {})})
     else:
         today = datetime.now(TORONTO).date().isoformat()
         print("slots used today:", slots_used(today) or "none")
