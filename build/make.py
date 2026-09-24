@@ -7,7 +7,8 @@ Checks before writing anything:
   * folder names are exact system IDs, each with predict.py at its top
   * no junk (__MACOSX, .DS_Store, __pycache__, *.pyc, dotfiles, symlinks) and no secrets
   * size limits (30 MiB zipped / 300 MiB expanded; we warn at 20 / 50)
-  * a free slot today (Toronto) for EVERY included system (acceptance is all-or-nothing)
+  * a free slot on the upload day (Toronto; today, or --for-date when pre-building) for EVERY included system
+    (acceptance is all-or-nothing)
   * final phase: every folder hash must already have scored as expected in public AND be the best-known
     public folder for its system (models/best_known.json), unless --allow-non-best is passed
 """
@@ -109,17 +110,21 @@ def main():
     ap.add_argument("--note", default="")
     ap.add_argument("--force-slots", action="store_true", help="skip the slot check (not recommended)")
     ap.add_argument("--allow-non-best", action="store_true", help="final: allow a public-ok folder that is not best-known")
+    ap.add_argument("--for-date", help="Toronto upload date YYYY-MM-DD when pre-building (slot check runs for that day)")
     args = ap.parse_args()
 
     folders = gather(args)
     hashes = {s: folder_sha(files) for s, files in folders.items()}
     now = datetime.now(TORONTO)
 
+    upload_day = args.for_date or now.date().isoformat()
+    if upload_day < now.date().isoformat():
+        raise SystemExit(f"REFUSED: --for-date {upload_day} is in the past")
     if not args.force_slots:
-        used = ledger.slots_used(now.date().isoformat())
+        used = ledger.slots_used(upload_day)
         full = [s for s in folders if used.get(s, 0) >= 3]
         if full:
-            raise SystemExit(f"REFUSED: no slot left today for {full}; the whole ZIP would be declined")
+            raise SystemExit(f"REFUSED: no slot left on {upload_day} for {full}; the whole ZIP would be declined")
     if args.phase == "final":
         ok = ledger.public_ok_hashes()
         bad = [s for s, h in hashes.items() if h not in ok.get(s, set())]
@@ -139,7 +144,7 @@ def main():
     ledger.append({
         "event": "built", "zip": name, "zip_sha": zip_sha, "phase": args.phase,
         "folders": hashes, "persistence": args.persistence, "source": args.source,
-        "note": args.note,
+        "note": args.note, "for_date": upload_day,
     })
     print(f"built {out.relative_to(ROOT)}  ({len(blob)} bytes, {len(folders)} systems)")
     for s in sorted(hashes):

@@ -28,12 +28,13 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import l2v1 as V  # noqa: E402
+from best_known import REPLACE_MARGIN  # noqa: E402
 from kitmeta import ROOT, SYSTEMS, load  # noqa: E402
 from recipes import FixedRecipe, L2Recipe, PersistenceRecipe, exported_spec, step_scores, system_data  # noqa: E402
 
 BLOCK = 50
 NI_MARGIN = 0.01
-T_PUBLIC = 0.005
+T_PUBLIC = REPLACE_MARGIN      # single source: src/best_known.py
 CATEGORY = {"twin_head": "sustained", "interior_hold": "sustained", "r_anchor": "sustained",
             "recovery_ladder": "recovery", "oat_block": "composition", "aprbs": "composition"}
 

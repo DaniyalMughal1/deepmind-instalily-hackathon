@@ -1,12 +1,16 @@
 """Run one submission folder the way the scorer would (executed by harness.py).
 
 Invoked in a fresh Python 3.12 process with the pinned scoring dependencies:
-  python _runner.py <folder> <system> <kit_meta.json> <n_episodes> <seed> [static_dir]
-Prints one JSON line with timing, failures and per-case results.
+  python _runner.py <folder> <system> <kit_meta.json> <n_episodes> <seed> [static_dir] [--expect-primary]
+Prints one JSON line with timing, peak memory, failures and per-case results.
+Tier check: when predict.py exposes forecast() and its loaded _MODEL, every case is classified as "primary" (output
+identical to forecast() on the same inputs), "fallback" (identical to held persistence) or "other". With
+--expect-primary, any non-primary synthetic or census-initial episode is a failure (no silent fallback).
 """
 import importlib.util
 import json
 import math
+import resource
 import sys
 import time
 import traceback
@@ -69,9 +73,33 @@ def check(result, initial, n):
     return None
 
 
+def tier(module, result, initial, sched):
+    model = getattr(module, "_MODEL", None)
+    if not hasattr(module, "forecast") or model is None or not isinstance(result, list) or not result:
+        return "n/a"
+    keys = list(initial)
+    persist = [0.0 if not math.isfinite(float(initial[k])) else float(initial[k]) for k in keys]
+    if all([row[k] for k in keys] == persist for row in result):
+        return "fallback"
+    try:
+        direct = module.forecast(model, list(sched), dict(initial))
+        if all(float(direct[k][i]) == row[k] for i, row in enumerate(result) for k in keys):
+            return "primary"
+    except Exception:
+        pass
+    return "other"
+
+
+def peak_mb():
+    r = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    return round(r / (1024 * 1024) if sys.platform == "darwin" else r / 1024, 1)
+
+
 def main():
-    folder, system, meta_path, n_episodes, seed = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5])
-    static_dir = sys.argv[6] if len(sys.argv) > 6 else None
+    args = [a for a in sys.argv[1:] if a != "--expect-primary"]
+    expect_primary = "--expect-primary" in sys.argv
+    folder, system, meta_path, n_episodes, seed = args[0], args[1], args[2], int(args[3]), int(args[4])
+    static_dir = args[5] if len(args) > 5 else None
     meta = json.load(open(meta_path))[system]
     t0 = time.monotonic()
     spec = importlib.util.spec_from_file_location("predict", f"{folder}/predict.py")
@@ -85,6 +113,12 @@ def main():
     for e in range(n_episodes):
         initial = {k: float(abs(rng.normal(10.0, 5.0))) for k in obs}
         cases.append((f"episode{e}", initial, schedule(meta, 4000, rng)))
+    census_path = Path(static_dir) / "census_summary.json" if static_dir else None
+    if census_path and census_path.is_file():            # realistic initial readings from the reset census
+        st = json.loads(census_path.read_text())[system]["stats"]
+        for e in range(10):
+            initial = {k: float(rng.uniform(st[k]["quantiles"]["min"], st[k]["quantiles"]["max"])) for k in obs}
+            cases.append((f"census{e}", initial, schedule(meta, 4000, rng)))
     base = schedule(meta, 300, rng)
     adversarial = {
         "initial_nan": ({k: float("nan") for k in obs}, base),
@@ -101,16 +135,20 @@ def main():
     for name, (initial, sched) in adversarial.items():
         cases.append((name, initial, sched))
 
-    failures, times = [], []
+    failures, times, tiers = [], [], {}
     for name, initial, sched in cases:
         snapshot = json.dumps([initial, sched[:3]], sort_keys=True)
         t1 = time.monotonic()
+        res = None
         try:
             res = module.predict(dict(initial), list(sched), ctx)
             err = check(res, initial, len(sched))
         except Exception:
             err = "raised: " + traceback.format_exc(limit=3)
         times.append(time.monotonic() - t1)
+        tiers[name] = tier(module, res, initial, sched)
+        if expect_primary and (name.startswith("episode") or name.startswith("census")) and tiers[name] != "primary":
+            err = (err or "") + f" | tier {tiers[name]} (expected primary)"
         if json.dumps([initial, sched[:3]], sort_keys=True) != snapshot:
             err = (err or "") + " | mutated its inputs"
         if err:
@@ -131,6 +169,10 @@ def main():
         "episode_time_s": round(episode_time, 2),
         "projected_40_s": round(load_s + episode_time * 40 / max(1, n_episodes), 1),
         "max_episode_s": round(max(times[:n_episodes] or [0]), 3),
+        "peak_mb": peak_mb(),
+        "tiers": {t: sum(1 for v in tiers.values() if v == t) for t in sorted(set(tiers.values()))},
+        "adversarial_tiers": {k: v for k, v in tiers.items() if not (k.startswith("episode") or k.startswith("census"))},
+        "cases": len(cases),
         "failures": failures,
     }))
 
