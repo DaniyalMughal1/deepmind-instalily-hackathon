@@ -5840,6 +5840,19 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:07.834-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:07.834-04:00",
+ "runs": {
+  "L": {
+   "run_id": "jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF",
+   "initial": {
+    "prey_north": 77.4645233817331,
+    "predator_north": 12.990655237413673,
+    "prey_south": 84.15018934544194,
+    "predator_south": 9.095577492049415
+   },
+   "steps": 1150,
+   "ts": "2026-09-24T10:33:34.783-04:00"
+  }
+ }
 }

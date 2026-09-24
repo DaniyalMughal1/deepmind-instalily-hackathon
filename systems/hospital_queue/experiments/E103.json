@@ -9286,6 +9286,18 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:08.114-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:08.114-04:00",
+ "runs": {
+  "L": {
+   "run_id": "EY7Rg8zAuWKuEVcS3g0KSG-97l3l9eVC",
+   "initial": {
+    "wait_time": 4.162079114515771,
+    "queue": 42.859515735492984,
+    "discharges": 10.459225245296366
+   },
+   "steps": 1150,
+   "ts": "2026-09-24T10:35:47.470-04:00"
+  }
+ }
 }

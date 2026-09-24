@@ -9286,6 +9286,18 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:07.763-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:07.763-04:00",
+ "runs": {
+  "L": {
+   "run_id": "arnKyHiK6Tgn-sVPLBtO6slYoXmaRVYc",
+   "initial": {
+    "shipments": 33.73224859194233,
+    "inventory_supplier": 95.1360820819076,
+    "inventory_retail": 118.67183501189962
+   },
+   "steps": 1150,
+   "ts": "2026-09-24T10:30:23.391-04:00"
+  }
+ }
 }

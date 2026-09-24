@@ -648,6 +648,28 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:07.546-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:07.546-04:00",
+ "runs": {
+  "A": {
+   "run_id": "C6vT-av3wOeI9a_SGhKR7QUq4qbsKXA4",
+   "initial": {
+    "price": 104.14041585795044,
+    "volume": 116.85606027442483,
+    "depth": 110.88885572035882
+   },
+   "steps": 75,
+   "ts": "2026-09-24T10:25:18.217-04:00"
+  },
+  "B": {
+   "run_id": "udSvHSZ9S8hz5t7baLcyl9UaPbZzv-6S",
+   "initial": {
+    "price": 92.50168891251415,
+    "volume": 118.37842068644382,
+    "depth": 110.93003187597176
+   },
+   "steps": 75,
+   "ts": "2026-09-24T10:25:26.264-04:00"
+  }
+ }
 }

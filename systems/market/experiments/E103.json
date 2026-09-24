@@ -4686,6 +4686,18 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:07.548-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:07.548-04:00",
+ "runs": {
+  "L": {
+   "run_id": "egplHGfE15iAsTeOgDxQ6deuEa854OvP",
+   "initial": {
+    "price": 94.0482080986658,
+    "volume": 112.12379966529898,
+    "depth": 114.01829733701051
+   },
+   "steps": 1150,
+   "ts": "2026-09-24T10:26:53.996-04:00"
+  }
+ }
 }

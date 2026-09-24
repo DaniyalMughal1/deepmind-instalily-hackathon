@@ -5832,6 +5832,17 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:07.478-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:07.478-04:00",
+ "runs": {
+  "L": {
+   "run_id": "KnF2Hv-k7IQUk7WPSllwZSvwJveUmQGm",
+   "initial": {
+    "daily_cases": 153.69680407231635,
+    "hospital_load": 61.46842309811837
+   },
+   "steps": 1150,
+   "ts": "2026-09-24T10:29:59.374-04:00"
+  }
+ }
 }

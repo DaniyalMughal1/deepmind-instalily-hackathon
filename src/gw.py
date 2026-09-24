@@ -212,7 +212,7 @@ class Gateway:
         """Reset until the initial observation is close to `target` = {obs: (center, scale)}.
 
         Each reset REPLACES the previous run, so best-of-N is impossible; instead accept the
-        first draw whose normalized distance <= tol * (1 + k/15) (threshold loosens with tries).
+        first draw whose normalized distance <= tol * (1 + 3k/max_tries) (loosens over the try budget).
         """
         if not target:
             return self.reset(system, purpose)
@@ -220,7 +220,7 @@ class Gateway:
             res = self.reset(system, purpose + ":reroll")
             obs = res["observation"]
             d = sum(((float(obs[o]) - c) / s) ** 2 for o, (c, s) in target.items()) ** 0.5
-            if d <= tol * (1 + k / 15) or k == max_tries - 1:
+            if d <= tol * (1 + 3 * k / max_tries) or k == max_tries - 1:
                 res["reroll"] = {"tries": k + 1, "distance": round(d, 3)}
                 return res
 
@@ -248,7 +248,7 @@ class Gateway:
         return res["observation"]
 
     def run(self, system, actions, exp_id, purpose, long=False, reroll_target=None, reroll_tol=1.0,
-            max_cumulative=None):
+            max_cumulative=None, reroll_max_tries=60):
         """Execute a whole schedule from a fresh reset. Returns (run_id, initial, observations)."""
         for a in actions:
             self._check_action(system, a)
@@ -260,7 +260,7 @@ class Gateway:
             if max_cumulative is not None and spent_after > max_cumulative:
                 raise SystemExit(f"REFUSED: {system} would reach {spent_after} > daily cap {max_cumulative}")
             self.reconcile(system, remaining)
-            res = self.reroll(system, f"{exp_id}:{purpose}", reroll_target, tol=reroll_tol)
+            res = self.reroll(system, f"{exp_id}:{purpose}", reroll_target, max_tries=reroll_max_tries, tol=reroll_tol)
             run_id, initial = res["run_id"], res["observation"]
             append_jsonl(self._wal(system, run_id), {
                 "kind": "header", "system": system, "run_id": run_id, "exp_id": exp_id, "purpose": purpose,

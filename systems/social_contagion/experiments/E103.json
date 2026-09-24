@@ -5832,6 +5832,17 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:08.048-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:08.048-04:00",
+ "runs": {
+  "L": {
+   "run_id": "yPghUeZYuJgS2Aaipp-tXKj5aTh0tHiS",
+   "initial": {
+    "adopters_a": 55.7246018927204,
+    "adopters_b": 22.4196121276234
+   },
+   "steps": 1150,
+   "ts": "2026-09-24T10:32:48.846-04:00"
+  }
+ }
 }

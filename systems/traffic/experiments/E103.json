@@ -9290,6 +9290,19 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:07.621-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:07.621-04:00",
+ "runs": {
+  "L": {
+   "run_id": "hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC",
+   "initial": {
+    "flow_a": 42.37284236482441,
+    "flow_b": 42.07720654336545,
+    "speed_a": 42.65366487115176,
+    "speed_b": 35.43944933213525
+   },
+   "steps": 1150,
+   "ts": "2026-09-24T10:29:47.937-04:00"
+  }
+ }
 }

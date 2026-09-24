@@ -1262,6 +1262,28 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:08.109-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:08.109-04:00",
+ "runs": {
+  "A": {
+   "run_id": "cXJMJRNr9ZxyOVj9kiadQFzICfdvidFH",
+   "initial": {
+    "wait_time": 3.2488730134973687,
+    "queue": 45.76831373972724,
+    "discharges": 11.87589505485233
+   },
+   "steps": 75,
+   "ts": "2026-09-24T10:32:42.074-04:00"
+  },
+  "B": {
+   "run_id": "SIVZd8SX1rPPy8bgpOpqj6ZxBDzw2iAt",
+   "initial": {
+    "wait_time": 3.5213398749401223,
+    "queue": 47.9580942462026,
+    "discharges": 12.352950858532498
+   },
+   "steps": 75,
+   "ts": "2026-09-24T10:33:02.976-04:00"
+  }
+ }
 }

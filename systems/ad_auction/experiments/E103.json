@@ -5836,6 +5836,18 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:07.977-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:07.977-04:00",
+ "runs": {
+  "L": {
+   "run_id": "-6j6lXrAQeVHJgFdyTpJSz2KnIqepoOb",
+   "initial": {
+    "win_rate": 0.4799580441405676,
+    "spend": 22.921458640992608,
+    "conversions": 0.7032498698935732
+   },
+   "steps": 1150,
+   "ts": "2026-09-24T10:32:30.644-04:00"
+  }
+ }
 }

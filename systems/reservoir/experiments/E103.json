@@ -6990,6 +6990,19 @@
   "prediction": "ok"
  },
  "checks_passed": true,
- "status": "proposed",
- "created": "2026-09-24T10:20:07.903-04:00"
+ "status": "executed",
+ "created": "2026-09-24T10:20:07.903-04:00",
+ "runs": {
+  "L": {
+   "run_id": "9AsXuHKf546Ms6dWmfriFJPCIE6f26ck",
+   "initial": {
+    "level": 541.6514666677111,
+    "inflow": 10.186510163774935,
+    "outflow": 5.91436661483339,
+    "quality": 0.9062069513880698
+   },
+   "steps": 1150,
+   "ts": "2026-09-24T10:33:29.135-04:00"
+  }
+ }
 }
