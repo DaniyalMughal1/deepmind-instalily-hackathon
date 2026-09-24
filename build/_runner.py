@@ -1,7 +1,7 @@
 """Run one submission folder the way the scorer would (executed by harness.py).
 
 Invoked in a fresh Python 3.12 process with the pinned scoring dependencies:
-  python _runner.py <folder> <system> <kit_meta.json> <n_episodes> <seed>
+  python _runner.py <folder> <system> <kit_meta.json> <n_episodes> <seed> [static_dir]
 Prints one JSON line with timing, failures and per-case results.
 """
 import importlib.util
@@ -10,6 +10,7 @@ import math
 import sys
 import time
 import traceback
+from pathlib import Path
 
 import numpy as np
 
@@ -35,12 +36,20 @@ def schedule(meta, n, rng):
     return out
 
 
-def context_for(system, meta):
+def context_for(system, meta, static_dir=None):
+    """The 7 official keys. Real brief/documents are used once gw.py fetch-static has saved them."""
+    brief, documents = {"system_id": system}, []
+    if static_dir:
+        d = Path(static_dir) / system
+        if (d / "brief.json").is_file():
+            brief = json.loads((d / "brief.json").read_text())
+        if (d / "documents.json").is_file():
+            documents = json.loads((d / "documents.json").read_text())
     return {
         "protocol": "harness", "revision": "local", "family": system,
         "observables": list(meta["observables"]),
         "intervention_bounds": {c: list(b) for c, b in meta["bounds"].items()},
-        "brief": {"system_id": system}, "documents": [],
+        "brief": brief, "documents": documents,
     }
 
 
@@ -59,13 +68,14 @@ def check(result, initial, n):
 
 def main():
     folder, system, meta_path, n_episodes, seed = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5])
+    static_dir = sys.argv[6] if len(sys.argv) > 6 else None
     meta = json.load(open(meta_path))[system]
     t0 = time.monotonic()
     spec = importlib.util.spec_from_file_location("predict", f"{folder}/predict.py")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     load_s = time.monotonic() - t0
-    ctx = context_for(system, meta)
+    ctx = context_for(system, meta, static_dir)
     rng = np.random.default_rng(seed)
     obs = meta["observables"]
     cases = []

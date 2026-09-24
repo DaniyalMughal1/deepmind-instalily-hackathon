@@ -1,5 +1,128 @@
 # Ground Truth · Plan to win the numerical competition
 
+# Pre-execution audit: Wed Sep 23, 20:40 Toronto (read-only; 0 credits, 0 uploads, 0 code changes)
+
+## A. Current-source check
+
+| Source | Checked | How |
+|---|---|---|
+| Portal: challenge | **YES** | Re-read live; alphanumeric sentence diff vs PROMPT.md. The only residue is formatting (link text, code fences, list numbers). |
+| Portal: systems (briefs) | **YES** | Live page vs `kit/briefs.md`: 0 kit prose fragments missing from the portal. The only extra portal lines are page chrome. |
+| Portal: guide | **YES** | Diff vs README.md: formatting-only residue. |
+| Portal: FAQ | **YES** | Diff vs FAQ.md: formatting-only residue. |
+| Current participant kit | **YES** | `~/Downloads/toronto26-participant-kit` is byte-identical to the repo's `kit/` (all 10 files). |
+| All 10 briefs | **YES** | Observables, controls and bounds on the portal = kit = `static/kit_meta.json` (0 mismatches). |
+| All 10 mechanism/init sections | **YES (text)** | The collapsed sections are verbatim in the kit, plus the "Shared observation & reset rules" paragraph. |
+| All 10 r/p actions | **YES** | The exact JSON of every r and p appears on the portal and matches the parsed metadata. |
+| All 10 static documents | **NO** | No credentials yet: no `~/.groundtruth.env`, nothing in the environment. `documents()` has not been read. |
+
+## B. Plan verdict: **PLAN VALID WITH MINOR CORRECTIONS**
+
+**Rules and interfaces.** No official rule contradicts any plan assumption. Every fact in items 3–15 of your checklist matches the live portal and kit:
+- 10 systems; exactly 2 of 3 mechanisms active;
+- same parameters and mechanisms across participants and phases;
+- the reset/randomization wording;
+- 2,000 steps per system, no daily reset; waiting, preparation and recovery all cost; reset, brief, documents and budget are free;
+- the ZIP layout and limits;
+- the `predict` contract and the 7 context keys;
+- Python 3.12 / numpy 2.3.5 / scipy 1.16.3 / sklearn 1.7.2 / joblib 1.5.2 / 2 CPU / 3 GiB / 1,200 s per folder process;
+- four categories at 25% each;
+- the scoring formula; ten-system mean; missing, crashed or timed-out = 0;
+- 3 slots per system per Toronto day, shared, all-or-nothing, latest counts;
+- public opened Sep 23 09:00, then 23:30 sweeps; final window Sep 28 12:00 to Sep 30 12:00, hidden until close;
+- Gemma is optional, separate key, earns no points.
+
+**Starter probe.** Skipping it is allowed: the guide says "run them once you are ready… change your research design as you learn". Nothing requires it. Its 16-step uniform-random blocks are dominated by our power_grid pilot.
+
+**The corrections are only these:**
+- timing;
+- two tooling gaps in the harness (fix before Sunday's RC1 check);
+- recording the S1 upload.
+
+## C. Differences found
+
+| Existing assumption | Current official fact / observed state | Impact | Minimum correction |
+|---|---|---|---|
+| Day-1 schedule starts ~13:00 with credentials in hand | It is 20:40; no credentials yet; no documents read | Tonight's pilot block may not fit safely | Timing change in §E. Order unchanged. |
+| S1 persistence upload happened ~15:30 | `subs/ledger.jsonl` has only a `built` event, no `uploaded` | Unknown whether a slot was used today; the determinism test hasn't run | Upload tonight (or record it if already done). The determinism re-upload moves to *tonight*, straight after S1: identical bytes need no scored result first. |
+| Harness `--docker` approximates the sandbox | `docker run --network none … pip install …` cannot install the pinned wheels without network | The optional Docker mode would fail. The default `uv` pinned mode is correct and unaffected. | Before Sunday: build a pinned image once (with network), then run it `--network none --cpus 2 --memory 3g`. |
+| Harness context = placeholder `brief`/`documents` | Official context carries the real public brief and documents (`{id,title,text}`) | None today (T3 ignores context). Later models must not assume a context shape. | After `fetch-static`, the harness passes the real `static/<sys>/brief.json` and `documents.json`. |
+| Builder excludes dot-dirs and junk | Rules forbid virtual environments in the ZIP | A non-dot `venv/` inside a `--source` folder would be packed | Add `venv` / `site-packages` to `JUNK_NAMES` (one line, before the first model ZIP on Thu). |
+| The three candidate mechanisms "per brief" | Only traffic, supply_chain and hospital_queue *name* "three possible mechanisms; exactly two apply". The other 7 are inferred from brief wording. | Already labelled "inferred" in §8; unverified until the documents are read | Read all 10 documents before generating Thursday's contrast specs. |
+
+**Items confirmed with no change:**
+- gw.py endpoints and payloads (`/reset {system_id}`, `/step {run_id, intervention}`, `/budget|brief|documents/<id>`, Bearer auth, Idempotency-Key, same-key retries) match `kit/client.py` and `collect.py`. It reads `simulator_steps_remaining`, falling back to `remaining`.
+- make.py produces root-level exact-ID folders and enforces 30/300 MiB, the per-system slot check (all-or-nothing) and the public-verified-before-final rule.
+- ledger counts shared slots per Toronto date.
+- Keys live only in `~/.groundtruth.env` (outside the repo; `*.env` is gitignored), and make.py scans for secrets.
+- Every compatibility command pins Python 3.12 (the `.venv` and `uv --python 3.12`).
+
+**Still unverified until tonight's free and ≤2-credit checks:**
+- whether run replacement is per system or global;
+- reset-key replay;
+- reuse of a step key with a different payload;
+- which observables are randomized at reset, per system;
+- the maximum run length (none stated; long runs run in one sitting, and the WAL keeps data if a run is cut).
+
+**Plan components, one line each:**
+- **CONFIRMED:** 1 gateway (endpoints); 3 census; 4 pilot; 5 G1; 6 contrasts; 8 recovery ladder; 9 OAT; 10 APRBS; 11 credit templates; 12 L2; 13 L1; 15 rollout validation; 16 public A/B; 17 fallback; 18 ZIP builder (plus the one-line `venv` exclusion); 21 final process; 22 Gemma.
+- **UNVERIFIED:** 1 gateway (the three behaviors above); 2 reset behavior; 14 initial-state handling (per system, until census and twin); 7 long run (max run length); 23 per-system hypotheses (documents unread).
+- **MINOR CORRECTION:** 19 harness (Docker mode, real context); 20 daily schedule and 24 Wed→Thu timing (§E).
+
+**Other checks:**
+- **Recovery (C).** KNOWN TEST STRUCTURE: recovery pulse *levels* are 70–100% of r→p per control, and "repeated stress… different recovery intervals". Everything else (durations, gaps, counts, rest level, other categories' actions) is OUR RESEARCH DESIGN. The plan already separates the two.
+- **Slots (D).**
+  - Mon: S1 public ≤10:30 (optional), S2 FINAL RC1 (10 systems), S3 held until the receipt is verified.
+  - Tue: S1 and S2 public RC2, S3 FINAL.
+  - Wed: 3 fresh slots, corrections only.
+  - Never more than 3 per system per day. One final always lands Mon, with a correction path on both Tue and Wed.
+- **Runtime (E).** 1,200 s per independently evaluated folder process, covering loading plus all 40 episodes. The harness runs one fresh process per folder. The local budget is 150 s, so the margin is 8×.
+- **Whole schedule (F).** Legitimately used only by L2's causal whole-episode filtering. Category routing stays stretch-only.
+- **Harness extras (item 16).** 40×4,000 episodes; NaN, huge and ±edge initials; n=1 and n=5,000; integer actions; extra action keys; determinism; leakage; mutation; the broken-forecaster negatives. None contradicts the contract, and all are strictly stronger than it. **Keep them all.**
+
+## D. Ten-system schema verification
+
+"Reset text ✓" means the wording is verified verbatim. The *empirical* randomized set is pending the census.
+
+| System | Observables | Controls | Bounds | Reset text | r/p | Docs read |
+|---|---|---|---|---|---|---|
+| epidemic | daily_cases, hospital_load | school_closure, mask_mandate, vaccination_rate | ✓ | ✓ | ✓ | ✗ |
+| market | price, volume, depth | interest_rate, transaction_tax | ✓ | ✓ | ✓ | ✗ |
+| traffic | flow_a, flow_b, speed_a, speed_b | signal_timing, lane_closure, toll, ramp_metering, freight_priority, clearance_effort | ✓ | ✓ | ✓ | ✗ |
+| power_grid | load, frequency, renewable_share | price_signal, reserve_dispatch, charging_allowance, interconnector | ✓ | ✓ | ✓ | ✗ |
+| supply_chain | shipments, inventory_supplier, inventory_retail | order_quantity, lead_time_buy, product_mix, production_effort, receiving_effort, maintenance | ✓ | ✓ | ✓ | ✗ |
+| wildlife | prey_north, predator_north, prey_south, predator_south | hunting_quota, habitat_protection, corridor_access | ✓ | ✓ (global rule only) | ✓ | ✗ |
+| reservoir | level, inflow, outflow, quality | release_rate, irrigation_allocation, withdrawal_depth, aeration | ✓ | ✓ | ✓ | ✗ |
+| ad_auction | win_rate, spend, conversions | bid, budget_cap, targeting_breadth | ✓ | ✓ | ✓ | ✗ |
+| social_contagion | adopters_a, adopters_b | seeding, incentive, bridge_outreach | ✓ | ✓ | ✓ | ✗ |
+| hospital_queue | wait_time, queue, discharges | staffing, elective_scheduling, diagnostic_allocation, urgent_priority, overtime, followup_capacity | ✓ | ✓ | ✓ | ✗ |
+
+## E. Tonight's timing correction (same order, nothing rushed)
+
+**Realistic tonight (about 1.5–2 h once credentials exist):**
+1. Credentials → `~/.groundtruth.env`.
+2. **S1**: upload the persistence ZIP for all 10. **Straight after, the determinism re-upload of the same bytes for one system.** Record both in the ledger. Both must be in before ~23:15.
+3. Free calls: `gw.py status` and `fetch-static` (briefs and documents saved).
+4. `api_test.py` (≤2 credits).
+5. Census (free).
+6. Claude reads all 10 documents into `notes.md`.
+
+**Pilots (~3,080 credits)** run tonight **only if** all of the following hold:
+- the API test shows per-system replacement and no double-charging;
+- the documents contain nothing that changes r/p or the pilot shape;
+- at least 45 minutes remain before you stop.
+
+Otherwise they run **Thu 09:00** as the first block. The run is automated, and its fixed-length cap is the same whether it happens tonight or Thursday. Thursday then compresses to: pilots → G1 → contrasts → long runs (evening), with L2 v0 built in parallel.
+
+## F. Next actions (from the approved plan)
+1. **You:** create `~/.groundtruth.env`. Upload `subs/zips/PUBLIC_0923_1253_9b883d70.zip` (public, all 10) and then the same ZIP again for **one** system (determinism test). Record both uploads with `src/ledger.py uploaded …`.
+2. `.venv/bin/python src/gw.py status && .venv/bin/python src/gw.py fetch-static` (free), then read all 10 documents.
+3. `.venv/bin/python src/api_test.py market ad_auction` (≤2 credits). Stop on either WARNING.
+4. `.venv/bin/python src/census.py run --n 60 && .venv/bin/python src/census.py analyze` (free).
+5. Pilots: `src/run_pilots.py --systems market`, then the rest. Tonight if the §E gates pass, otherwise Thu 09:00.
+
+---
+
 ## 0. Context
 
 We are entering the Instalily × Google DeepMind Toronto 26 forecasting challenge, an individual competition.

@@ -27,7 +27,7 @@ from kitmeta import SYSTEMS  # noqa: E402
 import ledger  # noqa: E402
 
 TORONTO = ZoneInfo("America/Toronto")
-JUNK_NAMES = {"__MACOSX", ".DS_Store", "__pycache__"}
+JUNK_NAMES = {"__MACOSX", ".DS_Store", "__pycache__", "venv", "site-packages"}  # rules: no virtual environments
 FIXED_TIME = (1980, 1, 1, 0, 0, 0)
 MIB = 1024 * 1024
 

@@ -22,18 +22,30 @@ PINS = ["numpy==2.3.5", "scipy==1.16.3", "scikit-learn==1.7.2", "joblib==1.5.2"]
 LOCAL_BUDGET_S = 150.0
 
 
+DOCKER_IMAGE = "gt-harness:py312-pinned"
+
+
+def ensure_docker_image():
+    """Bake the pinned scoring deps into an image once (needs network), so runs can use --network none."""
+    if subprocess.run(["docker", "image", "inspect", DOCKER_IMAGE], capture_output=True).returncode == 0:
+        return
+    dockerfile = f"FROM python:3.12-slim\nRUN pip install --no-cache-dir {' '.join(PINS)}\n"
+    subprocess.run(["docker", "build", "-t", DOCKER_IMAGE, "-"], input=dockerfile, text=True, check=True)
+
+
 def run_folder(folder, system, meta_path, episodes, seed, docker):
     runner = ROOT / "build" / "_runner.py"
+    static_dir = ROOT / "static"
     if docker:
         cmd = ["docker", "run", "--rm", "--network", "none", "--cpus", "2", "--memory", "3g",
                "-v", f"{folder.parent}:/sub:ro", "-v", f"{runner}:/h/_runner.py:ro", "-v", f"{meta_path}:/h/meta.json:ro",
-               "-w", "/tmp", "python:3.12-slim", "sh", "-c",
-               f"pip install -q {' '.join(PINS)} >/dev/null 2>&1 && python /h/_runner.py /sub/{system} {system} /h/meta.json {episodes} {seed}"]
+               "-v", f"{static_dir}:/h/static:ro", "-w", "/tmp", DOCKER_IMAGE,
+               "python", "/h/_runner.py", f"/sub/{system}", system, "/h/meta.json", str(episodes), str(seed), "/h/static"]
     else:
         cmd = ["uv", "run", "--no-project", "--python", "3.12"]
         for pin in PINS:
             cmd += ["--with", pin]
-        cmd += ["python", str(runner), str(folder), system, str(meta_path), str(episodes), str(seed)]
+        cmd += ["python", str(runner), str(folder), system, str(meta_path), str(episodes), str(seed), str(static_dir)]
     proc = subprocess.run(cmd, capture_output=True, text=True, cwd=tempfile.gettempdir(), timeout=1500)
     lines = [l for l in proc.stdout.splitlines() if l.startswith("{")]
     if proc.returncode != 0 or not lines:
@@ -50,6 +62,8 @@ def main():
     args = ap.parse_args()
 
     meta_path = ROOT / "static" / "kit_meta.json"
+    if args.docker:
+        ensure_docker_image()
     tmp = Path(tempfile.mkdtemp(prefix="gt_harness_"))
     try:
         with zipfile.ZipFile(args.zip) as zf:
