@@ -9,3 +9,22 @@ social_contagion,persistence-v0,T3/L0,,,,,,,,,0.1,0.3052,yes,PUBLIC_0923_1253_9b
 supply_chain,persistence-v0,T3/L0,,,,,,,,,0.1,0.4203,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
 traffic,persistence-v0,T3/L0,,,,,,,,,0.1,0.2636,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
 wildlife,persistence-v0,T3/L0,,,,,,,,,0.1,0.2227,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+ad_auction,l2v0,L2 (pilot-only corridor),,0.8011,,,,,,,0.4,0.6865,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.2154; long-run saved-prediction L2 0.7267 vs pers 0.508
+epidemic,l2v0,L2 (pilot-only corridor),,0.7389,,,,,,,0.4,0.2353,no (regressed vs persistence),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence -0.0367; long-run saved-prediction L2 0.6853 vs pers 0.6912
+hospital_queue,l2v0,L2 (pilot-only corridor),,0.7424,,,,,,,0.4,0.584,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.1412; long-run saved-prediction L2 0.7525 vs pers 0.4992
+market,l2v0,L2 (pilot-only corridor),,0.8553,,,,,,,0.4,0.5218,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3369; long-run saved-prediction L2 0.8031 vs pers 0.29
+power_grid,l2v0,L2 (pilot-only corridor),,0.7023,,,,,,,0.4,0.5612,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.0745; long-run saved-prediction L2 0.6345 vs pers 0.537
+reservoir,l2v0,L2 (pilot-only corridor),,0.7557,,,,,,,0.4,0.7223,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3752; long-run saved-prediction L2 0.7984 vs pers 0.4166
+supply_chain,l2v0,L2 (pilot-only corridor),,0.6974,,,,,,,0.4,0.7224,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3021; long-run saved-prediction L2 0.5762 vs pers 0.3937
+traffic,l2v0,L2 (pilot-only corridor),,0.7712,,,,,,,0.4,0.6149,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3513; long-run saved-prediction L2 0.7545 vs pers 0.4128
+wildlife,l2v0,L2 (pilot-only corridor),,0.8726,,,,,,,0.4,0.5834,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3607; long-run saved-prediction L2 0.8255 vs pers 0.3701
+ad_auction,l2v1,L2 (per_control),0.77,0.7288,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.111, FC gain +0.109, P>0 1.0"
+epidemic,l2v1,L2 (corridor),0.813,0.7359,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.142, FC gain +0.194, P>0 1.0"
+hospital_queue,l2v1,L2 (per_control),0.7346,0.7858,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.150, FC gain +0.158, P>0 1.0"
+market,l2v1,L2 (per_control),0.8496,0.8346,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.042, FC gain +0.034, P>0 0.991"
+power_grid,l2v1,L2 (per_control),0.7207,0.7945,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.153, FC gain +0.086, P>0 1.0"
+reservoir,l2v1,L2 (corridor),0.8119,0.7643,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.027, FC gain +0.023, P>0 1.0"
+social_contagion,l2v1,L2 (per_control),0.6845,0.771,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (persistence) on identical folds: gain +0.234, FC gain +0.316, P>0 1.0"
+supply_chain,l2v1,L2 (per_control),0.6482,0.8194,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.059, FC gain -0.049, P>0 0.911"
+traffic,l2v1,L2 (per_control),0.6347,0.7225,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain -0.001, FC gain -0.024, P>0 0.483"
+wildlife,l2v1,L2 (per_control),0.8574,0.8748,,,,,,none,0.6,,pending public,(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.104, FC gain +0.046, P>0 1.0"
