@@ -9,8 +9,9 @@ Guarantees
     while a long run is open on that system unless allow_long_reset=True.
   * Budget reconciliation: server remaining must equal 2000 - logged charged steps.
 
-Credentials come from the environment or ~/.groundtruth.env (KEY=VALUE lines):
-  GROUNDTRUTH_GATEWAY_URL, GROUNDTRUTH_KEY
+Credentials come from the environment (GROUNDTRUTH_GATEWAY_URL, GROUNDTRUTH_KEY) or from
+~/.groundtruth.env, either as KEY=VALUE lines or as the portal's JSON download
+("gateway_url": ..., "gateway_key": ...).
 
 CLI
   python src/gw.py status                     # budgets, logged steps, open long runs
@@ -20,6 +21,7 @@ CLI
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 import uuid
@@ -52,21 +54,45 @@ def now():
     return datetime.now(TORONTO).isoformat(timespec="milliseconds")
 
 
-def load_credentials():
+# Field names in the portal's credential download, mapped to the env-var names the kit uses.
+CREDENTIAL_ALIASES = {"gateway_url": "GROUNDTRUTH_GATEWAY_URL", "gateway_key": "GROUNDTRUTH_KEY"}
+SECRET_FIELDS = ("GROUNDTRUTH_KEY", "GEMMA_API_KEY", "portal_credential")
+
+
+def read_credentials_file(path=None):
+    """Parse ~/.groundtruth.env in either format:
+    shell style  GROUNDTRUTH_KEY=...  (optionally 'export ')
+    portal JSON  "gateway_key": "...",  (with or without the surrounding braces)
+    """
+    path = path or Path.home() / ".groundtruth.env"
     env = {}
-    path = Path.home() / ".groundtruth.env"
-    if path.exists():
-        for line in path.read_text().splitlines():
-            line = line.strip()
-            if not line or line.startswith("#") or "=" not in line:
-                continue
-            k, v = line.removeprefix("export ").split("=", 1)
-            env[k.strip()] = v.strip().strip("'\"")
+    if not path.exists():
+        return env
+    for line in path.read_text().splitlines():
+        m = re.match(r"""^\s*(?:export\s+)?["']?([A-Za-z_][A-Za-z0-9_]*)["']?\s*[:=]\s*["']?(.*?)["']?\s*,?\s*$""", line)
+        if m and m.group(2):
+            env[m.group(1)] = m.group(2)
+    for alias, canonical in CREDENTIAL_ALIASES.items():
+        if alias in env and canonical not in env:
+            env[canonical] = env[alias]
+    return env
+
+
+def secret_values():
+    """Every credential value we know of (for scanning submissions); never printed."""
+    env = read_credentials_file()
+    vals = [os.environ.get(k) or env.get(k) for k in SECRET_FIELDS]
+    return [v for v in vals if v and len(v) >= 8]
+
+
+def load_credentials():
+    env = read_credentials_file()
     url = os.environ.get("GROUNDTRUTH_GATEWAY_URL") or env.get("GROUNDTRUTH_GATEWAY_URL")
     key = os.environ.get("GROUNDTRUTH_KEY") or env.get("GROUNDTRUTH_KEY")
     if not url or not key:
-        raise SystemExit("Missing GROUNDTRUTH_GATEWAY_URL / GROUNDTRUTH_KEY (env or ~/.groundtruth.env)")
-    return url, key
+        raise SystemExit("Missing gateway URL / key (env GROUNDTRUTH_GATEWAY_URL + GROUNDTRUTH_KEY, "
+                         "or gateway_url + gateway_key in ~/.groundtruth.env)")
+    return url.rstrip("/"), key
 
 
 def action_hash(action):

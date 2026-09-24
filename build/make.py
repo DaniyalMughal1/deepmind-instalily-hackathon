@@ -53,8 +53,8 @@ def folder_sha(files):
 
 
 def secret_scan(files):
-    needles = [os.environ.get(k) for k in ("GROUNDTRUTH_KEY", "GEMMA_API_KEY")]
-    needles = [n.encode() for n in needles if n and len(n) >= 8]
+    from gw import secret_values  # env vars + ~/.groundtruth.env (gateway key, portal credential, Gemma key)
+    needles = [n.encode() for n in secret_values()]
     for rel, data in files:
         if any(n in data for n in needles) or b"AIza" in data:
             raise ValueError(f"possible credential in {rel}")
