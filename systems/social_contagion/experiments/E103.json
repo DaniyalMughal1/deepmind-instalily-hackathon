@@ -1,0 +1,5837 @@
+{
+ "exp_id": "E103",
+ "system": "social_contagion",
+ "kind": "long_run",
+ "contrast": "LR",
+ "name": "SLOW long run (one sitting, no resets)",
+ "question": "SLOW long run (one sitting, no resets)",
+ "hypotheses_and_signatures": "twin_head: replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant; interior_hold: 300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants); r_anchor: r level after sustained load: stress-history-dependent recovery equilibrium; recovery_ladder: 5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category); oat_block: each control alone to p (order [np.str_('incentive'), np.str_('seeding'), np.str_('bridge_outreach')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics; aprbs: random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage",
+ "category_tags": [
+  "long_run",
+  "sustained",
+  "recovery",
+  "composition",
+  "order"
+ ],
+ "sections": [
+  {
+   "name": "twin_head",
+   "length": 120,
+   "purpose": "replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant"
+  },
+  {
+   "name": "interior_hold",
+   "length": 300,
+   "purpose": "300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants)"
+  },
+  {
+   "name": "r_anchor",
+   "length": 60,
+   "purpose": "r level after sustained load: stress-history-dependent recovery equilibrium"
+  },
+  {
+   "name": "recovery_ladder",
+   "length": 276,
+   "purpose": "5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category)"
+  },
+  {
+   "name": "oat_block",
+   "length": 120,
+   "purpose": "each control alone to p (order [np.str_('incentive'), np.str_('seeding'), np.str_('bridge_outreach')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics"
+  },
+  {
+   "name": "aprbs",
+   "length": 274,
+   "purpose": "random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage"
+  }
+ ],
+ "arms": {
+  "L": {
+   "length": 1150,
+   "actions": [
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 4.5,
+     "incentive": 1.0,
+     "bridge_outreach": 0.3
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 8.077754849803995,
+     "incentive": 1.565849653665047,
+     "bridge_outreach": 0.44799330425991907
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 7.170866049788431,
+     "incentive": 1.5018236814999701,
+     "bridge_outreach": 0.5788044671099479
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 6.3,
+     "incentive": 1.4,
+     "bridge_outreach": 0.42
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 7.4891367578155466,
+     "incentive": 1.460226306853376,
+     "bridge_outreach": 0.4904758647493733
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 9.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.6
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 0.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 5.197655484080315,
+     "incentive": 1.7021970134228468,
+     "bridge_outreach": 0.19163280725479126
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 2.0,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.8046388142607332,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.6146351000751067,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.6146351000751067,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.6146351000751067,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.6146351000751067,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.6146351000751067,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.6146351000751067,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.6146351000751067,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.6146351000751067,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 0.0,
+     "incentive": 1.6146351000751067,
+     "bridge_outreach": 0.0
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    },
+    {
+     "seeding": 8.161151064559817,
+     "incentive": 1.020005602389574,
+     "bridge_outreach": 0.32477601524442434
+    }
+   ]
+  }
+ },
+ "y0": {
+  "mode": "opposite_of_pilot",
+  "target": {
+   "adopters_a": [
+    55.0252316682919,
+    6.666666666666667
+   ],
+   "adopters_b": [
+    25.656187793102582,
+    5.833333333333333
+   ]
+  }
+ },
+ "long_run": true,
+ "prediction": {
+  "model": "l2v0",
+  "files": [
+   "E103_pred_L.npz"
+  ],
+  "l2_arm_difference_sigma": {},
+  "note": "L2 v0 is y0-blind and corridor-only: this is the NULL (memoryless, commutative-in-level) forecast"
+ },
+ "checks": {
+  "keys_bounds": "ok",
+  "lengths": "ok",
+  "budget": "ok",
+  "no_open_long": "ok",
+  "prediction": "ok"
+ },
+ "checks_passed": true,
+ "status": "proposed",
+ "created": "2026-09-24T10:20:08.048-04:00"
+}

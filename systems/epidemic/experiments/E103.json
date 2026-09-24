@@ -1,0 +1,5837 @@
+{
+ "exp_id": "E103",
+ "system": "epidemic",
+ "kind": "long_run",
+ "contrast": "LR",
+ "name": "SLOW long run (one sitting, no resets)",
+ "question": "SLOW long run (one sitting, no resets)",
+ "hypotheses_and_signatures": "twin_head: replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant; interior_hold: 300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants); r_anchor: r level after sustained load: stress-history-dependent recovery equilibrium; recovery_ladder: 5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category); oat_block: each control alone to p (order [np.str_('mask_mandate'), np.str_('school_closure'), np.str_('vaccination_rate')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics; aprbs: random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage",
+ "category_tags": [
+  "long_run",
+  "sustained",
+  "recovery",
+  "composition",
+  "order"
+ ],
+ "sections": [
+  {
+   "name": "twin_head",
+   "length": 120,
+   "purpose": "replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant"
+  },
+  {
+   "name": "interior_hold",
+   "length": 300,
+   "purpose": "300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants)"
+  },
+  {
+   "name": "r_anchor",
+   "length": 60,
+   "purpose": "r level after sustained load: stress-history-dependent recovery equilibrium"
+  },
+  {
+   "name": "recovery_ladder",
+   "length": 276,
+   "purpose": "5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category)"
+  },
+  {
+   "name": "oat_block",
+   "length": 120,
+   "purpose": "each control alone to p (order [np.str_('mask_mandate'), np.str_('school_closure'), np.str_('vaccination_rate')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics"
+  },
+  {
+   "name": "aprbs",
+   "length": 274,
+   "purpose": "random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage"
+  }
+ ],
+ "arms": {
+  "L": {
+   "length": 1150,
+   "actions": [
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.5,
+     "mask_mandate": 0.5,
+     "vaccination_rate": 0.0015
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.7,
+     "mask_mandate": 0.7,
+     "vaccination_rate": 0.0021
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.7358575913120031,
+     "mask_mandate": 0.906416151189278,
+     "vaccination_rate": 0.0024711743517761018
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.8886352683986698,
+     "mask_mandate": 0.8133456024833295,
+     "vaccination_rate": 0.0026042018210937533
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.7318848273818613,
+     "mask_mandate": 0.9769302618666589,
+     "vaccination_rate": 0.002187721739494588
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 1.0,
+     "mask_mandate": 1.0,
+     "vaccination_rate": 0.003
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.0,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.002942913043146255
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.8484020189835825,
+     "mask_mandate": 0.0,
+     "vaccination_rate": 0.0021975458879931967
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.49707912746816874,
+     "mask_mandate": 0.17557784542441368,
+     "vaccination_rate": 0.0015754826227203011
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    },
+    {
+     "school_closure": 0.8797563491389155,
+     "mask_mandate": 0.5036983843892813,
+     "vaccination_rate": 0.001105842431075871
+    }
+   ]
+  }
+ },
+ "y0": {
+  "mode": "opposite_of_pilot",
+  "target": {
+   "daily_cases": [
+    130.50215258383116,
+    23.333333333333332
+   ],
+   "hospital_load": [
+    57.371452323542556,
+    6.666666666666667
+   ]
+  }
+ },
+ "long_run": true,
+ "prediction": {
+  "model": "l2v0",
+  "files": [
+   "E103_pred_L.npz"
+  ],
+  "l2_arm_difference_sigma": {},
+  "note": "L2 v0 is y0-blind and corridor-only: this is the NULL (memoryless, commutative-in-level) forecast"
+ },
+ "checks": {
+  "keys_bounds": "ok",
+  "lengths": "ok",
+  "budget": "ok",
+  "no_open_long": "ok",
+  "prediction": "ok"
+ },
+ "checks_passed": true,
+ "status": "proposed",
+ "created": "2026-09-24T10:20:07.478-04:00"
+}

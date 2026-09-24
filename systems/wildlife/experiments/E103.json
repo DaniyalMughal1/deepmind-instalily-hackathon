@@ -1,0 +1,5845 @@
+{
+ "exp_id": "E103",
+ "system": "wildlife",
+ "kind": "long_run",
+ "contrast": "LR",
+ "name": "SLOW long run (one sitting, no resets)",
+ "question": "SLOW long run (one sitting, no resets)",
+ "hypotheses_and_signatures": "twin_head: replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant; interior_hold: 300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants); r_anchor: r level after sustained load: stress-history-dependent recovery equilibrium; recovery_ladder: 5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category); oat_block: each control alone to p (order [np.str_('corridor_access'), np.str_('hunting_quota'), np.str_('habitat_protection')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics; aprbs: random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage",
+ "category_tags": [
+  "long_run",
+  "sustained",
+  "recovery",
+  "composition",
+  "order"
+ ],
+ "sections": [
+  {
+   "name": "twin_head",
+   "length": 120,
+   "purpose": "replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant"
+  },
+  {
+   "name": "interior_hold",
+   "length": 300,
+   "purpose": "300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants)"
+  },
+  {
+   "name": "r_anchor",
+   "length": 60,
+   "purpose": "r level after sustained load: stress-history-dependent recovery equilibrium"
+  },
+  {
+   "name": "recovery_ladder",
+   "length": 276,
+   "purpose": "5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category)"
+  },
+  {
+   "name": "oat_block",
+   "length": 120,
+   "purpose": "each control alone to p (order [np.str_('corridor_access'), np.str_('hunting_quota'), np.str_('habitat_protection')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics"
+  },
+  {
+   "name": "aprbs",
+   "length": 274,
+   "purpose": "random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage"
+  }
+ ],
+ "arms": {
+  "L": {
+   "length": 1150,
+   "actions": [
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 3.5,
+     "habitat_protection": 0.55,
+     "corridor_access": 0.5
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 6.256826974407476,
+     "habitat_protection": 0.35736860424157557,
+     "corridor_access": 0.8305841661670358
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 5.86891672026097,
+     "habitat_protection": 0.15159668540121274,
+     "corridor_access": 0.9692093928447687
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 4.8999999999999995,
+     "habitat_protection": 0.37,
+     "corridor_access": 0.7
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 6.1717404049863065,
+     "habitat_protection": 0.1475185994612267,
+     "corridor_access": 0.8579103473297692
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 0.1,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 7.0,
+     "habitat_protection": 0.09999999999999998,
+     "corridor_access": 1.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.7485122185673184
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 6.916721858211394,
+     "habitat_protection": 0.11811570285071515,
+     "corridor_access": 0.728977362307181
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 5.035795161869775,
+     "habitat_protection": 0.2794272581068824,
+     "corridor_access": 0.0
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 4.317418448626995,
+     "habitat_protection": 0.9595184773206711,
+     "corridor_access": 0.4272831818088889
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.5361105240881443
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 2.231524720788002,
+     "habitat_protection": 0.22340028081089258,
+     "corridor_access": 0.8817840399123431
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 1.1137222275137901,
+     "habitat_protection": 0.6945879189297557,
+     "corridor_access": 0.19525742903351784
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.9799304658541816
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.9799304658541816
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.9799304658541816
+    },
+    {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.9799304658541816
+    }
+   ]
+  }
+ },
+ "y0": {
+  "mode": "opposite_of_pilot",
+  "target": {
+   "predator_north": [
+    13.412429325660256,
+    1.1666666666666667
+   ],
+   "predator_south": [
+    9.750843030014334,
+    1.1666666666666667
+   ],
+   "prey_north": [
+    82.7434391302842,
+    5.0
+   ],
+   "prey_south": [
+    89.88685684688289,
+    5.0
+   ]
+  }
+ },
+ "long_run": true,
+ "prediction": {
+  "model": "l2v0",
+  "files": [
+   "E103_pred_L.npz"
+  ],
+  "l2_arm_difference_sigma": {},
+  "note": "L2 v0 is y0-blind and corridor-only: this is the NULL (memoryless, commutative-in-level) forecast"
+ },
+ "checks": {
+  "keys_bounds": "ok",
+  "lengths": "ok",
+  "budget": "ok",
+  "no_open_long": "ok",
+  "prediction": "ok"
+ },
+ "checks_passed": true,
+ "status": "proposed",
+ "created": "2026-09-24T10:20:07.834-04:00"
+}

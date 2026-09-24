@@ -1,0 +1,6991 @@
+{
+ "exp_id": "E103",
+ "system": "power_grid",
+ "kind": "long_run",
+ "contrast": "LR",
+ "name": "SLOW long run (one sitting, no resets)",
+ "question": "SLOW long run (one sitting, no resets)",
+ "hypotheses_and_signatures": "twin_head: replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant; interior_hold: 300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants); r_anchor: r level after sustained load: stress-history-dependent recovery equilibrium; recovery_ladder: 5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category); oat_block: each control alone to p (order [np.str_('price_signal'), np.str_('reserve_dispatch'), np.str_('charging_allowance'), np.str_('interconnector')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics; aprbs: random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage",
+ "category_tags": [
+  "long_run",
+  "sustained",
+  "recovery",
+  "composition",
+  "order"
+ ],
+ "sections": [
+  {
+   "name": "twin_head",
+   "length": 120,
+   "purpose": "replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant"
+  },
+  {
+   "name": "interior_hold",
+   "length": 300,
+   "purpose": "300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants)"
+  },
+  {
+   "name": "r_anchor",
+   "length": 60,
+   "purpose": "r level after sustained load: stress-history-dependent recovery equilibrium"
+  },
+  {
+   "name": "recovery_ladder",
+   "length": 276,
+   "purpose": "5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category)"
+  },
+  {
+   "name": "oat_block",
+   "length": 150,
+   "purpose": "each control alone to p (order [np.str_('price_signal'), np.str_('reserve_dispatch'), np.str_('charging_allowance'), np.str_('interconnector')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics"
+  },
+  {
+   "name": "aprbs",
+   "length": 244,
+   "purpose": "random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage"
+  }
+ ],
+ "arms": {
+  "L": {
+   "length": 1150,
+   "actions": [
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 0.75,
+     "reserve_dispatch": 75.0,
+     "charging_allowance": 0.5,
+     "interconnector": 0.6
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 0.017102254701124142,
+     "reserve_dispatch": 110.68686105237451,
+     "charging_allowance": 0.04101005782085543,
+     "interconnector": 0.40450359402203917
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 0.4500000000000002,
+     "reserve_dispatch": 105.0,
+     "charging_allowance": 0.30000000000000004,
+     "interconnector": 0.44000000000000006
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 0.31788289649850743,
+     "reserve_dispatch": 111.22302924958666,
+     "charging_allowance": 0.13646269415958756,
+     "interconnector": 0.35550097438834916
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 0.42879980712451693,
+     "reserve_dispatch": 148.12438066546392,
+     "charging_allowance": 0.1511363691727744,
+     "interconnector": 0.3878600055968774
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 0.2
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.0,
+     "interconnector": 0.19999999999999996
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 0.0,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 1.0,
+     "interconnector": 1.0
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 0.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 150.0,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    },
+    {
+     "price_signal": 1.5,
+     "reserve_dispatch": 18.780770106241107,
+     "charging_allowance": 0.19207871491304374,
+     "interconnector": 0.2875418694032028
+    }
+   ]
+  }
+ },
+ "y0": {
+  "mode": "opposite_of_pilot",
+  "target": {
+   "frequency": [
+    49.886960232660904,
+    0.06666666666666761
+   ],
+   "load": [
+    105.839345580154,
+    5.0
+   ],
+   "renewable_share": [
+    0.33588153624016637,
+    0.03333333333333333
+   ]
+  }
+ },
+ "long_run": true,
+ "prediction": {
+  "model": "l2v0",
+  "files": [
+   "E103_pred_L.npz"
+  ],
+  "l2_arm_difference_sigma": {},
+  "note": "L2 v0 is y0-blind and corridor-only: this is the NULL (memoryless, commutative-in-level) forecast"
+ },
+ "checks": {
+  "keys_bounds": "ok",
+  "lengths": "ok",
+  "budget": "ok",
+  "no_open_long": "ok",
+  "prediction": "ok"
+ },
+ "checks_passed": true,
+ "status": "proposed",
+ "created": "2026-09-24T10:20:07.697-04:00"
+}

@@ -1,0 +1,52 @@
+{
+  "epidemic": {
+    "cv_l2": 0.7389,
+    "cv_persistence": 0.6072,
+    "insample": 0.819
+  },
+  "market": {
+    "cv_l2": 0.8553,
+    "cv_persistence": 0.3452,
+    "insample": 0.9373
+  },
+  "traffic": {
+    "cv_l2": 0.7712,
+    "cv_persistence": 0.3821,
+    "insample": 0.8676
+  },
+  "power_grid": {
+    "cv_l2": 0.7023,
+    "cv_persistence": 0.5887,
+    "insample": 0.772
+  },
+  "supply_chain": {
+    "cv_l2": 0.6974,
+    "cv_persistence": 0.417,
+    "insample": 0.8
+  },
+  "wildlife": {
+    "cv_l2": 0.8726,
+    "cv_persistence": 0.3331,
+    "insample": 0.9067
+  },
+  "reservoir": {
+    "cv_l2": 0.7557,
+    "cv_persistence": 0.3516,
+    "insample": 0.8318
+  },
+  "ad_auction": {
+    "cv_l2": 0.8011,
+    "cv_persistence": 0.6862,
+    "insample": 0.9314
+  },
+  "social_contagion": {
+    "cv_l2": 0.519,
+    "cv_persistence": 0.6454,
+    "insample": 0.7927
+  },
+  "hospital_queue": {
+    "cv_l2": 0.7424,
+    "cv_persistence": 0.5303,
+    "insample": 0.8616
+  }
+}

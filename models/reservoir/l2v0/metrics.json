@@ -1,0 +1,50 @@
+{
+  "level": {
+    "cv_l2": 0.6725,
+    "cv_persistence": 0.2232,
+    "cv_per_cut": [
+      0.627,
+      0.718
+    ],
+    "insample_l2": 0.8661,
+    "variant": "int",
+    "alpha": 30.0,
+    "sigma_proxy": 112.49792587917963
+  },
+  "inflow": {
+    "cv_l2": 0.9311,
+    "cv_persistence": 0.5771,
+    "cv_per_cut": [
+      0.9225,
+      0.9397
+    ],
+    "insample_l2": 0.958,
+    "variant": "int",
+    "alpha": 10.0,
+    "sigma_proxy": 1.5648180573044956
+  },
+  "outflow": {
+    "cv_l2": 0.6363,
+    "cv_persistence": 0.5251,
+    "cv_per_cut": [
+      0.6027,
+      0.6699
+    ],
+    "insample_l2": 0.7229,
+    "variant": "int",
+    "alpha": 300.0,
+    "sigma_proxy": 4.729172894957837
+  },
+  "quality": {
+    "cv_l2": 0.7829,
+    "cv_persistence": 0.0811,
+    "cv_per_cut": [
+      0.7865,
+      0.7794
+    ],
+    "insample_l2": 0.7804,
+    "variant": "lin",
+    "alpha": 10.0,
+    "sigma_proxy": 0.01212208417652487
+  }
+}

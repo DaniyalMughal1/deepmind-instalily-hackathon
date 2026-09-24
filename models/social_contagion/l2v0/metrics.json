@@ -1,0 +1,26 @@
+{
+  "adopters_a": {
+    "cv_l2": 0.5189,
+    "cv_persistence": 0.606,
+    "cv_per_cut": [
+      0.5116,
+      0.5262
+    ],
+    "insample_l2": 0.8093,
+    "variant": "int",
+    "alpha": 300.0,
+    "sigma_proxy": 41.47086227124586
+  },
+  "adopters_b": {
+    "cv_l2": 0.5191,
+    "cv_persistence": 0.6848,
+    "cv_per_cut": [
+      0.5024,
+      0.5358
+    ],
+    "insample_l2": 0.776,
+    "variant": "int",
+    "alpha": 300.0,
+    "sigma_proxy": 21.053418920510506
+  }
+}

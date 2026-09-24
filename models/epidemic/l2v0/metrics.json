@@ -1,0 +1,26 @@
+{
+  "daily_cases": {
+    "cv_l2": 0.7978,
+    "cv_persistence": 0.5595,
+    "cv_per_cut": [
+      0.7961,
+      0.7995
+    ],
+    "insample_l2": 0.8436,
+    "variant": "lin",
+    "alpha": 3.0,
+    "sigma_proxy": 109.3051072679505
+  },
+  "hospital_load": {
+    "cv_l2": 0.6799,
+    "cv_persistence": 0.6548,
+    "cv_per_cut": [
+      0.705,
+      0.6548
+    ],
+    "insample_l2": 0.7943,
+    "variant": "int",
+    "alpha": 0.3,
+    "sigma_proxy": 42.881692906410684
+  }
+}

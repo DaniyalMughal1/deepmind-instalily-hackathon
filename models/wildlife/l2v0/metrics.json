@@ -1,0 +1,50 @@
+{
+  "prey_north": {
+    "cv_l2": 0.7825,
+    "cv_persistence": 0.5158,
+    "cv_per_cut": [
+      0.7568,
+      0.8081
+    ],
+    "insample_l2": 0.8793,
+    "variant": "int",
+    "alpha": 3.0,
+    "sigma_proxy": 48.592119572059026
+  },
+  "predator_north": {
+    "cv_l2": 0.9469,
+    "cv_persistence": 0.125,
+    "cv_per_cut": [
+      0.9462,
+      0.9477
+    ],
+    "insample_l2": 0.891,
+    "variant": "lin",
+    "alpha": 300.0,
+    "sigma_proxy": 1.0642552091101054
+  },
+  "prey_south": {
+    "cv_l2": 0.7962,
+    "cv_persistence": 0.5651,
+    "cv_per_cut": [
+      0.7683,
+      0.8242
+    ],
+    "insample_l2": 0.8795,
+    "variant": "int",
+    "alpha": 3.0,
+    "sigma_proxy": 39.205241838760266
+  },
+  "predator_south": {
+    "cv_l2": 0.9649,
+    "cv_persistence": 0.1263,
+    "cv_per_cut": [
+      0.9602,
+      0.9696
+    ],
+    "insample_l2": 0.977,
+    "variant": "lin",
+    "alpha": 1.0,
+    "sigma_proxy": 1.6054111741360855
+  }
+}

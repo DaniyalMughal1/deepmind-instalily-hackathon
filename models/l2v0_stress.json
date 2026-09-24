@@ -1,0 +1,103 @@
+{
+  "epidemic": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "daily_cases": 0.0,
+      "hospital_load": 0.0207
+    },
+    "projected_40_s": 0.04
+  },
+  "market": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "price": 0.0,
+      "volume": 0.0,
+      "depth": 0.0
+    },
+    "projected_40_s": 0.04
+  },
+  "traffic": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "flow_a": 0.0,
+      "flow_b": 0.0,
+      "speed_a": 0.0,
+      "speed_b": 0.0
+    },
+    "projected_40_s": 0.07
+  },
+  "power_grid": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "load": 0.0,
+      "frequency": 0.0,
+      "renewable_share": 0.0
+    },
+    "projected_40_s": 0.05
+  },
+  "supply_chain": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "shipments": 0.0,
+      "inventory_supplier": 0.0,
+      "inventory_retail": 0.0
+    },
+    "projected_40_s": 0.06
+  },
+  "wildlife": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "prey_north": 0.0,
+      "predator_north": 0.0,
+      "prey_south": 0.0,
+      "predator_south": 0.0
+    },
+    "projected_40_s": 0.05
+  },
+  "reservoir": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "level": 0.0,
+      "inflow": 0.0,
+      "outflow": 0.0,
+      "quality": 0.0
+    },
+    "projected_40_s": 0.06
+  },
+  "ad_auction": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "win_rate": 0.0,
+      "spend": 0.0,
+      "conversions": 0.0
+    },
+    "projected_40_s": 0.05
+  },
+  "social_contagion": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "adopters_a": 0.0,
+      "adopters_b": 0.0
+    },
+    "projected_40_s": 0.04
+  },
+  "hospital_queue": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "wait_time": 0.0,
+      "queue": 0.0,
+      "discharges": 0.0
+    },
+    "projected_40_s": 0.07
+  }
+}

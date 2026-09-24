@@ -1,0 +1,38 @@
+{
+  "shipments": {
+    "cv_l2": 0.6947,
+    "cv_persistence": 0.5198,
+    "cv_per_cut": [
+      0.6683,
+      0.721
+    ],
+    "insample_l2": 0.8463,
+    "variant": "int",
+    "alpha": 10.0,
+    "sigma_proxy": 13.875178884443109
+  },
+  "inventory_supplier": {
+    "cv_l2": 0.7412,
+    "cv_persistence": 0.1623,
+    "cv_per_cut": [
+      0.8942,
+      0.5883
+    ],
+    "insample_l2": 0.8022,
+    "variant": "int",
+    "alpha": 300.0,
+    "sigma_proxy": 50.245519476040776
+  },
+  "inventory_retail": {
+    "cv_l2": 0.6563,
+    "cv_persistence": 0.569,
+    "cv_per_cut": [
+      0.6877,
+      0.6248
+    ],
+    "insample_l2": 0.7515,
+    "variant": "lin",
+    "alpha": 10.0,
+    "sigma_proxy": 99.3447170019745
+  }
+}

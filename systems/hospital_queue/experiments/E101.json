@@ -1,0 +1,1267 @@
+{
+ "exp_id": "E101",
+ "system": "hospital_queue",
+ "kind": "contrast",
+ "contrast": "C1",
+ "name": "equal staff-hours, contiguous vs spaced overtime at fixed staffing",
+ "question": "equal staff-hours, contiguous vs spaced overtime at fixed staffing",
+ "hypotheses_and_signatures": "A fatigue (contiguous worse, post-overtime hangover) vs B handover/switching (spaced worse)",
+ "category_tags": [
+  "contrast",
+  "order"
+ ],
+ "sections": null,
+ "arms": {
+  "A": {
+   "length": 75,
+   "actions": [
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    }
+   ]
+  },
+  "B": {
+   "length": 75,
+   "actions": [
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 1.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    },
+    {
+     "staffing": 10.0,
+     "elective_scheduling": 20.0,
+     "diagnostic_allocation": 0.4,
+     "urgent_priority": 0.6,
+     "overtime": 0.0,
+     "followup_capacity": 0.0
+    }
+   ]
+  }
+ },
+ "y0": {
+  "mode": "A: typical (range midpoint); B: match A's actual initial",
+  "target": {
+   "discharges": [
+    11.5,
+    1.1666666666666667
+   ],
+   "queue": [
+    50.0,
+    6.666666666666667
+   ],
+   "wait_time": [
+    3.5,
+    0.5
+   ]
+  }
+ },
+ "long_run": false,
+ "prediction": {
+  "model": "l2v0",
+  "files": [
+   "E101_pred_A.npz",
+   "E101_pred_B.npz"
+  ],
+  "l2_arm_difference_sigma": {
+   "wait_time": 0.045,
+   "queue": 0.044,
+   "discharges": 0.078
+  },
+  "note": "L2 v0 is y0-blind and corridor-only: this is the NULL (memoryless, commutative-in-level) forecast"
+ },
+ "checks": {
+  "keys_bounds": "ok",
+  "lengths": "ok",
+  "budget": "ok",
+  "no_open_long": "ok",
+  "prediction": "ok"
+ },
+ "checks_passed": true,
+ "status": "proposed",
+ "created": "2026-09-24T10:20:08.109-04:00"
+}

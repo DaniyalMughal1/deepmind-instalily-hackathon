@@ -1,0 +1,793 @@
+{
+ "exp_id": "E102",
+ "system": "ad_auction",
+ "kind": "contrast",
+ "contrast": "C2",
+ "name": "static up/down sweeps of bid, breadth, budget (one 150-step run)",
+ "question": "static up/down sweeps of bid, breadth, budget (one 150-step run)",
+ "hypotheses_and_signatures": "static win_rate/spend maps, budget binding surface, segment kinks; A1 rival capital (up/down hysteresis)",
+ "category_tags": [
+  "contrast",
+  "composition"
+ ],
+ "sections": null,
+ "arms": {
+  "S": {
+   "length": 150,
+   "actions": [
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 4.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 2.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 1.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 0.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 1.0
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 1.0
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 1.0
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 1.0
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 1.0
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 1.0
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.775
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.33
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 3.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.1
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 100.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 40.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    },
+    {
+     "bid": 5.0,
+     "budget_cap": 10.0,
+     "targeting_breadth": 0.55
+    }
+   ]
+  }
+ },
+ "y0": {
+  "mode": "none (fixed hidden state; same-action arms are replicate-comparable)"
+ },
+ "long_run": false,
+ "prediction": {
+  "model": "l2v0",
+  "files": [
+   "E102_pred_S.npz"
+  ],
+  "l2_arm_difference_sigma": {},
+  "note": "L2 v0 is y0-blind and corridor-only: this is the NULL (memoryless, commutative-in-level) forecast"
+ },
+ "checks": {
+  "keys_bounds": "ok",
+  "lengths": "ok",
+  "budget": "ok",
+  "no_open_long": "ok",
+  "prediction": "ok"
+ },
+ "checks_passed": true,
+ "status": "proposed",
+ "created": "2026-09-24T10:20:07.975-04:00"
+}

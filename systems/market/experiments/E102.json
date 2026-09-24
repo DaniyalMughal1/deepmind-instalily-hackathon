@@ -1,0 +1,653 @@
+{
+ "exp_id": "E102",
+ "system": "market",
+ "kind": "contrast",
+ "contrast": "C2",
+ "name": "interest-then-tax vs tax-then-interest",
+ "question": "interest-then-tax vs tax-then-interest",
+ "hypotheses_and_signatures": "B adverse-move risk-capacity loss (persistent depth difference after the swap); C performance chasing (price overshoot/ringing); single-control gains + additivity",
+ "category_tags": [
+  "contrast",
+  "order"
+ ],
+ "sections": null,
+ "arms": {
+  "A": {
+   "length": 75,
+   "actions": [
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    }
+   ]
+  },
+  "B": {
+   "length": 75,
+   "actions": [
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.05
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.1,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    }
+   ]
+  }
+ },
+ "y0": {
+  "mode": "none (fixed hidden state; same-action arms are replicate-comparable)"
+ },
+ "long_run": false,
+ "prediction": {
+  "model": "l2v0",
+  "files": [
+   "E102_pred_A.npz",
+   "E102_pred_B.npz"
+  ],
+  "l2_arm_difference_sigma": {
+   "price": 0.0,
+   "volume": 0.0,
+   "depth": 0.0
+  },
+  "note": "L2 v0 is y0-blind and corridor-only: this is the NULL (memoryless, commutative-in-level) forecast"
+ },
+ "checks": {
+  "keys_bounds": "ok",
+  "lengths": "ok",
+  "budget": "ok",
+  "no_open_long": "ok",
+  "prediction": "ok"
+ },
+ "checks_passed": true,
+ "status": "proposed",
+ "created": "2026-09-24T10:20:07.546-04:00"
+}

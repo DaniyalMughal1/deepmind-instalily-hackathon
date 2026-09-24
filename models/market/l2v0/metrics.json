@@ -1,0 +1,38 @@
+{
+  "price": {
+    "cv_l2": 0.6594,
+    "cv_persistence": 0.2946,
+    "cv_per_cut": [
+      0.6879,
+      0.6309
+    ],
+    "insample_l2": 0.8614,
+    "variant": "int",
+    "alpha": 30.0,
+    "sigma_proxy": 8.821635187079984
+  },
+  "volume": {
+    "cv_l2": 0.9774,
+    "cv_persistence": 0.0538,
+    "cv_per_cut": [
+      0.9774,
+      0.9774
+    ],
+    "insample_l2": 0.9756,
+    "variant": "int",
+    "alpha": 10.0,
+    "sigma_proxy": 4.436606940660132
+  },
+  "depth": {
+    "cv_l2": 0.929,
+    "cv_persistence": 0.6873,
+    "cv_per_cut": [
+      0.9396,
+      0.9184
+    ],
+    "insample_l2": 0.975,
+    "variant": "int",
+    "alpha": 1.0,
+    "sigma_proxy": 19.165492026387128
+  }
+}

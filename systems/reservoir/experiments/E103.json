@@ -1,0 +1,6995 @@
+{
+ "exp_id": "E103",
+ "system": "reservoir",
+ "kind": "long_run",
+ "contrast": "LR",
+ "name": "SLOW long run (one sitting, no resets)",
+ "question": "SLOW long run (one sitting, no resets)",
+ "hypotheses_and_signatures": "twin_head: replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant; interior_hold: 300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants); r_anchor: r level after sustained load: stress-history-dependent recovery equilibrium; recovery_ladder: 5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category); oat_block: each control alone to p (order [np.str_('release_rate'), np.str_('withdrawal_depth'), np.str_('aeration'), np.str_('irrigation_allocation')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics; aprbs: random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage",
+ "category_tags": [
+  "long_run",
+  "sustained",
+  "recovery",
+  "composition",
+  "order"
+ ],
+ "sections": [
+  {
+   "name": "twin_head",
+   "length": 120,
+   "purpose": "replay pilot's first 120 actions from the opposite-quantile y0: y0 memory time; exact replicate / determinism check if y0 is irrelevant"
+  },
+  {
+   "name": "interior_hold",
+   "length": 300,
+   "purpose": "300-step hold at the corridor midpoint: sustained equilibrium away from r/p, slow drift (fatigue/depletion/wear/learning time constants)"
+  },
+  {
+   "name": "r_anchor",
+   "length": 60,
+   "purpose": "r level after sustained load: stress-history-dependent recovery equilibrium"
+  },
+  {
+   "name": "recovery_ladder",
+   "length": 276,
+   "purpose": "5 pulses (lam=1.0, 0.7, 3 x U[0.7,1] per control) x 20 with shuffled rests {3,8,20,45,100}: fatigue/depletion vs rest length (recovery category)"
+  },
+  {
+   "name": "oat_block",
+   "length": 150,
+   "purpose": "each control alone to p (order [np.str_('release_rate'), np.str_('withdrawal_depth'), np.str_('aeration'), np.str_('irrigation_allocation')]) 15 on/15 off, then all: per-control gains, additivity/interaction (composition category), control semantics"
+  },
+  {
+   "name": "aprbs",
+   "length": 244,
+   "purpose": "random multilevel steps (r/p family, Sobol interior, corners; 1/2/all controls switch): coverage"
+  }
+ ],
+ "arms": {
+  "L": {
+   "length": 1150,
+   "actions": [
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 7.0,
+     "irrigation_allocation": 4.0,
+     "withdrawal_depth": 0.5,
+     "aeration": 0.5
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 9.24041535133474,
+     "irrigation_allocation": 6.907546276979108,
+     "withdrawal_depth": 0.8219347277026638,
+     "aeration": 0.126955186841626
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 10.320731239091266,
+     "irrigation_allocation": 6.573027082079936,
+     "withdrawal_depth": 0.7455960130798293,
+     "aeration": 0.10710863894522737
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 9.0,
+     "irrigation_allocation": 5.6,
+     "withdrawal_depth": 0.7,
+     "aeration": 0.30000000000000004
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 10.710691974514171,
+     "irrigation_allocation": 6.4243761603572995,
+     "withdrawal_depth": 0.9686650271823405,
+     "aeration": 0.2755411704115124
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 12.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 0.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 0.0,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 6.937414661049843,
+     "withdrawal_depth": 0.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 2.0,
+     "irrigation_allocation": 8.0,
+     "withdrawal_depth": 1.0,
+     "aeration": 1.0
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.38059753831475973
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    },
+    {
+     "release_rate": 10.50254600867629,
+     "irrigation_allocation": 0.9339516311883926,
+     "withdrawal_depth": 0.6217180117964745,
+     "aeration": 0.08893011366013936
+    }
+   ]
+  }
+ },
+ "y0": {
+  "mode": "opposite_of_pilot",
+  "target": {
+   "inflow": [
+    10.171762728775866,
+    0.6666666666666666
+   ],
+   "level": [
+    542.5481975983948,
+    33.333333333333336
+   ],
+   "outflow": [
+    6.855320650938738,
+    0.6666666666666666
+   ],
+   "quality": [
+    0.924167040078155,
+    0.026666666666666655
+   ]
+  }
+ },
+ "long_run": true,
+ "prediction": {
+  "model": "l2v0",
+  "files": [
+   "E103_pred_L.npz"
+  ],
+  "l2_arm_difference_sigma": {},
+  "note": "L2 v0 is y0-blind and corridor-only: this is the NULL (memoryless, commutative-in-level) forecast"
+ },
+ "checks": {
+  "keys_bounds": "ok",
+  "lengths": "ok",
+  "budget": "ok",
+  "no_open_long": "ok",
+  "prediction": "ok"
+ },
+ "checks_passed": true,
+ "status": "proposed",
+ "created": "2026-09-24T10:20:07.903-04:00"
+}

@@ -1,0 +1,38 @@
+{
+  "win_rate": {
+    "cv_l2": 0.7923,
+    "cv_persistence": 0.8917,
+    "cv_per_cut": [
+      0.7947,
+      0.7899
+    ],
+    "insample_l2": 0.9651,
+    "variant": "int",
+    "alpha": 0.3,
+    "sigma_proxy": 0.12131350040241574
+  },
+  "spend": {
+    "cv_l2": 0.8161,
+    "cv_persistence": 0.8045,
+    "cv_per_cut": [
+      0.8369,
+      0.7953
+    ],
+    "insample_l2": 0.9777,
+    "variant": "int",
+    "alpha": 0.3,
+    "sigma_proxy": 14.98792760379551
+  },
+  "conversions": {
+    "cv_l2": 0.7948,
+    "cv_persistence": 0.3624,
+    "cv_per_cut": [
+      0.7907,
+      0.799
+    ],
+    "insample_l2": 0.8514,
+    "variant": "int",
+    "alpha": 10.0,
+    "sigma_proxy": 1.1532324459809038
+  }
+}
