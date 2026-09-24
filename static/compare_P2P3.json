@@ -1,0 +1,1367 @@
+{
+ "epidemic": {
+  "E101": {
+   "name": "masks only vs closure only (matched y0 and timing)",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.6804,
+     "persistence": 0.4944,
+     "l2_by_obs": {
+      "daily_cases": 0.725,
+      "hospital_load": 0.636
+     }
+    },
+    "B": {
+     "l2": 0.6893,
+     "persistence": 0.4306,
+     "l2_by_obs": {
+      "daily_cases": 0.751,
+      "hospital_load": 0.627
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "daily_cases": 1.23,
+    "hospital_load": 0.134
+   },
+   "effect_detected": [
+    "daily_cases",
+    "hospital_load"
+   ],
+   "y0_mismatch_rel": {
+    "daily_cases": 0.075,
+    "hospital_load": 0.013
+   },
+   "identical_prefix_steps": 10,
+   "prefix_diff_sigma_n": {
+    "daily_cases": 33.06,
+    "hospital_load": 2.02
+   }
+  },
+  "E102": {
+   "name": "vaccination before vs after a restriction pulse",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.6808,
+     "persistence": 0.4654,
+     "l2_by_obs": {
+      "daily_cases": 0.764,
+      "hospital_load": 0.598
+     }
+    },
+    "B": {
+     "l2": 0.5392,
+     "persistence": 0.4892,
+     "l2_by_obs": {
+      "daily_cases": 0.523,
+      "hospital_load": 0.555
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "daily_cases": 1.343,
+    "hospital_load": 0.191
+   },
+   "effect_detected": [
+    "daily_cases",
+    "hospital_load"
+   ],
+   "y0_mismatch_rel": {
+    "daily_cases": 0.026,
+    "hospital_load": 0.025
+   },
+   "identical_prefix_steps": 5,
+   "prefix_diff_sigma_n": {
+    "daily_cases": 7.29,
+    "hospital_load": 2.12
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.6853,
+     "persistence": 0.6912,
+     "l2_by_obs": {
+      "daily_cases": 0.783,
+      "hospital_load": 0.588
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.7089,
+    "interior_hold": 0.7752,
+    "r_anchor": 0.7708,
+    "recovery_ladder": 0.6404,
+    "oat_block": 0.5259,
+    "aprbs": 0.6728
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "daily_cases": {
+     "t1_20": 155.0,
+     "t21_60": 91.2,
+     "t61_120": 8.2,
+     "y0_pilot": 209.498,
+     "y0_twin": 153.697
+    },
+    "hospital_load": {
+     "t1_20": 35.1,
+     "t21_60": 0.9,
+     "t61_120": 20.3,
+     "y0_pilot": 32.629,
+     "y0_twin": 61.468
+    }
+   }
+  }
+ },
+ "market": {
+  "E101": {
+   "name": "short vs long rest between two identical pulses",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.8468,
+     "persistence": 0.4767,
+     "l2_by_obs": {
+      "price": 0.715,
+      "volume": 0.899,
+      "depth": 0.927
+     }
+    },
+    "B": {
+     "l2": 0.8743,
+     "persistence": 0.4367,
+     "l2_by_obs": {
+      "price": 0.766,
+      "volume": 0.934,
+      "depth": 0.923
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "price": 0.769,
+    "volume": 0.125,
+    "depth": 0.1
+   },
+   "effect_detected": [
+    "price",
+    "volume"
+   ],
+   "y0_mismatch_rel": {
+    "price": 0.402,
+    "volume": 0.264,
+    "depth": 0.086
+   },
+   "identical_prefix_steps": 30,
+   "prefix_diff_sigma_n": {
+    "price": 22.95,
+    "volume": 116.04,
+    "depth": 8.81
+   }
+  },
+  "E102": {
+   "name": "interest-then-tax vs tax-then-interest",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.729,
+     "persistence": 0.3425,
+     "l2_by_obs": {
+      "price": 0.666,
+      "volume": 0.872,
+      "depth": 0.648
+     }
+    },
+    "B": {
+     "l2": 0.7067,
+     "persistence": 0.4203,
+     "l2_by_obs": {
+      "price": 0.56,
+      "volume": 0.882,
+      "depth": 0.678
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "price": 1.259,
+    "volume": 0.159,
+    "depth": 1.51
+   },
+   "effect_detected": [
+    "price",
+    "volume",
+    "depth"
+   ],
+   "y0_mismatch_rel": {
+    "price": 0.615,
+    "volume": 0.039,
+    "depth": 0.001
+   },
+   "identical_prefix_steps": 10,
+   "prefix_diff_sigma_n": {
+    "price": 44.21,
+    "volume": 80.33,
+    "depth": 2.4
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.8031,
+     "persistence": 0.29,
+     "l2_by_obs": {
+      "price": 0.694,
+      "volume": 0.945,
+      "depth": 0.77
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.868,
+    "interior_hold": 0.74,
+    "r_anchor": 0.7806,
+    "recovery_ladder": 0.8585,
+    "oat_block": 0.7953,
+    "aprbs": 0.7962
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "price": {
+     "t1_20": 40.9,
+     "t21_60": 17.8,
+     "t61_120": 1.7,
+     "y0_pilot": 106.516,
+     "y0_twin": 94.048
+    },
+    "volume": {
+     "t1_20": 434.5,
+     "t21_60": 36.5,
+     "t61_120": 5.9,
+     "y0_pilot": 80.074,
+     "y0_twin": 112.124
+    },
+    "depth": {
+     "t1_20": 46.9,
+     "t21_60": 6.5,
+     "t61_120": 1.7,
+     "y0_pilot": 82.974,
+     "y0_twin": 114.018
+    }
+   }
+  }
+ },
+ "traffic": {
+  "E101": {
+   "name": "clearance vs signal reversal after stopping arrivals",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.6916,
+     "persistence": 0.3747,
+     "l2_by_obs": {
+      "flow_a": 0.719,
+      "flow_b": 0.572,
+      "speed_a": 0.764,
+      "speed_b": 0.712
+     }
+    },
+    "B": {
+     "l2": 0.657,
+     "persistence": 0.3643,
+     "l2_by_obs": {
+      "flow_a": 0.549,
+      "flow_b": 0.655,
+      "speed_a": 0.78,
+      "speed_b": 0.644
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "flow_a": 1.547,
+    "flow_b": 0.645,
+    "speed_a": 0.071,
+    "speed_b": 2.088
+   },
+   "effect_detected": [
+    "flow_a",
+    "flow_b",
+    "speed_b"
+   ],
+   "y0_mismatch_rel": {
+    "flow_a": 0.127,
+    "flow_b": 0.519,
+    "speed_a": 0.388,
+    "speed_b": 0.489
+   },
+   "identical_prefix_steps": 25,
+   "prefix_diff_sigma_n": {
+    "flow_a": 1903.3,
+    "flow_b": 3417.84,
+    "speed_a": 10.74,
+    "speed_b": 10.43
+   }
+  },
+  "E102": {
+   "name": "toll vs ramp preparation before the same stress probe",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.7845,
+     "persistence": 0.3952,
+     "l2_by_obs": {
+      "flow_a": 0.751,
+      "flow_b": 0.776,
+      "speed_a": 0.818,
+      "speed_b": 0.792
+     }
+    },
+    "B": {
+     "l2": 0.7296,
+     "persistence": 0.4136,
+     "l2_by_obs": {
+      "flow_a": 0.693,
+      "flow_b": 0.647,
+      "speed_a": 0.79,
+      "speed_b": 0.789
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "flow_a": 1.133,
+    "flow_b": 1.21,
+    "speed_a": 0.945,
+    "speed_b": 1.133
+   },
+   "effect_detected": [
+    "flow_a",
+    "flow_b",
+    "speed_a",
+    "speed_b"
+   ],
+   "y0_mismatch_rel": {
+    "flow_a": 0.648,
+    "flow_b": 0.797,
+    "speed_a": 0.305,
+    "speed_b": 0.005
+   },
+   "identical_prefix_steps": 10,
+   "prefix_diff_sigma_n": {
+    "flow_a": 1.27,
+    "flow_b": 1.14,
+    "speed_a": 11.98,
+    "speed_b": 1.25
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.7545,
+     "persistence": 0.4128,
+     "l2_by_obs": {
+      "flow_a": 0.757,
+      "flow_b": 0.741,
+      "speed_a": 0.747,
+      "speed_b": 0.772
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.9525,
+    "interior_hold": 0.7568,
+    "r_anchor": 0.8517,
+    "recovery_ladder": 0.7095,
+    "oat_block": 0.799,
+    "aprbs": 0.6065
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "flow_a": {
+     "t1_20": 0.9,
+     "t21_60": 1.0,
+     "t61_120": 3.0,
+     "y0_pilot": 31.795,
+     "y0_twin": 42.373
+    },
+    "flow_b": {
+     "t1_20": 1.3,
+     "t21_60": 1.6,
+     "t61_120": 1.9,
+     "y0_pilot": 34.376,
+     "y0_twin": 42.077
+    },
+    "speed_a": {
+     "t1_20": 12.2,
+     "t21_60": 1.0,
+     "t61_120": 0.8,
+     "y0_pilot": 33.759,
+     "y0_twin": 42.654
+    },
+    "speed_b": {
+     "t1_20": 4.9,
+     "t21_60": 1.6,
+     "t61_120": 1.1,
+     "y0_pilot": 37.693,
+     "y0_twin": 35.439
+    }
+   }
+  }
+ },
+ "power_grid": {
+  "E101": {
+   "name": "long vs short price pulse",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.5815,
+     "persistence": 0.5584,
+     "l2_by_obs": {
+      "load": 0.496,
+      "frequency": 0.417,
+      "renewable_share": 0.832
+     }
+    },
+    "B": {
+     "l2": 0.6798,
+     "persistence": 0.5275,
+     "l2_by_obs": {
+      "load": 0.608,
+      "frequency": 0.522,
+      "renewable_share": 0.909
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "load": 2.549,
+    "frequency": 3.477,
+    "renewable_share": 0.302
+   },
+   "effect_detected": [
+    "load",
+    "frequency",
+    "renewable_share"
+   ],
+   "y0_mismatch_rel": {
+    "load": 0.755,
+    "frequency": 0.359,
+    "renewable_share": 0.701
+   },
+   "identical_prefix_steps": 20,
+   "prefix_diff_sigma_n": {
+    "load": 17.13,
+    "frequency": 7.96,
+    "renewable_share": 11.19
+   }
+  },
+  "E102": {
+   "name": "second dispatch with vs without charging in between",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.4817,
+     "persistence": 0.4763,
+     "l2_by_obs": {
+      "load": 0.689,
+      "frequency": 0.285,
+      "renewable_share": 0.471
+     }
+    },
+    "B": {
+     "l2": 0.4788,
+     "persistence": 0.4808,
+     "l2_by_obs": {
+      "load": 0.641,
+      "frequency": 0.281,
+      "renewable_share": 0.514
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "load": 0.206,
+    "frequency": 0.063,
+    "renewable_share": 0.26
+   },
+   "effect_detected": [
+    "load",
+    "renewable_share"
+   ],
+   "y0_mismatch_rel": {
+    "load": 0.177,
+    "frequency": 0.684,
+    "renewable_share": 0.71
+   },
+   "identical_prefix_steps": 30,
+   "prefix_diff_sigma_n": {
+    "load": 2.86,
+    "frequency": 1.2,
+    "renewable_share": 1.08
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.6345,
+     "persistence": 0.537,
+     "l2_by_obs": {
+      "load": 0.663,
+      "frequency": 0.495,
+      "renewable_share": 0.745
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.7828,
+    "interior_hold": 0.594,
+    "r_anchor": 0.7359,
+    "recovery_ladder": 0.6525,
+    "oat_block": 0.6525,
+    "aprbs": 0.555
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "load": {
+     "t1_20": 0.3,
+     "t21_60": 0.1,
+     "t61_120": 0.1,
+     "y0_pilot": 104.161,
+     "y0_twin": 103.98
+    },
+    "frequency": {
+     "t1_20": 1.6,
+     "t21_60": 0.9,
+     "t61_120": 0.8,
+     "y0_pilot": 50.113,
+     "y0_twin": 49.846
+    },
+    "renewable_share": {
+     "t1_20": 2.2,
+     "t21_60": 1.1,
+     "t61_120": 1.1,
+     "y0_pilot": 0.264,
+     "y0_twin": 0.33
+    }
+   }
+  }
+ },
+ "supply_chain": {
+  "E101": {
+   "name": "rush before vs after dispatch (equal orders)",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.6141,
+     "persistence": 0.5311,
+     "l2_by_obs": {
+      "shipments": 0.63,
+      "inventory_supplier": 0.423,
+      "inventory_retail": 0.789
+     }
+    },
+    "B": {
+     "l2": 0.6207,
+     "persistence": 0.469,
+     "l2_by_obs": {
+      "shipments": 0.663,
+      "inventory_supplier": 0.464,
+      "inventory_retail": 0.735
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "shipments": 1.068,
+    "inventory_supplier": 2.214,
+    "inventory_retail": 0.465
+   },
+   "effect_detected": [
+    "shipments",
+    "inventory_supplier",
+    "inventory_retail"
+   ],
+   "y0_mismatch_rel": {
+    "shipments": 0.058,
+    "inventory_supplier": 0.049,
+    "inventory_retail": 0.205
+   },
+   "identical_prefix_steps": 5,
+   "prefix_diff_sigma_n": {
+    "shipments": 1.39,
+    "inventory_supplier": 1.3,
+    "inventory_retail": 2760.13
+   }
+  },
+  "E102": {
+   "name": "equal orders, opposite production sequences",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.4754,
+     "persistence": 0.6128,
+     "l2_by_obs": {
+      "shipments": 0.526,
+      "inventory_supplier": 0.217,
+      "inventory_retail": 0.683
+     }
+    },
+    "B": {
+     "l2": 0.5619,
+     "persistence": 0.5429,
+     "l2_by_obs": {
+      "shipments": 0.553,
+      "inventory_supplier": 0.304,
+      "inventory_retail": 0.828
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "shipments": 0.467,
+    "inventory_supplier": 2.512,
+    "inventory_retail": 0.769
+   },
+   "effect_detected": [
+    "shipments",
+    "inventory_supplier",
+    "inventory_retail"
+   ],
+   "y0_mismatch_rel": {
+    "shipments": 0.083,
+    "inventory_supplier": 0.102,
+    "inventory_retail": 0.032
+   },
+   "identical_prefix_steps": 5,
+   "prefix_diff_sigma_n": {
+    "shipments": 0.76,
+    "inventory_supplier": 2.66,
+    "inventory_retail": 460.57
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.5762,
+     "persistence": 0.3937,
+     "l2_by_obs": {
+      "shipments": 0.694,
+      "inventory_supplier": 0.597,
+      "inventory_retail": 0.438
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.8437,
+    "interior_hold": 0.3547,
+    "r_anchor": 0.5514,
+    "recovery_ladder": 0.5993,
+    "oat_block": 0.7569,
+    "aprbs": 0.5301
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "shipments": {
+     "t1_20": 0.9,
+     "t21_60": 0.6,
+     "t61_120": 10.3,
+     "y0_pilot": 23.315,
+     "y0_twin": 33.732
+    },
+    "inventory_supplier": {
+     "t1_20": 2.8,
+     "t21_60": 0.8,
+     "t61_120": 0.9,
+     "y0_pilot": 100.165,
+     "y0_twin": 95.136
+    },
+    "inventory_retail": {
+     "t1_20": 3016.9,
+     "t21_60": 1.2,
+     "t61_120": 12.3,
+     "y0_pilot": 83.951,
+     "y0_twin": 118.672
+    }
+   }
+  }
+ },
+ "wildlife": {
+  "E101": {
+   "name": "harvest before vs after protection (equal harvest)",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.6465,
+     "persistence": 0.3741,
+     "l2_by_obs": {
+      "prey_north": 0.588,
+      "predator_north": 0.637,
+      "prey_south": 0.595,
+      "predator_south": 0.766
+     }
+    },
+    "B": {
+     "l2": 0.7078,
+     "persistence": 0.4102,
+     "l2_by_obs": {
+      "prey_north": 0.722,
+      "predator_north": 0.603,
+      "prey_south": 0.706,
+      "predator_south": 0.8
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "prey_north": 1.0,
+    "predator_north": 0.454,
+    "prey_south": 1.382,
+    "predator_south": 0.305
+   },
+   "effect_detected": [
+    "prey_north",
+    "predator_north",
+    "prey_south",
+    "predator_south"
+   ],
+   "y0_mismatch_rel": {
+    "prey_north": 0.006,
+    "predator_north": 0.057,
+    "prey_south": 0.172,
+    "predator_south": 0.107
+   },
+   "identical_prefix_steps": 5,
+   "prefix_diff_sigma_n": {
+    "prey_north": 1.4,
+    "predator_north": 27.62,
+    "prey_south": 12.15,
+    "predator_south": 61.4
+   }
+  },
+  "E102": {
+   "name": "habitat recovery with corridor closed vs open",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.785,
+     "persistence": 0.3842,
+     "l2_by_obs": {
+      "prey_north": 0.833,
+      "predator_north": 0.615,
+      "prey_south": 0.828,
+      "predator_south": 0.863
+     }
+    },
+    "B": {
+     "l2": 0.7448,
+     "persistence": 0.4259,
+     "l2_by_obs": {
+      "prey_north": 0.833,
+      "predator_north": 0.604,
+      "prey_south": 0.906,
+      "predator_south": 0.637
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "prey_north": 0.494,
+    "predator_north": 0.73,
+    "prey_south": 0.317,
+    "predator_south": 0.554
+   },
+   "effect_detected": [
+    "prey_north",
+    "predator_north",
+    "prey_south",
+    "predator_south"
+   ],
+   "y0_mismatch_rel": {
+    "prey_north": 0.076,
+    "predator_north": 0.06,
+    "prey_south": 0.005,
+    "predator_south": 0.101
+   },
+   "identical_prefix_steps": 25,
+   "prefix_diff_sigma_n": {
+    "prey_north": 5.47,
+    "predator_north": 14.48,
+    "prey_south": 1.66,
+    "predator_south": 31.09
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.8255,
+     "persistence": 0.3701,
+     "l2_by_obs": {
+      "prey_north": 0.738,
+      "predator_north": 0.908,
+      "prey_south": 0.722,
+      "predator_south": 0.934
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.7996,
+    "interior_hold": 0.8448,
+    "r_anchor": 0.8304,
+    "recovery_ladder": 0.8532,
+    "oat_block": 0.8376,
+    "aprbs": 0.7816
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "prey_north": {
+     "t1_20": 33.3,
+     "t21_60": 11.2,
+     "t61_120": 1.8,
+     "y0_pilot": 87.257,
+     "y0_twin": 77.465
+    },
+    "predator_north": {
+     "t1_20": 149.3,
+     "t21_60": 42.4,
+     "t61_120": 9.1,
+     "y0_pilot": 9.588,
+     "y0_twin": 12.991
+    },
+    "prey_south": {
+     "t1_20": 13.7,
+     "t21_60": 3.6,
+     "t61_120": 1.2,
+     "y0_pilot": 80.113,
+     "y0_twin": 84.15
+    },
+    "predator_south": {
+     "t1_20": 231.3,
+     "t21_60": 69.3,
+     "t61_120": 14.2,
+     "y0_pilot": 13.249,
+     "y0_twin": 9.096
+    }
+   }
+  }
+ },
+ "reservoir": {
+  "E101": {
+   "name": "equal-volume irrigation-only vs release-only",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.6934,
+     "persistence": 0.43,
+     "l2_by_obs": {
+      "level": 0.57,
+      "inflow": 0.951,
+      "outflow": 0.583,
+      "quality": 0.669
+     }
+    },
+    "B": {
+     "l2": 0.6831,
+     "persistence": 0.4205,
+     "l2_by_obs": {
+      "level": 0.54,
+      "inflow": 0.954,
+      "outflow": 0.577,
+      "quality": 0.661
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "level": 0.195,
+    "inflow": 0.055,
+    "outflow": 0.044,
+    "quality": 0.128
+   },
+   "effect_detected": [
+    "level",
+    "quality"
+   ],
+   "y0_mismatch_rel": {
+    "level": 0.078,
+    "inflow": 0.146,
+    "outflow": 0.091,
+    "quality": 0.065
+   },
+   "identical_prefix_steps": 10,
+   "prefix_diff_sigma_n": {
+    "level": 4.76,
+    "inflow": 1.66,
+    "outflow": 0.23,
+    "quality": 1.47
+   }
+  },
+  "E102": {
+   "name": "deep flush then aerate vs aerate then deep flush (after unaerated hold)",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.7747,
+     "persistence": 0.3814,
+     "l2_by_obs": {
+      "level": 0.812,
+      "inflow": 0.937,
+      "outflow": 0.614,
+      "quality": 0.735
+     }
+    },
+    "B": {
+     "l2": 0.7897,
+     "persistence": 0.3687,
+     "l2_by_obs": {
+      "level": 0.863,
+      "inflow": 0.945,
+      "outflow": 0.615,
+      "quality": 0.736
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "level": 0.425,
+    "inflow": 0.032,
+    "outflow": 1.032,
+    "quality": 0.393
+   },
+   "effect_detected": [
+    "level",
+    "outflow",
+    "quality"
+   ],
+   "y0_mismatch_rel": {
+    "level": 0.177,
+    "inflow": 0.105,
+    "outflow": 0.022,
+    "quality": 0.077
+   },
+   "identical_prefix_steps": 25,
+   "prefix_diff_sigma_n": {
+    "level": 6.83,
+    "inflow": 1.38,
+    "outflow": 0.23,
+    "quality": 1.19
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.7984,
+     "persistence": 0.4166,
+     "l2_by_obs": {
+      "level": 0.806,
+      "inflow": 0.929,
+      "outflow": 0.751,
+      "quality": 0.708
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.7864,
+    "interior_hold": 0.8281,
+    "r_anchor": 0.7974,
+    "recovery_ladder": 0.7619,
+    "oat_block": 0.8347,
+    "aprbs": 0.787
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "level": {
+     "t1_20": 20.0,
+     "t21_60": 17.3,
+     "t61_120": 1.4,
+     "y0_pilot": 457.452,
+     "y0_twin": 541.651
+    },
+    "inflow": {
+     "t1_20": 2.0,
+     "t21_60": 0.8,
+     "t61_120": 0.8,
+     "y0_pilot": 9.828,
+     "y0_twin": 10.187
+    },
+    "outflow": {
+     "t1_20": 0.2,
+     "t21_60": 23.9,
+     "t61_120": 9.6,
+     "y0_pilot": 5.145,
+     "y0_twin": 5.914
+    },
+    "quality": {
+     "t1_20": 3.9,
+     "t21_60": 1.3,
+     "t61_120": 1.1,
+     "y0_pilot": 0.796,
+     "y0_twin": 0.906
+    }
+   },
+   "inflow_phase_locked_corr": 0.995
+  }
+ },
+ "ad_auction": {
+  "E101": {
+   "name": "broad-then-narrow vs narrow-then-broad at equal non-binding budget",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.5643,
+     "persistence": 0.4112,
+     "l2_by_obs": {
+      "win_rate": 0.474,
+      "spend": 0.621,
+      "conversions": 0.598
+     }
+    },
+    "B": {
+     "l2": 0.5461,
+     "persistence": 0.4159,
+     "l2_by_obs": {
+      "win_rate": 0.446,
+      "spend": 0.585,
+      "conversions": 0.608
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "win_rate": 3.425,
+    "spend": 2.506,
+    "conversions": 1.573
+   },
+   "effect_detected": [
+    "win_rate",
+    "spend",
+    "conversions"
+   ],
+   "y0_mismatch_rel": {
+    "win_rate": 0.708,
+    "spend": 0.097,
+    "conversions": 0.383
+   },
+   "identical_prefix_steps": 10,
+   "prefix_diff_sigma_n": {
+    "win_rate": 0.73,
+    "spend": 1.87,
+    "conversions": 0.47
+   }
+  },
+  "E102": {
+   "name": "static up/down sweeps of bid, breadth, budget (one 150-step run)",
+   "kind": "contrast",
+   "arms": {
+    "S": {
+     "l2": 0.5713,
+     "persistence": 0.4652,
+     "l2_by_obs": {
+      "win_rate": 0.488,
+      "spend": 0.703,
+      "conversions": 0.523
+     }
+    }
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.7267,
+     "persistence": 0.508,
+     "l2_by_obs": {
+      "win_rate": 0.729,
+      "spend": 0.738,
+      "conversions": 0.713
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.9039,
+    "interior_hold": 0.7211,
+    "r_anchor": 0.908,
+    "recovery_ladder": 0.8598,
+    "oat_block": 0.7896,
+    "aprbs": 0.4539
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "win_rate": {
+     "t1_20": 1.4,
+     "t21_60": 1.0,
+     "t61_120": 1.0,
+     "y0_pilot": 0.266,
+     "y0_twin": 0.48
+    },
+    "spend": {
+     "t1_20": 1.2,
+     "t21_60": 0.8,
+     "t61_120": 2.3,
+     "y0_pilot": 14.362,
+     "y0_twin": 22.921
+    },
+    "conversions": {
+     "t1_20": 0.6,
+     "t21_60": 1.2,
+     "t61_120": 1.2,
+     "y0_pilot": 1.152,
+     "y0_twin": 0.703
+    }
+   }
+  }
+ },
+ "social_contagion": {
+  "E101": {
+   "name": "incentive before vs after recruitment",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.63,
+     "persistence": 0.6712,
+     "l2_by_obs": {
+      "adopters_a": 0.593,
+      "adopters_b": 0.667
+     }
+    },
+    "B": {
+     "l2": 0.5859,
+     "persistence": 0.5185,
+     "l2_by_obs": {
+      "adopters_a": 0.51,
+      "adopters_b": 0.661
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "adopters_a": 2.416,
+    "adopters_b": 1.505
+   },
+   "effect_detected": [
+    "adopters_a",
+    "adopters_b"
+   ],
+   "y0_mismatch_rel": {
+    "adopters_a": 0.078,
+    "adopters_b": 0.114
+   },
+   "identical_prefix_steps": 5,
+   "prefix_diff_sigma_n": {
+    "adopters_a": 19.97,
+    "adopters_b": 20.71
+   }
+  },
+  "E102": {
+   "name": "local vs bridge campaign",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.484,
+     "persistence": 0.4512,
+     "l2_by_obs": {
+      "adopters_a": 0.443,
+      "adopters_b": 0.525
+     }
+    },
+    "B": {
+     "l2": 0.5544,
+     "persistence": 0.5529,
+     "l2_by_obs": {
+      "adopters_a": 0.591,
+      "adopters_b": 0.518
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "adopters_a": 2.018,
+    "adopters_b": 1.256
+   },
+   "effect_detected": [
+    "adopters_a",
+    "adopters_b"
+   ],
+   "y0_mismatch_rel": {
+    "adopters_a": 0.001,
+    "adopters_b": 0.092
+   },
+   "identical_prefix_steps": 5,
+   "prefix_diff_sigma_n": {
+    "adopters_a": 1.13,
+    "adopters_b": 17.67
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.6129,
+     "persistence": 0.3806,
+     "l2_by_obs": {
+      "adopters_a": 0.641,
+      "adopters_b": 0.585
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.7633,
+    "interior_hold": 0.4593,
+    "r_anchor": 0.6081,
+    "recovery_ladder": 0.7601,
+    "oat_block": 0.7093,
+    "aprbs": 0.5259
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "adopters_a": {
+     "t1_20": 59.5,
+     "t21_60": 28.8,
+     "t61_120": 6.6,
+     "y0_pilot": 44.975,
+     "y0_twin": 55.725
+    },
+    "adopters_b": {
+     "t1_20": 135.6,
+     "t21_60": 82.7,
+     "t61_120": 45.6,
+     "y0_pilot": 49.344,
+     "y0_twin": 22.42
+    }
+   }
+  }
+ },
+ "hospital_queue": {
+  "E101": {
+   "name": "equal staff-hours, contiguous vs spaced overtime at fixed staffing",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.6818,
+     "persistence": 0.4695,
+     "l2_by_obs": {
+      "wait_time": 0.876,
+      "queue": 0.527,
+      "discharges": 0.642
+     }
+    },
+    "B": {
+     "l2": 0.6687,
+     "persistence": 0.4616,
+     "l2_by_obs": {
+      "wait_time": 0.871,
+      "queue": 0.513,
+      "discharges": 0.623
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "wait_time": 0.208,
+    "queue": 0.159,
+    "discharges": 0.561
+   },
+   "effect_detected": [
+    "wait_time",
+    "queue",
+    "discharges"
+   ],
+   "y0_mismatch_rel": {
+    "wait_time": 0.096,
+    "queue": 0.056,
+    "discharges": 0.071
+   },
+   "identical_prefix_steps": 19,
+   "prefix_diff_sigma_n": {
+    "wait_time": 0.84,
+    "queue": 1.42,
+    "discharges": 1.33
+   }
+  },
+  "E102": {
+   "name": "follow-up vs none after the same discharge burst",
+   "kind": "contrast",
+   "arms": {
+    "A": {
+     "l2": 0.6276,
+     "persistence": 0.4855,
+     "l2_by_obs": {
+      "wait_time": 0.769,
+      "queue": 0.49,
+      "discharges": 0.624
+     }
+    },
+    "B": {
+     "l2": 0.6679,
+     "persistence": 0.4811,
+     "l2_by_obs": {
+      "wait_time": 0.88,
+      "queue": 0.551,
+      "discharges": 0.572
+     }
+    }
+   },
+   "effect_beyond_null_sigma": {
+    "wait_time": 0.311,
+    "queue": 0.337,
+    "discharges": 0.354
+   },
+   "effect_detected": [
+    "wait_time",
+    "queue",
+    "discharges"
+   ],
+   "y0_mismatch_rel": {
+    "wait_time": 0.036,
+    "queue": 0.026,
+    "discharges": 0.073
+   },
+   "identical_prefix_steps": 20,
+   "prefix_diff_sigma_n": {
+    "wait_time": 0.76,
+    "queue": 1.25,
+    "discharges": 0.09
+   }
+  },
+  "E103": {
+   "name": "SLOW long run (one sitting, no resets)",
+   "kind": "long_run",
+   "arms": {
+    "L": {
+     "l2": 0.7525,
+     "persistence": 0.4992,
+     "l2_by_obs": {
+      "wait_time": 0.741,
+      "queue": 0.764,
+      "discharges": 0.752
+     }
+    }
+   },
+   "section_l2": {
+    "twin_head": 0.8918,
+    "interior_hold": 0.8299,
+    "r_anchor": 0.8268,
+    "recovery_ladder": 0.8147,
+    "oat_block": 0.6822,
+    "aprbs": 0.498
+   },
+   "twin_head_vs_pilot_sigma_n": {
+    "wait_time": {
+     "t1_20": 2.6,
+     "t21_60": 0.1,
+     "t61_120": 0.1,
+     "y0_pilot": 2.869,
+     "y0_twin": 4.162
+    },
+    "queue": {
+     "t1_20": 4.9,
+     "t21_60": 0.1,
+     "t61_120": 0.2,
+     "y0_pilot": 54.141,
+     "y0_twin": 42.86
+    },
+    "discharges": {
+     "t1_20": 2.3,
+     "t21_60": 0.0,
+     "t61_120": 0.0,
+     "y0_pilot": 12.634,
+     "y0_twin": 10.459
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "v1": 0.7329,
+ "v0": 0.7027,
+ "persistence": 0.627,
+ "v1_fc": 0.6444,
+ "v0_fc": 0.6914,
+ "pers_fc": 0.5846,
+ "v1_loro": 0.7861,
+ "v0_loro": 0.7095,
+ "pers_loro": 0.6525,
+ "gain_v1_minus_v0": 0.0302,
+ "p_gain_pos": 0.892,
+ "promote_v1": true,
+ "beats_persistence": true,
+ "config": {
+  "shipments": {
+   "y0": false,
+   "pcq": 8,
+   "alpha": 1000.0
+  },
+  "inventory_supplier": {
+   "y0": false,
+   "pcq": 8,
+   "alpha": 100.0
+  },
+  "inventory_retail": {
+   "y0": true,
+   "pcq": 0,
+   "alpha": 100.0
+  }
+ },
+ "per_obs_v1": {
+  "shipments": 0.7333,
+  "inventory_supplier": 0.7012,
+  "inventory_retail": 0.7642
+ },
+ "folds": [
+  "fc:400",
+  "fc:700",
+  "fc:1000",
+  "loro:E101B",
+  "loro:P1",
+  "loro:E101A",
+  "loro:E102A",
+  "loro:E102B"
+ ],
+ "exported_arch": "per_control"
+}

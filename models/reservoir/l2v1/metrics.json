@@ -1,0 +1,54 @@
+{
+ "v1": 0.7727,
+ "v0": 0.7878,
+ "persistence": 0.4063,
+ "v1_fc": 0.7696,
+ "v0_fc": 0.8119,
+ "pers_fc": 0.4422,
+ "v1_loro": 0.7746,
+ "v0_loro": 0.7734,
+ "pers_loro": 0.3847,
+ "gain_v1_minus_v0": -0.0151,
+ "p_gain_pos": 0.085,
+ "promote_v1": false,
+ "beats_persistence": true,
+ "config": {
+  "level": {
+   "y0": false,
+   "pcq": 0,
+   "alpha": 100.0
+  },
+  "inflow": {
+   "y0": false,
+   "pcq": 0,
+   "alpha": 10.0
+  },
+  "outflow": {
+   "y0": false,
+   "pcq": 0,
+   "alpha": 100.0
+  },
+  "quality": {
+   "y0": false,
+   "pcq": 0,
+   "alpha": 1.0
+  }
+ },
+ "per_obs_v1": {
+  "level": 0.7086,
+  "inflow": 0.9571,
+  "outflow": 0.6924,
+  "quality": 0.7329
+ },
+ "folds": [
+  "fc:400",
+  "fc:700",
+  "fc:1000",
+  "loro:P1",
+  "loro:E101A",
+  "loro:E101B",
+  "loro:E102A",
+  "loro:E102B"
+ ],
+ "exported_arch": "corridor (v0 architecture refit on all runs; per-control lost CV)"
+}

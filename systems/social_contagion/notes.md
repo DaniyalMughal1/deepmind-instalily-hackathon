@@ -27,3 +27,8 @@
 - Steady growth under r (a: ~40->77 over 200 ticks, unsettled); pulse accelerates to ~195; after the pulse a sharp churn drop to ~55 then slow regrowth -> strong memory (-93 sigma) + autonomous S-curve dynamics. G1=SLOW.
 - Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
 - Documents did not change any pilot assumption.
+
+### 2026-09-24 P2 contrasts + P3 long run (compared with saved L2 v0 predictions)
+- Twin head: long y0 memory (adopters_b 135->83->46 sigma_n over 120 steps). C2: b keeps rising after the bridge campaign stops (slope +1.04/step vs -0.17 local) -> signature of C (cross-community ties).
+- Long-run sections, L2 v0 score: {'twin_head': 0.7633, 'interior_hold': 0.4593, 'r_anchor': 0.6081, 'recovery_ladder': 0.7601, 'oat_block': 0.7093, 'aprbs': 0.5259}
+- L2 v1 CV 0.7369 vs v0-refit 0.6593 vs persistence 0.5255 (FC 0.6845, LORO 0.7684); exported: per_control.

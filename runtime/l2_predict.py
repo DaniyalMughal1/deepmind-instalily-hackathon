@@ -73,14 +73,71 @@ def features(lam, period=None, filt_clip=None):
     return np.column_stack(cols), raw
 
 
-def forecast(model, actions):
-    lam = corridor_coordinate(actions, model["controls"], model["r"], model["p"])
-    X, _ = features(lam, model.get("period"), (np.array(model["filt_min"]), np.array(model["filt_max"])))
+# ---------------------------------------------------------------- v1: per-control filter bank (plan §6 L2)
+V1_TAUS = (1.0, 3.0, 10.0, 30.0, 100.0, 300.0, 1000.0)
+V1_DTAUS = (10.0, 100.0)            # filtered |delta u| (switching / orientation)
+V1_PAIR_TAUS = (10.0, 100.0)        # products of filtered controls (joint history, composition)
+V1_Y0_TAUS = (3.0, 10.0, 30.0, 100.0, 300.0)
+
+
+def features_v1(actions, initial, model, clip=True):
+    """Returns the linear design matrix (no intercept) and the raw clip-able block for range bookkeeping."""
+    controls = model["controls"]
+    n = len(actions)
+    t = np.arange(1, n + 1, dtype=float)
+    lo, hi = np.array(model["u_lo"]), np.array(model["u_hi"])
+    pre = np.array(model["prehistory"])
+    U = np.empty((n, len(controls)))
+    for j, c in enumerate(controls):
+        U[:, j] = [float(a.get(c, model["r"][c])) if a.get(c) is not None else model["r"][c] for a in actions]
+    U = np.clip((U - lo) / np.where(hi > lo, hi - lo, 1.0), -0.5, 1.5)
+    filt = np.column_stack([ema(U[:, j], tau, pre[j]) for j in range(len(controls)) for tau in V1_TAUS])
+    dU = np.abs(np.diff(np.vstack([pre, U]), axis=0))
+    dfilt = np.column_stack([ema(dU[:, j], tau, 0.0) for j in range(len(controls)) for tau in V1_DTAUS])
+    raw = np.hstack([filt, dfilt])
+    if clip and "clip_min" in model:
+        raw = np.clip(raw, np.array(model["clip_min"]), np.array(model["clip_max"]))
+    filt, dfilt = raw[:, : filt.shape[1]], raw[:, filt.shape[1]:]
+    k = len(V1_TAUS)
+    pairs = []
+    for tau in V1_PAIR_TAUS:
+        ti = V1_TAUS.index(tau)
+        cols = [filt[:, j * k + ti] for j in range(len(controls))]
+        pairs += [cols[i] * cols[j] for i in range(len(cols)) for j in range(i + 1, len(cols))]
+    blocks = [filt, dfilt]
+    if pairs:
+        blocks.append(np.column_stack(pairs))
+    blocks.append(np.column_stack([np.exp(-t / tau) for tau in RESET_TAUS]))
+    if model.get("y0_obs"):
+        z = np.array([(float(initial.get(o, mu)) - mu) / sd for o, mu, sd in
+                      zip(model["y0_obs"], model["y0_mu"], model["y0_sd"])])
+        z = np.clip(np.nan_to_num(z), -4.0, 4.0)
+        blocks.append(np.column_stack([np.full(n, zi) * np.exp(-t / tau) for zi in z for tau in V1_Y0_TAUS]
+                                      + [np.full(n, zi) for zi in z]))
+    if model.get("period"):
+        P = model["period"]
+        blocks.append(np.column_stack([f(2 * math.pi * kk * t / P) for kk in (1, 2) for f in (np.sin, np.cos)]))
+    return np.hstack(blocks), raw
+
+
+def readout(m, X):
+    Z = (X[:, m["cols"]] - np.array(m["mu"])) / np.array(m["sd"])
+    if m.get("pca") is not None:
+        P = Z @ np.array(m["pca"])
+        q = np.column_stack([P[:, i] * P[:, j] for i in range(P.shape[1]) for j in range(i, P.shape[1])])
+        Z = np.hstack([Z, (q - np.array(m["q_mu"])) / np.array(m["q_sd"])])
+    return m["intercept"] + Z @ np.array(m["beta"])
+
+
+def forecast(model, actions, initial=None):
+    if model.get("mode") == "per_control":
+        X, _ = features_v1(actions, initial or {}, model)
+    else:
+        lam = corridor_coordinate(actions, model["controls"], model["r"], model["p"])
+        X, _ = features(lam, model.get("period"), (np.array(model["filt_min"]), np.array(model["filt_max"])))
     out = {}
     for o, m in model["obs"].items():
-        Z = (X[:, m["cols"]] - np.array(m["mu"])) / np.array(m["sd"])
-        y = m["intercept"] + Z @ np.array(m["beta"])
-        out[o] = np.clip(y, m["lo"], m["hi"])
+        out[o] = np.clip(readout(m, X), m["lo"], m["hi"])
     return out
 
 
@@ -105,7 +162,7 @@ def predict(initial, interventions, context):
         if set(model["obs"]) != set(initial) or time.monotonic() - _T0 > 1000:
             return _persistence(initial, n)
         with np.errstate(all="ignore"):
-            pred = forecast(model, interventions)
+            pred = forecast(model, interventions, initial)
         names = list(initial)
         cols = [pred[k] for k in names]
         if any(len(c) != n or not np.all(np.isfinite(c)) for c in cols):

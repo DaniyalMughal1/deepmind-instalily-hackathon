@@ -1,0 +1,487 @@
+{
+ "epidemic": {
+  "v1": 0.6977,
+  "v0": 0.7623,
+  "persistence": 0.5557,
+  "v1_fc": 0.7204,
+  "v0_fc": 0.813,
+  "pers_fc": 0.7019,
+  "v1_loro": 0.684,
+  "v0_loro": 0.7319,
+  "pers_loro": 0.4679,
+  "gain_v1_minus_v0": -0.0646,
+  "p_gain_pos": 0.011,
+  "promote_v1": false,
+  "beats_persistence": true,
+  "config": {
+   "daily_cases": {
+    "y0": true,
+    "pcq": 8,
+    "alpha": 100.0
+   },
+   "hospital_load": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 10.0
+   }
+  },
+  "per_obs_v1": {
+   "daily_cases": 0.7304,
+   "hospital_load": 0.6649
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:E101B",
+   "loro:E102A",
+   "loro:E102B",
+   "loro:E101A",
+   "loro:P1"
+  ],
+  "exported_arch": "corridor (v0 architecture refit on all runs; per-control lost CV)"
+ },
+ "market": {
+  "v1": 0.8453,
+  "v0": 0.8091,
+  "persistence": 0.3486,
+  "v1_fc": 0.8496,
+  "v0_fc": 0.8408,
+  "pers_fc": 0.2534,
+  "v1_loro": 0.8427,
+  "v0_loro": 0.7901,
+  "pers_loro": 0.4058,
+  "gain_v1_minus_v0": 0.0362,
+  "p_gain_pos": 1.0,
+  "promote_v1": true,
+  "beats_persistence": true,
+  "config": {
+   "price": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 100.0
+   },
+   "volume": {
+    "y0": true,
+    "pcq": 0,
+    "alpha": 10.0
+   },
+   "depth": {
+    "y0": true,
+    "pcq": 0,
+    "alpha": 1.0
+   }
+  },
+  "per_obs_v1": {
+   "price": 0.6682,
+   "volume": 0.9519,
+   "depth": 0.9157
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:E102A",
+   "loro:E101A",
+   "loro:P1",
+   "loro:E102B",
+   "loro:E101B"
+  ],
+  "exported_arch": "per_control"
+ },
+ "traffic": {
+  "v1": 0.7009,
+  "v0": 0.667,
+  "persistence": 0.3824,
+  "v1_fc": 0.6328,
+  "v0_fc": 0.625,
+  "pers_fc": 0.4027,
+  "v1_loro": 0.7417,
+  "v0_loro": 0.6922,
+  "pers_loro": 0.3703,
+  "gain_v1_minus_v0": 0.0338,
+  "p_gain_pos": 0.997,
+  "promote_v1": true,
+  "beats_persistence": true,
+  "config": {
+   "flow_a": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 1000.0
+   },
+   "flow_b": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 1000.0
+   },
+   "speed_a": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 100.0
+   },
+   "speed_b": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 100.0
+   }
+  },
+  "per_obs_v1": {
+   "flow_a": 0.6782,
+   "flow_b": 0.6799,
+   "speed_a": 0.7149,
+   "speed_b": 0.7306
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:E101B",
+   "loro:E101A",
+   "loro:P1",
+   "loro:E102B",
+   "loro:E102A"
+  ],
+  "exported_arch": "per_control"
+ },
+ "power_grid": {
+  "v1": 0.7658,
+  "v0": 0.6509,
+  "persistence": 0.5536,
+  "v1_fc": 0.7207,
+  "v0_fc": 0.7031,
+  "pers_fc": 0.5411,
+  "v1_loro": 0.7928,
+  "v0_loro": 0.6196,
+  "pers_loro": 0.5611,
+  "gain_v1_minus_v0": 0.1148,
+  "p_gain_pos": 1.0,
+  "promote_v1": true,
+  "beats_persistence": true,
+  "config": {
+   "load": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 10.0
+   },
+   "frequency": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 100.0
+   },
+   "renewable_share": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 100.0
+   }
+  },
+  "per_obs_v1": {
+   "load": 0.7455,
+   "frequency": 0.6881,
+   "renewable_share": 0.8637
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:E102B",
+   "loro:E101B",
+   "loro:E102A",
+   "loro:P1",
+   "loro:E101A"
+  ],
+  "exported_arch": "per_control"
+ },
+ "supply_chain": {
+  "v1": 0.7329,
+  "v0": 0.7027,
+  "persistence": 0.627,
+  "v1_fc": 0.6444,
+  "v0_fc": 0.6914,
+  "pers_fc": 0.5846,
+  "v1_loro": 0.7861,
+  "v0_loro": 0.7095,
+  "pers_loro": 0.6525,
+  "gain_v1_minus_v0": 0.0302,
+  "p_gain_pos": 0.892,
+  "promote_v1": true,
+  "beats_persistence": true,
+  "config": {
+   "shipments": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 1000.0
+   },
+   "inventory_supplier": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 100.0
+   },
+   "inventory_retail": {
+    "y0": true,
+    "pcq": 0,
+    "alpha": 100.0
+   }
+  },
+  "per_obs_v1": {
+   "shipments": 0.7333,
+   "inventory_supplier": 0.7012,
+   "inventory_retail": 0.7642
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:E101B",
+   "loro:P1",
+   "loro:E101A",
+   "loro:E102A",
+   "loro:E102B"
+  ],
+  "exported_arch": "per_control"
+ },
+ "wildlife": {
+  "v1": 0.8664,
+  "v0": 0.8132,
+  "persistence": 0.3816,
+  "v1_fc": 0.852,
+  "v0_fc": 0.8443,
+  "pers_fc": 0.3717,
+  "v1_loro": 0.8751,
+  "v0_loro": 0.7945,
+  "pers_loro": 0.3876,
+  "gain_v1_minus_v0": 0.0532,
+  "p_gain_pos": 0.998,
+  "promote_v1": true,
+  "beats_persistence": true,
+  "config": {
+   "prey_north": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 10.0
+   },
+   "predator_north": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 10.0
+   },
+   "prey_south": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 1.0
+   },
+   "predator_south": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 100.0
+   }
+  },
+  "per_obs_v1": {
+   "prey_north": 0.8236,
+   "predator_north": 0.9081,
+   "prey_south": 0.8351,
+   "predator_south": 0.899
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:E102B",
+   "loro:E101A",
+   "loro:E101B",
+   "loro:E102A",
+   "loro:P1"
+  ],
+  "exported_arch": "per_control"
+ },
+ "reservoir": {
+  "v1": 0.7727,
+  "v0": 0.7878,
+  "persistence": 0.4063,
+  "v1_fc": 0.7696,
+  "v0_fc": 0.8119,
+  "pers_fc": 0.4422,
+  "v1_loro": 0.7746,
+  "v0_loro": 0.7734,
+  "pers_loro": 0.3847,
+  "gain_v1_minus_v0": -0.0151,
+  "p_gain_pos": 0.085,
+  "promote_v1": false,
+  "beats_persistence": true,
+  "config": {
+   "level": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 100.0
+   },
+   "inflow": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 10.0
+   },
+   "outflow": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 100.0
+   },
+   "quality": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 1.0
+   }
+  },
+  "per_obs_v1": {
+   "level": 0.7086,
+   "inflow": 0.9571,
+   "outflow": 0.6924,
+   "quality": 0.7329
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:P1",
+   "loro:E101A",
+   "loro:E101B",
+   "loro:E102A",
+   "loro:E102B"
+  ],
+  "exported_arch": "corridor (v0 architecture refit on all runs; per-control lost CV)"
+ },
+ "ad_auction": {
+  "v1": 0.7505,
+  "v0": 0.6655,
+  "persistence": 0.5206,
+  "v1_fc": 0.7452,
+  "v0_fc": 0.6426,
+  "pers_fc": 0.5039,
+  "v1_loro": 0.7545,
+  "v0_loro": 0.6826,
+  "pers_loro": 0.5332,
+  "gain_v1_minus_v0": 0.085,
+  "p_gain_pos": 1.0,
+  "promote_v1": true,
+  "beats_persistence": true,
+  "config": {
+   "win_rate": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 100.0
+   },
+   "spend": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 100.0
+   },
+   "conversions": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 10.0
+   }
+  },
+  "per_obs_v1": {
+   "win_rate": 0.7982,
+   "spend": 0.7585,
+   "conversions": 0.6949
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:E101B",
+   "loro:E102S",
+   "loro:E101A",
+   "loro:P1"
+  ],
+  "exported_arch": "per_control"
+ },
+ "social_contagion": {
+  "v1": 0.7369,
+  "v0": 0.6593,
+  "persistence": 0.5255,
+  "v1_fc": 0.6845,
+  "v0_fc": 0.6389,
+  "pers_fc": 0.3688,
+  "v1_loro": 0.7684,
+  "v0_loro": 0.6716,
+  "pers_loro": 0.6196,
+  "gain_v1_minus_v0": 0.0776,
+  "p_gain_pos": 0.998,
+  "promote_v1": true,
+  "beats_persistence": true,
+  "config": {
+   "adopters_a": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 10.0
+   },
+   "adopters_b": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 1.0
+   }
+  },
+  "per_obs_v1": {
+   "adopters_a": 0.754,
+   "adopters_b": 0.7199
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:E102B",
+   "loro:E102A",
+   "loro:E101A",
+   "loro:P1",
+   "loro:E101B"
+  ],
+  "exported_arch": "per_control"
+ },
+ "hospital_queue": {
+  "v1": 0.7734,
+  "v0": 0.6977,
+  "persistence": 0.4587,
+  "v1_fc": 0.7343,
+  "v0_fc": 0.5764,
+  "pers_fc": 0.4239,
+  "v1_loro": 0.7969,
+  "v0_loro": 0.7705,
+  "pers_loro": 0.4796,
+  "gain_v1_minus_v0": 0.0757,
+  "p_gain_pos": 1.0,
+  "promote_v1": true,
+  "beats_persistence": true,
+  "config": {
+   "wait_time": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 10.0
+   },
+   "queue": {
+    "y0": false,
+    "pcq": 8,
+    "alpha": 100.0
+   },
+   "discharges": {
+    "y0": false,
+    "pcq": 0,
+    "alpha": 1000.0
+   }
+  },
+  "per_obs_v1": {
+   "wait_time": 0.8241,
+   "queue": 0.8116,
+   "discharges": 0.6847
+  },
+  "folds": [
+   "fc:400",
+   "fc:700",
+   "fc:1000",
+   "loro:E102B",
+   "loro:E101B",
+   "loro:P1",
+   "loro:E102A",
+   "loro:E101A"
+  ],
+  "exported_arch": "per_control"
+ }
+}

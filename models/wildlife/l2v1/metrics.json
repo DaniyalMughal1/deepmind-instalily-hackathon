@@ -1,0 +1,54 @@
+{
+ "v1": 0.8664,
+ "v0": 0.8132,
+ "persistence": 0.3816,
+ "v1_fc": 0.852,
+ "v0_fc": 0.8443,
+ "pers_fc": 0.3717,
+ "v1_loro": 0.8751,
+ "v0_loro": 0.7945,
+ "pers_loro": 0.3876,
+ "gain_v1_minus_v0": 0.0532,
+ "p_gain_pos": 0.998,
+ "promote_v1": true,
+ "beats_persistence": true,
+ "config": {
+  "prey_north": {
+   "y0": false,
+   "pcq": 0,
+   "alpha": 10.0
+  },
+  "predator_north": {
+   "y0": false,
+   "pcq": 8,
+   "alpha": 10.0
+  },
+  "prey_south": {
+   "y0": false,
+   "pcq": 0,
+   "alpha": 1.0
+  },
+  "predator_south": {
+   "y0": false,
+   "pcq": 8,
+   "alpha": 100.0
+  }
+ },
+ "per_obs_v1": {
+  "prey_north": 0.8236,
+  "predator_north": 0.9081,
+  "prey_south": 0.8351,
+  "predator_south": 0.899
+ },
+ "folds": [
+  "fc:400",
+  "fc:700",
+  "fc:1000",
+  "loro:E102B",
+  "loro:E101A",
+  "loro:E101B",
+  "loro:E102A",
+  "loro:P1"
+ ],
+ "exported_arch": "per_control"
+}

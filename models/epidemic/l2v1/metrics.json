@@ -1,0 +1,42 @@
+{
+ "v1": 0.6977,
+ "v0": 0.7623,
+ "persistence": 0.5557,
+ "v1_fc": 0.7204,
+ "v0_fc": 0.813,
+ "pers_fc": 0.7019,
+ "v1_loro": 0.684,
+ "v0_loro": 0.7319,
+ "pers_loro": 0.4679,
+ "gain_v1_minus_v0": -0.0646,
+ "p_gain_pos": 0.011,
+ "promote_v1": false,
+ "beats_persistence": true,
+ "config": {
+  "daily_cases": {
+   "y0": true,
+   "pcq": 8,
+   "alpha": 100.0
+  },
+  "hospital_load": {
+   "y0": false,
+   "pcq": 0,
+   "alpha": 10.0
+  }
+ },
+ "per_obs_v1": {
+  "daily_cases": 0.7304,
+  "hospital_load": 0.6649
+ },
+ "folds": [
+  "fc:400",
+  "fc:700",
+  "fc:1000",
+  "loro:E101B",
+  "loro:E102A",
+  "loro:E102B",
+  "loro:E101A",
+  "loro:P1"
+ ],
+ "exported_arch": "corridor (v0 architecture refit on all runs; per-control lost CV)"
+}

@@ -28,3 +28,8 @@
 - Prey overshoot from reset (~200 at t~20) then settle ~121 N / ~97 S; predators decline steadily from ~10-13 to ~2.3 under r (surprise: predators collapse under the recovery action). Pulse crashes prey to ~8 within ~14 ticks; recovery overshoots (+47-54% of the step, prey ~180) and relaxes over >100 ticks -> consumer-resource rebound (mechanism A candidate). G1=SLOW.
 - Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
 - Documents did not change any pilot assumption.
+
+### 2026-09-24 P2 contrasts + P3 long run (compared with saved L2 v0 predictions)
+- Twin head: predators remember y0 >120 steps (149->42->9 sigma_n), prey ~60. C2: open corridor loses animals (total 205 vs 237 closed over t26-75) -> signature of C (settlement competition / transit loss).
+- Long-run sections, L2 v0 score: {'twin_head': 0.7996, 'interior_hold': 0.8448, 'r_anchor': 0.8304, 'recovery_ladder': 0.8532, 'oat_block': 0.8376, 'aprbs': 0.7816}
+- L2 v1 CV 0.8664 vs v0-refit 0.8132 vs persistence 0.3816 (FC 0.852, LORO 0.8751); exported: per_control.

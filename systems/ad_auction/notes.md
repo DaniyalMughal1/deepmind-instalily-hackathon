@@ -29,3 +29,8 @@
 - win_rate ~ static map of the action (0.26 at r, 0.56 at p, tau90~23, returns exactly). Spend spikes to ~78 at pulse onset then decays to ~38 (reach depletion / rival reallocation), ends below pre-pulse (-8 sigma). Conversions build over ~40 ticks (fulfillment pipeline); post-pulse lower than before (-9 sigma): cooldown/fatigue memory. Slow upward win_rate drift during the first ~80 ticks under r. G1=SLOW.
 - Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
 - Documents did not change any pilot assumption.
+
+### 2026-09-24 P2 contrasts + P3 long run (compared with saved L2 v0 predictions)
+- Twin head: y0-irrelevant, deterministic (~1 sigma_n). C1: narrow follow-up after broad introduction converts ~3x better per spend (0.99 vs 0.33) -> strong signature of A3 (broad-introduction priming).
+- Long-run sections, L2 v0 score: {'twin_head': 0.9039, 'interior_hold': 0.7211, 'r_anchor': 0.908, 'recovery_ladder': 0.8598, 'oat_block': 0.7896, 'aprbs': 0.4539}
+- L2 v1 CV 0.7505 vs v0-refit 0.6655 vs persistence 0.5206 (FC 0.7452, LORO 0.7545); exported: per_control.

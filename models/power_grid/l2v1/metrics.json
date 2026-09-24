@@ -1,0 +1,48 @@
+{
+ "v1": 0.7658,
+ "v0": 0.6509,
+ "persistence": 0.5536,
+ "v1_fc": 0.7207,
+ "v0_fc": 0.7031,
+ "pers_fc": 0.5411,
+ "v1_loro": 0.7928,
+ "v0_loro": 0.6196,
+ "pers_loro": 0.5611,
+ "gain_v1_minus_v0": 0.1148,
+ "p_gain_pos": 1.0,
+ "promote_v1": true,
+ "beats_persistence": true,
+ "config": {
+  "load": {
+   "y0": false,
+   "pcq": 0,
+   "alpha": 10.0
+  },
+  "frequency": {
+   "y0": false,
+   "pcq": 8,
+   "alpha": 100.0
+  },
+  "renewable_share": {
+   "y0": false,
+   "pcq": 0,
+   "alpha": 100.0
+  }
+ },
+ "per_obs_v1": {
+  "load": 0.7455,
+  "frequency": 0.6881,
+  "renewable_share": 0.8637
+ },
+ "folds": [
+  "fc:400",
+  "fc:700",
+  "fc:1000",
+  "loro:E102B",
+  "loro:E101B",
+  "loro:E102A",
+  "loro:P1",
+  "loro:E101A"
+ ],
+ "exported_arch": "per_control"
+}

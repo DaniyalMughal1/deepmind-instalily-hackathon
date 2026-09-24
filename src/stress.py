@@ -49,7 +49,8 @@ def run(system, meta, model, metrics, seed=11):
             clip_hits[o] += int(((np.abs(y - m["lo"]) < 1e-12) & soft_lo).sum() + ((np.abs(y - m["hi"]) < 1e-12) & soft_hi).sum())
             if kind == "corner_hold":
                 d = abs(y[3500:].mean() - y[1500:2000].mean())
-                if d > 0.5 * metrics[o]["sigma_proxy"]:
+                sig = model["obs"][o].get("sigma") or metrics.get(o, {}).get("sigma_proxy", 1.0)
+                if d > 0.5 * sig:
                     flags["late_drift"].append(o)
     elapsed = time.monotonic() - t0
     flags["clip_rate"] = {o: round(v / total, 4) for o, v in clip_hits.items()}

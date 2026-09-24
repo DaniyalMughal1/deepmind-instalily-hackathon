@@ -30,3 +30,8 @@
 - First wave from reset peaks ~522 cases at t=17; hospital_load flat-tops at ~155 for ~48 ticks (bed cap binding - supports H4). Second smaller wave ~t=170 under r. Restriction pulse cuts cases to ~20 within ~28 ticks; release -> rebound wave (cases ~190 at t~320). r2 plateau far from r1 (autonomous dynamics + possible post-restriction memory). G1=SLOW.
 - Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
 - Documents did not change any pilot assumption.
+
+### 2026-09-24 P2 contrasts + P3 long run (compared with saved L2 v0 predictions)
+- C1: masks cut cases more than closure during the pulse (t11-40 mean 278 vs 403); after release 128 vs 98. hospital/cases ratio LOWER under closure (0.69 vs 0.90) -> evidence AGAINST the 'closure shifts infections older' structural hypothesis. Twin head: y0 memory > 60 steps on cases (155->91->8 sigma_n). Mechanisms A/B/C: undecided (ablation pending).
+- Long-run sections, L2 v0 score: {'twin_head': 0.7089, 'interior_hold': 0.7752, 'r_anchor': 0.7708, 'recovery_ladder': 0.6404, 'oat_block': 0.5259, 'aprbs': 0.6728}
+- L2 v1 CV 0.6977 vs v0-refit 0.7623 vs persistence 0.5557 (FC 0.7204, LORO 0.684); exported: corridor (v0 architecture refit on all runs; per-control lost CV).

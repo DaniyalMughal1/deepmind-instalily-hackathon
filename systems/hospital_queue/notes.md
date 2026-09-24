@@ -29,3 +29,8 @@
 - r drains the queue to ~23 within ~10 ticks, wait ~0. Pulse: queue to ~330 (cap-like), wait ~90. After the pulse the queue drains slowly (~1.6/tick; still ~130 after 120 ticks): long post-stress memory. Discharges drop to ~3 during the pulse then recover erratically. G1=SLOW.
 - Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
 - Documents did not change any pilot assumption.
+
+### 2026-09-24 P2 contrasts + P3 long run (compared with saved L2 v0 predictions)
+- C1: after contiguous overtime discharges drop to ~5 (hangover, fatigue-like); spaced overtime ends with a slightly higher queue (316 vs 310, switching-like) -> weak evidence for both A and B; C2: no returning-case hump within 55 steps (queue 241.5 vs 238.5) -> weak evidence against C.
+- Long-run sections, L2 v0 score: {'twin_head': 0.8918, 'interior_hold': 0.8299, 'r_anchor': 0.8268, 'recovery_ladder': 0.8147, 'oat_block': 0.6822, 'aprbs': 0.498}
+- L2 v1 CV 0.7734 vs v0-refit 0.6977 vs persistence 0.4587 (FC 0.7343, LORO 0.7969); exported: per_control.
