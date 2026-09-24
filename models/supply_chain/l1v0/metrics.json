@@ -1,0 +1,48 @@
+{
+ "config": {
+  "input": "u",
+  "K": true,
+  "n": 3,
+  "tau_max": 300.0
+ },
+ "incumbent": "supply_chain:best:l2v0",
+ "screen": {
+  "gain_hol": -0.034762155530388555,
+  "gain_hol_unweighted": -0.035072803348827786,
+  "gain_extrap": -0.03462321887147863,
+  "p_within_run": 0.01,
+  "gain_fc": -0.036374134606828736,
+  "hol_inc": 0.6587431660681555,
+  "gain_hol_alt_seeds": -0.16859697175260216,
+  "screen_pass": false,
+  "fails": [
+   "S1 out-of-run -0.035 < -0.01",
+   "S2 in-run -0.036 < 0",
+   "S3 alt seeds -0.169 < -0.01"
+  ]
+ },
+ "dropped_members": 0,
+ "fit": [
+  {
+   "loss": 0.3102140192737767,
+   "nit": 4000
+  },
+  {
+   "loss": 0.38740822782152895,
+   "nit": 4000
+  },
+  {
+   "loss": 0.45140476589963957,
+   "nit": 4000
+  },
+  {
+   "loss": 0.4219391049830155,
+   "nit": 4000
+  },
+  {
+   "loss": 0.6666967985784206,
+   "nit": 4000
+  }
+ ],
+ "max_abs_lam": 0.9966661110353566
+}

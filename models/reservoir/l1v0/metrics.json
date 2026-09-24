@@ -1,0 +1,40 @@
+{
+ "config": {
+  "input": "u",
+  "K": true,
+  "n": 3,
+  "tau_max": 300.0
+ },
+ "incumbent": "reservoir:best:l2v0",
+ "screen": {
+  "gain_hol": -0.06384663690738199,
+  "gain_hol_unweighted": -0.06928050069202281,
+  "gain_extrap": -0.07230035056449456,
+  "p_within_run": 0.0,
+  "gain_fc": -0.02070990097453092,
+  "hol_inc": 0.7969104818948047,
+  "gain_hol_alt_seeds": -0.06785434775651711,
+  "screen_pass": false,
+  "fails": [
+   "S1 out-of-run -0.064 < -0.01",
+   "S2 in-run -0.021 < 0",
+   "S3 alt seeds -0.068 < -0.01"
+  ]
+ },
+ "dropped_members": 2,
+ "fit": [
+  {
+   "loss": 0.23085995736213472,
+   "nit": 4000
+  },
+  {
+   "loss": 0.6366058909047713,
+   "nit": 4000
+  },
+  {
+   "loss": 0.2789773435742879,
+   "nit": 4000
+  }
+ ],
+ "max_abs_lam": 0.9966646684539866
+}

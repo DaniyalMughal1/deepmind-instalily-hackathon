@@ -1,168 +1,152 @@
 {
- "epidemic": {
-  "hol_cand": 0.6943,
-  "hol_inc": 0.6723,
-  "gain_hol": 0.022,
-  "gain_extrap": 0.0504,
-  "p_hol": 0.927,
-  "gain_fc": 0.1935,
-  "margin": 0.01,
-  "promote": true,
-  "fails": [],
-  "public": 0.1647,
-  "old_rule": true,
-  "outcome": "correct"
+ "systems": {
+  "epidemic": {
+   "gain_hol": 0.0014903210685510392,
+   "gain_hol_unweighted": -0.0031486523206965887,
+   "gain_extrap": -0.01504245951369809,
+   "p_within_run": 0.53975,
+   "gain_fc": 0.11105614140721569,
+   "hol_inc": 0.6947474554748242,
+   "screen_pass": true,
+   "fails": [],
+   "incumbent": "T3 persistence",
+   "public": 0.128,
+   "kept": true
+  },
+  "market": {
+   "gain_hol": 0.00341857324748422,
+   "gain_hol_unweighted": 0.00541240412061846,
+   "gain_extrap": 0.005222699508893252,
+   "p_within_run": 0.59575,
+   "gain_fc": 0.034250496462465106,
+   "hol_inc": 0.7963888525830312,
+   "screen_pass": true,
+   "fails": [],
+   "incumbent": "l2v0",
+   "public": -0.006800000000000028,
+   "kept": false
+  },
+  "traffic": {
+   "gain_hol": -0.031683760577440157,
+   "gain_hol_unweighted": -0.033676392669803955,
+   "gain_extrap": -0.0401058319358137,
+   "p_within_run": 0.01,
+   "gain_fc": -0.024113965140936555,
+   "hol_inc": 0.7202897431295645,
+   "screen_pass": false,
+   "fails": [
+    "S1 out-of-run -0.032 < -0.01",
+    "S2 in-run -0.024 < 0"
+   ],
+   "incumbent": "l2v0",
+   "public": null,
+   "kept": false
+  },
+  "power_grid": {
+   "gain_hol": 0.03654362678557729,
+   "gain_hol_unweighted": 0.03944095414132201,
+   "gain_extrap": 0.03913729168151455,
+   "p_within_run": 0.997,
+   "gain_fc": 0.0860743438050507,
+   "hol_inc": 0.6581969395681484,
+   "screen_pass": true,
+   "fails": [],
+   "incumbent": "l2v0",
+   "public": -0.02190000000000003,
+   "kept": false
+  },
+  "supply_chain": {
+   "gain_hol": -0.017908574441632956,
+   "gain_hol_unweighted": -0.021394977006863467,
+   "gain_extrap": -0.023492008577775572,
+   "p_within_run": 0.14275,
+   "gain_fc": -0.04912104954677943,
+   "hol_inc": 0.6587431660681555,
+   "screen_pass": false,
+   "fails": [
+    "S1 out-of-run -0.018 < -0.01",
+    "S2 in-run -0.049 < 0"
+   ],
+   "incumbent": "l2v0",
+   "public": -0.042300000000000004,
+   "kept": false
+  },
+  "wildlife": {
+   "gain_hol": -0.013341545667623834,
+   "gain_hol_unweighted": -0.015412588366842155,
+   "gain_extrap": -0.02542193442143697,
+   "p_within_run": 0.08575,
+   "gain_fc": 0.04568699221645408,
+   "hol_inc": 0.8277798111706192,
+   "screen_pass": false,
+   "fails": [
+    "S1 out-of-run -0.013 < -0.01"
+   ],
+   "incumbent": "l2v0",
+   "public": -0.0019000000000000128,
+   "kept": false
+  },
+  "reservoir": {
+   "gain_hol": -0.012525250053049788,
+   "gain_hol_unweighted": -0.01656187628905163,
+   "gain_extrap": -0.01389016558216707,
+   "p_within_run": 0.0975,
+   "gain_fc": 0.022812864496996304,
+   "hol_inc": 0.7969104818948047,
+   "screen_pass": false,
+   "fails": [
+    "S1 out-of-run -0.013 < -0.01"
+   ],
+   "incumbent": "l2v0",
+   "public": -0.010600000000000054,
+   "kept": false
+  },
+  "ad_auction": {
+   "gain_hol": -0.009439528133949198,
+   "gain_hol_unweighted": -0.00010004093746302786,
+   "gain_extrap": -0.00815697347563343,
+   "p_within_run": 0.3585,
+   "gain_fc": 0.10877610276915939,
+   "hol_inc": 0.7627473231965154,
+   "screen_pass": true,
+   "fails": [],
+   "incumbent": "l2v0",
+   "public": -0.03259999999999996,
+   "kept": false
+  },
+  "social_contagion": {
+   "gain_hol": 0.24265996274380605,
+   "gain_hol_unweighted": 0.24602487350168353,
+   "gain_extrap": 0.2565972717212401,
+   "p_within_run": 1.0,
+   "gain_fc": 0.31566281102358723,
+   "hol_inc": 0.397333442387672,
+   "screen_pass": true,
+   "fails": [],
+   "incumbent": "T3 persistence",
+   "public": 0.1457,
+   "kept": true
+  },
+  "hospital_queue": {
+   "gain_hol": -0.011343899070520198,
+   "gain_hol_unweighted": -0.0024391372540964796,
+   "gain_extrap": -0.003410369245182553,
+   "p_within_run": 0.308,
+   "gain_fc": 0.15746711955855067,
+   "hol_inc": 0.7293888818216017,
+   "screen_pass": false,
+   "fails": [
+    "S1 out-of-run -0.011 < -0.01"
+   ],
+   "incumbent": "l2v0",
+   "public": 0.057800000000000074,
+   "kept": false
+  }
  },
- "market": {
-  "hol_cand": 0.8095,
-  "hol_inc": 0.7992,
-  "gain_hol": 0.0103,
-  "gain_extrap": 0.0052,
-  "p_hol": 0.843,
-  "gain_fc": 0.0343,
-  "margin": 0.01,
-  "promote": true,
-  "fails": [],
-  "public": -0.0068,
-  "old_rule": true,
-  "outcome": "false promote"
- },
- "traffic": {
-  "hol_cand": 0.7157,
-  "hol_inc": 0.7452,
-  "gain_hol": -0.0295,
-  "gain_extrap": -0.0401,
-  "p_hol": 0.005,
-  "gain_fc": -0.0241,
-  "margin": 0.01,
-  "promote": false,
-  "fails": [
-   "G1 gain -0.029 < 0.01",
-   "G1 P 0.01 < 0.8",
-   "G1 extrap -0.040 < 0",
-   "G2 FC -0.024 < 0"
-  ],
-  "public": null,
-  "old_rule": false,
-  "outcome": "not uploaded"
- },
- "power_grid": {
-  "hol_cand": 0.7087,
-  "hol_inc": 0.6713,
-  "gain_hol": 0.0373,
-  "gain_extrap": 0.0391,
-  "p_hol": 0.999,
-  "gain_fc": 0.0861,
-  "margin": 0.01,
-  "promote": true,
-  "fails": [],
-  "public": -0.0219,
-  "old_rule": true,
-  "outcome": "false promote"
- },
- "supply_chain": {
-  "hol_cand": 0.6675,
-  "hol_inc": 0.6842,
-  "gain_hol": -0.0167,
-  "gain_extrap": -0.0235,
-  "p_hol": 0.154,
-  "gain_fc": -0.0491,
-  "margin": 0.01,
-  "promote": false,
-  "fails": [
-   "G1 gain -0.017 < 0.01",
-   "G1 P 0.15 < 0.8",
-   "G1 extrap -0.024 < 0",
-   "G2 FC -0.049 < 0"
-  ],
-  "public": -0.0423,
-  "old_rule": true,
-  "outcome": "correct"
- },
- "wildlife": {
-  "hol_cand": 0.8089,
-  "hol_inc": 0.8227,
-  "gain_hol": -0.0138,
-  "gain_extrap": -0.0254,
-  "p_hol": 0.079,
-  "gain_fc": 0.0457,
-  "margin": 0.01,
-  "promote": false,
-  "fails": [
-   "G1 gain -0.014 < 0.01",
-   "G1 P 0.08 < 0.8",
-   "G1 extrap -0.025 < 0"
-  ],
-  "public": -0.0019,
-  "old_rule": true,
-  "outcome": "correct"
- },
- "reservoir": {
-  "hol_cand": 0.7816,
-  "hol_inc": 0.7986,
-  "gain_hol": -0.017,
-  "gain_extrap": -0.0139,
-  "p_hol": 0.032,
-  "gain_fc": 0.0228,
-  "margin": 0.01,
-  "promote": false,
-  "fails": [
-   "G1 gain -0.017 < 0.01",
-   "G1 P 0.03 < 0.8",
-   "G1 extrap -0.014 < 0"
-  ],
-  "public": -0.0106,
-  "old_rule": true,
-  "outcome": "correct"
- },
- "ad_auction": {
-  "hol_cand": 0.7647,
-  "hol_inc": 0.7658,
-  "gain_hol": -0.0011,
-  "gain_extrap": -0.0082,
-  "p_hol": 0.461,
-  "gain_fc": 0.1088,
-  "margin": 0.01,
-  "promote": false,
-  "fails": [
-   "G1 gain -0.001 < 0.01",
-   "G1 P 0.46 < 0.8",
-   "G1 extrap -0.008 < 0"
-  ],
-  "public": -0.0326,
-  "old_rule": true,
-  "outcome": "correct"
- },
- "social_contagion": {
-  "hol_cand": 0.6531,
-  "hol_inc": 0.4319,
-  "gain_hol": 0.2212,
-  "gain_extrap": 0.2566,
-  "p_hol": 1.0,
-  "gain_fc": 0.3157,
-  "margin": 0.01,
-  "promote": true,
-  "fails": [],
-  "public": 0.1457,
-  "old_rule": true,
-  "outcome": "correct"
- },
- "hospital_queue": {
-  "hol_cand": 0.7383,
-  "hol_inc": 0.7356,
-  "gain_hol": 0.0027,
-  "gain_extrap": -0.0034,
-  "p_hol": 0.554,
-  "gain_fc": 0.1575,
-  "margin": 0.01,
-  "promote": false,
-  "fails": [
-   "G1 gain +0.003 < 0.01",
-   "G1 P 0.55 < 0.8",
-   "G1 extrap -0.003 < 0"
-  ],
-  "public": 0.0578,
-  "old_rule": true,
-  "outcome": "missed win"
+ "totals": {
+  "screen+public": 0.2737,
+  "promote_all": 0.21539999999999998,
+  "never": 0.0,
+  "oracle": 0.3315000000000001
  }
 }

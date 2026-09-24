@@ -17,6 +17,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ledger  # noqa: E402
 from kitmeta import ROOT, SYSTEMS, load  # noqa: E402
 from pilot_report import load_pilot  # noqa: E402
 from schedules import PILOT_SEGMENTS  # noqa: E402
@@ -127,6 +128,7 @@ def main():
         (d / "metrics.json").write_text(json.dumps(metrics, indent=2))
         rd = release / s
         if rd.exists():
+            ledger.guard_release_dir(rd)
             shutil.rmtree(rd)
         shutil.copytree(d, rd, ignore=shutil.ignore_patterns("metrics.json"))
         cv = np.mean([m["cv_l2"] for m in metrics.values()])

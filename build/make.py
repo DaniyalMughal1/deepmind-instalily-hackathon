@@ -8,7 +8,8 @@ Checks before writing anything:
   * no junk (__MACOSX, .DS_Store, __pycache__, *.pyc, dotfiles, symlinks) and no secrets
   * size limits (30 MiB zipped / 300 MiB expanded; we warn at 20 / 50)
   * a free slot today (Toronto) for EVERY included system (acceptance is all-or-nothing)
-  * final phase: every folder hash must already have scored as expected in public
+  * final phase: every folder hash must already have scored as expected in public AND be the best-known
+    public folder for its system (models/best_known.json), unless --allow-non-best is passed
 """
 import argparse
 import hashlib
@@ -107,6 +108,7 @@ def main():
     ap.add_argument("--systems", help="comma-separated subset (default: all 10)")
     ap.add_argument("--note", default="")
     ap.add_argument("--force-slots", action="store_true", help="skip the slot check (not recommended)")
+    ap.add_argument("--allow-non-best", action="store_true", help="final: allow a public-ok folder that is not best-known")
     args = ap.parse_args()
 
     folders = gather(args)
@@ -123,6 +125,11 @@ def main():
         bad = [s for s, h in hashes.items() if h not in ok.get(s, set())]
         if bad:
             raise SystemExit(f"REFUSED: folders not yet scored-as-expected in public: {bad}")
+        best = json.loads((ROOT / "models" / "best_known.json").read_text())
+        notbest = [s for s, h in hashes.items() if h != best[s]["best_folder_sha"]]
+        if notbest and not args.allow_non_best:
+            raise SystemExit(f"REFUSED: not the best-known public folder for {notbest} "
+                             "(build from models/release/best_public, or pass --allow-non-best deliberately)")
 
     blob = build_zip(folders)
     zip_sha = hashlib.sha256(blob).hexdigest()

@@ -19,6 +19,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gw import DATA, read_jsonl  # noqa: E402
+import ledger  # noqa: E402
 from kitmeta import ROOT, SYSTEMS, load  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("l2rt", ROOT / "runtime" / "l2_predict.py")
@@ -260,6 +261,7 @@ def main():
         (d / "metrics.json").write_text(json.dumps(summary, indent=1))
         rd = ROOT / "models" / "release" / "l2v1" / s
         if rd.exists():
+            ledger.guard_release_dir(rd)
             shutil.rmtree(rd)
         shutil.copytree(d, rd, ignore=shutil.ignore_patterns("metrics.json"))
         allsum[s] = summary

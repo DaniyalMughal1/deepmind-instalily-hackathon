@@ -21,9 +21,14 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from kitmeta import ROOT, SYSTEMS, load  # noqa: E402
 from schedules import act, category_mimic  # noqa: E402
 
-_spec = importlib.util.spec_from_file_location("l2rt", ROOT / "runtime" / "l2_predict.py")
-L2 = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(L2)
+L2 = None     # runtime module; chosen by --runtime (l2_predict.py or l1_predict.py)
+
+
+def load_runtime(name):
+    global L2
+    spec = importlib.util.spec_from_file_location("rt", ROOT / "runtime" / name)
+    L2 = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(L2)
 
 
 def run(system, meta, model, metrics, seed=11):
@@ -62,7 +67,9 @@ def run(system, meta, model, metrics, seed=11):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", default="l2v0")
+    ap.add_argument("--runtime", default="l2_predict.py")
     args = ap.parse_args()
+    load_runtime(args.runtime)
     meta = load()
     out = {}
     for s in SYSTEMS:

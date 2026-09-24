@@ -138,20 +138,30 @@ class PersistenceRecipe:
         return lambda run: {o: np.full(len(run["actions"]), float(run["initial"][o])) for o in sd["obs"]}
 
 
-def exported_spec(system, version="l2v1"):
-    m = json.loads((ROOT / "models" / system / version / "model.json").read_text())
+def spec_from_model(m):
     if m.get("mode") == "per_control":
         return {"arch": "pc", "cfg": {o: (bool(v["y0"]), V.N_PC if v["pca"] is not None else 0, v["alpha"])
                                       for o, v in m["obs"].items()}}
     return {"arch": "corr", "cfg": {o: (v["variant"], v["alpha"]) for o, v in m["obs"].items()}}
 
 
+def exported_spec(system, version="l2v1"):
+    return spec_from_model(json.loads((ROOT / "models" / system / version / "model.json").read_text()))
+
+
 def best_known_recipe(system):
-    """The recipe behind the best public score so far (models/best_known.json)."""
+    """The recipe behind the best public score so far, read from the hash-verified models/release/best_public copy."""
     reg = json.loads((ROOT / "models" / "best_known.json").read_text())[system]
     v = reg["best_version"]
+    m = json.loads((ROOT / "models" / "release" / "best_public" / system / "model.json").read_text()) \
+        if v != "T3 persistence" else None
     if v == "l2v0":      # uploaded v0 = pilot-only corridor fit; its recipe never sees more data
-        return FixedRecipe(json.loads((ROOT / "models" / system / "l2v0" / "model.json").read_text()), "best:l2v0")
+        return FixedRecipe(m, f"{system}:best:l2v0")
     if v == "l2v1":
-        return L2Recipe(exported_spec(system, "l2v1"), "best:l2v1")
-    return PersistenceRecipe()
+        return L2Recipe(spec_from_model(m), f"{system}:best:l2v1")
+    if v.startswith("l1"):
+        from l1 import L1Recipe      # lazy: l1 imports this module
+        return L1Recipe(m["config"], f"{system}:best:{v}")
+    if v == "T3 persistence":
+        return PersistenceRecipe()
+    raise ValueError(f"{system}: no recipe for best-known version {v!r}")

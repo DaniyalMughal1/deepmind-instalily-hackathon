@@ -415,11 +415,12 @@ Reservoir: the long run covers ≥730 contiguous ticks, i.e. 2 periods if P=365.
 - **Leave-one-run-out** on the short runs (pilot, contrast arms, test-mimic).
 - **Weighting:** by the test horizon composition (F5), time since last switch, and category tag.
 - **Promotion:** decided by the weighted gain with a **bootstrap over runs and blocks**, not by counting folds.
-  - **Recalibrated 2026-09-24 after the L2 v1 public result** (in-run folds had predicted 2/8 public v1-vs-v0 signs). A candidate replaces the system's **best-known public model** (`models/best_known.json`), not merely the latest local one, only if all three hold (code: `src/gate.py`):
-    - **G1 out-of-run (primary):** hold out the whole long run, train candidate and best-known recipes on the same short runs (a pilot-only best-known stays fixed), forecast the long run from reset. Gain ≥ 0.01 (0.02 if the config was picked on this fold from several), 50-step block-bootstrap P(gain > 0) ≥ 0.8, and gain ≥ 0 beyond the longest training run.
-    - **G2 forward-chaining (necessary, never sufficient):** mean gain ≥ 0 with both recipes refitted on identical folds.
-    - **G3 public:** paired public gain ≥ T (§10.1) before the candidate becomes a release candidate; a public loss > T reverts to the byte-identical best-known folder (`models/release/best_public/`).
-    - Short-horizon folds (leave-one-run-out, leave-one-experiment-out) are reported only.
+  - **Recalibrated 2026-09-24 after the L2 v1 public result** (code: `src/gate.py`; evidence: `static/recalibration_v1.json`, `static/gate_retro_v1.json`). With one long run per system no local fold certifies a public gain: in-run folds had predicted 2/8 public v1-vs-v0 directions, no fold beat the constant guess (6/8), forward-chaining ranked systems best (AUC 1.00) but ~+0.1 too high, and the held-out long run shrank gains toward 0. So local folds **screen** and the paired public A/B against the **best-known public model** (`models/best_known.json`, never merely the latest) **decides**:
+    - **S1 out-of-run non-inferiority:** hold out the whole long run; candidate and best-known recipes trained on the same short runs (a pilot-only best-known stays fixed); score t ≥ 120 (the first 120 long-run actions replay the pilot) with sustained / recovery / composition weighted equally; gain ≥ −0.01.
+    - **S2 in-run:** forward-chaining gain ≥ 0 against the deployed best-known (necessary only; biased toward the candidate).
+    - **S3 seeds:** stochastic recipes pass S1 on two disjoint seed sets.
+    - **Public decision:** a screened candidate replaces the best-known folder only if its paired public gain over the best-known score is ≥ T (§10.1); otherwise the best-known folder stays. `build/make.py --phase final` accepts only best-known folder hashes (`models/release/best_public/`).
+    - Replay on L2 v1 with the correct incumbents: summed public gain +0.274 (promote-all +0.215, never 0, oracle +0.332); one real win missed (hospital_queue, S1 −0.011).
 - **Ensemble members:** only models trained *with* the long run.
 
 ### Checks

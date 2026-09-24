@@ -29,10 +29,9 @@ from recipes import L2Recipe, exported_spec, system_data  # noqa: E402
 from schedules import category_mimic  # noqa: E402
 
 RT = V.RT
-FIXED_STATE = {"traffic", "ad_auction", "market", "power_grid"}
 SECTION_CAT = {"twin_head": "sustained", "interior_hold": "sustained", "r_anchor": "sustained",
                "recovery_ladder": "recovery", "oat_block": "composition", "aprbs": "composition"}
-CORRIDOR = {"twin_head", "r_anchor", "recovery_ladder"}
+CORRIDOR = {"twin_head", "interior_hold", "r_anchor", "recovery_ladder"}      # corridor offset 0 in all 10
 CATS = ("sustained", "order", "recovery", "composition")
 
 
@@ -83,7 +82,7 @@ def build_folds(sd):
             continue
         folds.append({"family": "LORO", "key": r["tag"], "train": [(x, None) for x in sd["runs"] if x is not r],
                       "test": r, "masks": {"main": np.ones(len(r["actions"]), bool)}, "has_pilot": True})
-    masks = {"main": np.ones(n, bool), "extrap": t >= sd["Hmax"]}
+    masks = {"main": np.ones(n, bool), "extrap": t >= sd["Hmax"], "nohead": t >= 120}   # L[:120] replays the pilot
     corr = np.zeros(n, bool)
     for name, a, b in sd["sections"]:
         masks[f"sec:{name}"] = (t >= a) & (t < b)
@@ -109,10 +108,12 @@ def build_folds(sd):
 
 
 def prefix_overlap(run, train):
+    """Longest shared opening action sequence with any TRAINING rows (row masks respected)."""
     best = 0
-    for x, _ in train:
+    for x, m in train:
         k = 0
-        while k < min(len(run["actions"]), len(x["actions"])) and run["actions"][k] == x["actions"][k]:
+        while k < min(len(run["actions"]), len(x["actions"])) and run["actions"][k] == x["actions"][k] \
+                and (m is None or m[k]):
             k += 1
         best = max(best, k)
     return best / len(run["actions"])
@@ -221,6 +222,7 @@ VALIDATORS = {
     "FC": lambda r: r["family"] == "FC",
     "LORO": lambda r: r["family"] == "LORO",
     "HOL-all": lambda r: r["family"] == "HOL" and r["mask"] == "main",
+    "HOL-nohead": lambda r: r["family"] == "HOL" and r["mask"] == "nohead",
     "HOL-extrap": lambda r: r["family"] == "HOL" and r["mask"] == "extrap",
     "HOL-corridor": lambda r: r["family"] == "HOL" and r["mask"] == "corridor",
     "HOL-offcorr": lambda r: r["family"] == "HOL" and r["mask"] == "offcorr",
@@ -232,6 +234,13 @@ PUBLIC_PAIRS = (("l2v1", "l2v0", "v1", "v0"), ("l2v0", "pers", "v0", "pers"), ("
 def gain(rows, a, b, sel):
     rs = [r for r in rows if sel(r) and a in r and b in r]
     return float(np.mean([r[a] - r[b] for r in rs])) if rs else float("nan")
+
+
+def auc(score, positive):
+    pos, neg = score[positive], score[~positive]
+    if not len(pos) or not len(neg):
+        return float("nan")
+    return float(np.mean([(p > q) + 0.5 * (p == q) for p in pos for q in neg]))
 
 
 def spearman(a, b):
@@ -268,10 +277,13 @@ def main():
                     detail.setdefault(k, {})[s] = (round(g, 4), round(ys[-1], 4))
             agree[k] = int(np.sum(np.sign(xs) == np.sign(ys)))
             tot[k] = len(xs)
+            agree[f"const_{k}"] = int(max(np.sum(np.array(ys) > 0), np.sum(np.array(ys) < 0)))   # best constant guess
+            agree[f"auc_{k}"] = round(auc(np.array(xs), np.array(ys) > 0), 2)
             if k == "v1-v0" and len(xs) > 2:
                 agree["spearman_v1-v0"] = round(spearman(np.array(xs), np.array(ys)), 2)
         table[vname] = {"agree": agree, "n": tot, "detail": detail}
-        print(f"  {vname:24s} v1-v0 {agree['v1-v0']}/{tot['v1-v0']} (rho {agree.get('spearman_v1-v0', float('nan')):+.2f})"
+        print(f"  {vname:24s} v1-v0 {agree['v1-v0']}/{tot['v1-v0']} (constant guess {agree['const_v1-v0']}, "
+              f"AUC {agree['auc_v1-v0']:.2f}, rho {agree.get('spearman_v1-v0', float('nan')):+.2f})"
               f" | v0-pers {agree['v0-pers']}/{tot['v0-pers']} | v1-pers {agree['v1-pers']}/{tot['v1-pers']}")
     print("\n  per-system v1-v0: public | " + " | ".join(VALIDATORS))
     for s in SYSTEMS:

@@ -50,6 +50,14 @@ def slots_used(day):
     return used
 
 
+def guard_release_dir(path):
+    """Refuse to overwrite a release folder that a built ZIP was made from (scored artifacts are write-once)."""
+    path = Path(path).resolve()
+    used = {(ROOT / r["source"]).resolve() for r in read() if r["event"] == "built" and r.get("source")}
+    if any(path == u or u in path.parents for u in used):
+        raise SystemExit(f"REFUSED: {path} was zipped for submission; write a new version directory instead")
+
+
 def public_ok_hashes():
     """Folder hashes that scored as expected in public (never DIAG)."""
     ok = {}

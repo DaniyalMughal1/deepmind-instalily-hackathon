@@ -1,30 +1,40 @@
-system,version,rung,cv_fc,cv_loro,cv_sus,cv_ord,cv_rec,cv_comp,cv_by_horizon,stress_flags,runtime_s,public_score,final_eligible,zip,note
-ad_auction,persistence-v0,T3/L0,,,,,,,,,0.1,0.4711,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-epidemic,persistence-v0,T3/L0,,,,,,,,,0.1,0.272,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-hospital_queue,persistence-v0,T3/L0,,,,,,,,,0.1,0.4428,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-market,persistence-v0,T3/L0,,,,,,,,,0.1,0.1849,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-power_grid,persistence-v0,T3/L0,,,,,,,,,0.1,0.4867,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-reservoir,persistence-v0,T3/L0,,,,,,,,,0.1,0.3471,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-social_contagion,persistence-v0,T3/L0,,,,,,,,,0.1,0.3052,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-supply_chain,persistence-v0,T3/L0,,,,,,,,,0.1,0.4203,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-traffic,persistence-v0,T3/L0,,,,,,,,,0.1,0.2636,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-wildlife,persistence-v0,T3/L0,,,,,,,,,0.1,0.2227,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
-ad_auction,l2v0,L2 (pilot-only corridor),,0.8011,,,,,,,0.4,0.6865,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.2154; long-run saved-prediction L2 0.7267 vs pers 0.508
-epidemic,l2v0,L2 (pilot-only corridor),,0.7389,,,,,,,0.4,0.2353,no (regressed vs persistence),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence -0.0367; long-run saved-prediction L2 0.6853 vs pers 0.6912
-hospital_queue,l2v0,L2 (pilot-only corridor),,0.7424,,,,,,,0.4,0.584,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.1412; long-run saved-prediction L2 0.7525 vs pers 0.4992
-market,l2v0,L2 (pilot-only corridor),,0.8553,,,,,,,0.4,0.5218,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3369; long-run saved-prediction L2 0.8031 vs pers 0.29
-power_grid,l2v0,L2 (pilot-only corridor),,0.7023,,,,,,,0.4,0.5612,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.0745; long-run saved-prediction L2 0.6345 vs pers 0.537
-reservoir,l2v0,L2 (pilot-only corridor),,0.7557,,,,,,,0.4,0.7223,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3752; long-run saved-prediction L2 0.7984 vs pers 0.4166
-supply_chain,l2v0,L2 (pilot-only corridor),,0.6974,,,,,,,0.4,0.7224,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3021; long-run saved-prediction L2 0.5762 vs pers 0.3937
-traffic,l2v0,L2 (pilot-only corridor),,0.7712,,,,,,,0.4,0.6149,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3513; long-run saved-prediction L2 0.7545 vs pers 0.4128
-wildlife,l2v0,L2 (pilot-only corridor),,0.8726,,,,,,,0.4,0.5834,yes,PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3607; long-run saved-prediction L2 0.8255 vs pers 0.3701
-ad_auction,l2v1,L2 (per_control),0.77,0.7288,,,,,,none,0.6,0.6539,yes (scored ok),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.111, FC gain +0.109, P>0 1.0"
-epidemic,l2v1,L2 (corridor),0.813,0.7359,,,,,,none,0.6,0.4,yes (scored ok),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.142, FC gain +0.194, P>0 1.0"
-hospital_queue,l2v1,L2 (per_control),0.7346,0.7858,,,,,,none,0.6,0.6418,yes (scored ok),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.150, FC gain +0.158, P>0 1.0"
-market,l2v1,L2 (per_control),0.8496,0.8346,,,,,,none,0.6,0.515,yes (scored ok),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.042, FC gain +0.034, P>0 0.991"
-power_grid,l2v1,L2 (per_control),0.7207,0.7945,,,,,,none,0.6,0.5393,yes (scored ok),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.153, FC gain +0.086, P>0 1.0"
-reservoir,l2v1,L2 (corridor),0.8119,0.7643,,,,,,none,0.6,0.7117,yes (scored ok),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.027, FC gain +0.023, P>0 1.0"
-social_contagion,l2v1,L2 (per_control),0.6845,0.771,,,,,,none,0.6,0.4509,yes (scored ok),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (persistence) on identical folds: gain +0.234, FC gain +0.316, P>0 1.0"
-supply_chain,l2v1,L2 (per_control),0.6482,0.8194,,,,,,none,0.6,0.6801,yes (scored ok),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.059, FC gain -0.049, P>0 0.911"
-traffic,l2v1,L2 (per_control),0.6347,0.7225,,,,,,none,0.6,,not uploaded (no gain vs incumbent),(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain -0.001, FC gain -0.024, P>0 0.483"
-wildlife,l2v1,L2 (per_control),0.8574,0.8748,,,,,,none,0.6,0.5815,yes (scored ok),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.104, FC gain +0.046, P>0 1.0"
+system,version,rung,cv_fc,cv_loro,cv_sus,cv_ord,cv_rec,cv_comp,cv_by_horizon,stress_flags,runtime_s,public_score,best_known,final_eligible,zip,note
+ad_auction,persistence-v0,T3/L0,,,,,,,,,0.1,0.4711,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+epidemic,persistence-v0,T3/L0,,,,,,,,,0.1,0.272,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+hospital_queue,persistence-v0,T3/L0,,,,,,,,,0.1,0.4428,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+market,persistence-v0,T3/L0,,,,,,,,,0.1,0.1849,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+power_grid,persistence-v0,T3/L0,,,,,,,,,0.1,0.4867,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+reservoir,persistence-v0,T3/L0,,,,,,,,,0.1,0.3471,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+social_contagion,persistence-v0,T3/L0,,,,,,,,,0.1,0.3052,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+supply_chain,persistence-v0,T3/L0,,,,,,,,,0.1,0.4203,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+traffic,persistence-v0,T3/L0,,,,,,,,,0.1,0.2636,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+wildlife,persistence-v0,T3/L0,,,,,,,,,0.1,0.2227,,no (scored ok but not best-known),PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+ad_auction,l2v0,L2 (pilot-only corridor),,0.8011,,,,,,,0.4,0.6865,yes,yes (best-known),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.2154; long-run saved-prediction L2 0.7267 vs pers 0.508
+epidemic,l2v0,L2 (pilot-only corridor),,0.7389,,,,,,,0.4,0.2353,,no (scored ok but not best-known),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence -0.0367; long-run saved-prediction L2 0.6853 vs pers 0.6912
+hospital_queue,l2v0,L2 (pilot-only corridor),,0.7424,,,,,,,0.4,0.584,,no (scored ok but not best-known),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.1412; long-run saved-prediction L2 0.7525 vs pers 0.4992
+market,l2v0,L2 (pilot-only corridor),,0.8553,,,,,,,0.4,0.5218,yes,yes (best-known),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3369; long-run saved-prediction L2 0.8031 vs pers 0.29
+power_grid,l2v0,L2 (pilot-only corridor),,0.7023,,,,,,,0.4,0.5612,yes,yes (best-known),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.0745; long-run saved-prediction L2 0.6345 vs pers 0.537
+reservoir,l2v0,L2 (pilot-only corridor),,0.7557,,,,,,,0.4,0.7223,yes,yes (best-known),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3752; long-run saved-prediction L2 0.7984 vs pers 0.4166
+supply_chain,l2v0,L2 (pilot-only corridor),,0.6974,,,,,,,0.4,0.7224,yes,yes (best-known),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3021; long-run saved-prediction L2 0.5762 vs pers 0.3937
+traffic,l2v0,L2 (pilot-only corridor),,0.7712,,,,,,,0.4,0.6149,yes,yes (best-known),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3513; long-run saved-prediction L2 0.7545 vs pers 0.4128
+wildlife,l2v0,L2 (pilot-only corridor),,0.8726,,,,,,,0.4,0.5834,yes,yes (best-known),PUBLIC_0924_1020_a350f4cf.zip,public delta vs persistence +0.3607; long-run saved-prediction L2 0.8255 vs pers 0.3701
+ad_auction,l2v1,L2 (per_control),0.77,0.7288,,,,,,none,0.6,0.6539,,no (scored ok but not best-known),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.111, FC gain +0.109, P>0 1.0"
+epidemic,l2v1,L2 (corridor),0.813,0.7359,,,,,,none,0.6,0.4,yes,yes (best-known),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.142, FC gain +0.194, P>0 1.0"
+hospital_queue,l2v1,L2 (per_control),0.7346,0.7858,,,,,,none,0.6,0.6418,yes,yes (best-known),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.150, FC gain +0.158, P>0 1.0"
+market,l2v1,L2 (per_control),0.8496,0.8346,,,,,,none,0.6,0.515,,no (scored ok but not best-known),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.042, FC gain +0.034, P>0 0.991"
+power_grid,l2v1,L2 (per_control),0.7207,0.7945,,,,,,none,0.6,0.5393,,no (scored ok but not best-known),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.153, FC gain +0.086, P>0 1.0"
+reservoir,l2v1,L2 (corridor),0.8119,0.7643,,,,,,none,0.6,0.7117,,no (scored ok but not best-known),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.027, FC gain +0.023, P>0 1.0"
+social_contagion,l2v1,L2 (per_control),0.6845,0.771,,,,,,none,0.6,0.4509,yes,yes (best-known),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (persistence) on identical folds: gain +0.234, FC gain +0.316, P>0 1.0"
+supply_chain,l2v1,L2 (per_control),0.6482,0.8194,,,,,,none,0.6,0.6801,,no (scored ok but not best-known),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.059, FC gain -0.049, P>0 0.911"
+traffic,l2v1,L2 (per_control),0.6347,0.7225,,,,,,none,0.6,,,no (not publicly scored),(candidate),"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain -0.001, FC gain -0.024, P>0 0.483"
+wildlife,l2v1,L2 (per_control),0.8574,0.8748,,,,,,none,0.6,0.5815,,no (scored ok but not best-known),PUBLIC_0924_1046_eb95244c.zip,"vs uploaded incumbent (L2 v0 (uploaded)) on identical folds: gain +0.104, FC gain +0.046, P>0 1.0"
+epidemic,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v1: S1 +0.107 (alt seeds +0.099), S2 +0.073 -> PASS: public A/B candidate"
+market,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v0: S1 -0.030 (alt seeds +0.019), S2 +0.059 -> fail: S1 out-of-run -0.030 < -0.01"
+traffic,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v0: S1 -0.015 (alt seeds -0.011), S2 +0.046 -> fail: S1 out-of-run -0.015 < -0.01; S3 alt seeds -0.011 < -0.01"
+power_grid,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v0: S1 +0.066 (alt seeds +0.078), S2 +0.154 -> PASS: public A/B candidate"
+supply_chain,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v0: S1 -0.035 (alt seeds -0.169), S2 -0.036 -> fail: S1 out-of-run -0.035 < -0.01; S2 in-run -0.036 < 0; S3 alt seeds -0.169 < -0.01"
+wildlife,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v0: S1 +0.017 (alt seeds -0.089), S2 +0.024 -> fail: S3 alt seeds -0.089 < -0.01"
+reservoir,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v0: S1 -0.064 (alt seeds -0.068), S2 -0.021 -> fail: S1 out-of-run -0.064 < -0.01; S2 in-run -0.021 < 0; S3 alt seeds -0.068 < -0.01"
+ad_auction,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v0: S1 +0.022 (alt seeds +0.012), S2 +0.072 -> PASS: public A/B candidate"
+social_contagion,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v1: S1 -0.008 (alt seeds -0.208), S2 -0.040 -> fail: S2 in-run -0.040 < 0; S3 alt seeds -0.208 < -0.01"
+hospital_queue,l1v0,"L1 (modal OE, n3, tau<=300)",,,,,,,,none,0.4,,,no (not publicly scored),(candidate),"screen vs best-known best:l2v1: S1 -0.088 (alt seeds -0.080), S2 -0.177 -> fail: S1 out-of-run -0.088 < -0.01; S2 in-run -0.177 < 0; S3 alt seeds -0.080 < -0.01"
