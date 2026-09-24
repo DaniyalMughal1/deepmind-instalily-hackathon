@@ -1,0 +1,26 @@
+# ad_auction — research notes
+
+## Documents (read 2026-09-24)
+- Reset samples ONLY the initial observables, from: `{"conversions": [0.4, 1.5], "spend": [10.0, 30.0], "win_rate": [0.25, 0.5]}` (distribution within ranges not stated; census checks).
+- Initial reports carry the same observation noise as research readings.
+- Unobserved memory: fixed reference rule, "including any deterministic dependence on the initial observable state"; no random prehistory; same rule in public/final.
+- Each phase: 40 episodes x 4000 steps = 10 sustained / 10 intervention-order / 10 recovery-spacing / 10 joint-intervention.
+- No mechanism information beyond the brief. Nothing contradicts PLAN.md §8.
+
+## Prior hypotheses and A/B/C table (from PLAN.md §8; update with evidence for/against + confidence)
+**Hypotheses**
+- Nested audience segments by breadth.
+- win_rate is a rival-bid CDF.
+- spend = min(budget_cap, …) (verify).
+- Conversions come from a capacity-limited queue: a plateau, then a flat-then-drop drain.
+
+| Mechanism | Signature | Experiment |
+|---|---|---|
+| A1 Rival capital reallocation | win_rate drifts at a constant action with a non-binding budget; breadth round-trip mismatch | Long run: narrow → broad → narrow hold |
+| A2 Exposure fatigue | Reach depletion depends on rest length | Long run: recovery ladder |
+| A3 Broad-introduction priming | Conversions/spend differ between broad → narrow and narrow → broad | ★ **Broad → narrow vs narrow → broad at equal, non-binding spend** |
+
+- ★ Second contrast: a **static up/down sweep run** (bid, breadth, budget at ~6 ticks per level), which shows hysteresis.
+- **Likely an early high scorer.**
+
+## Findings log

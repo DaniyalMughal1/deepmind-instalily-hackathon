@@ -1,0 +1,27 @@
+# traffic — research notes
+
+## Documents (read 2026-09-24)
+- Reset samples ONLY the initial observables, from: `{"flow_a": [30.0, 45.0], "flow_b": [30.0, 45.0], "speed_a": [30.0, 45.0], "speed_b": [30.0, 45.0]}` (distribution within ranges not stated; census checks).
+- Initial reports carry the same observation noise as research readings.
+- Unobserved memory: fixed reference rule, "including any deterministic dependence on the initial observable state"; no random prehistory; same rule in public/final.
+- Each phase: 40 episodes x 4000 steps = 10 sustained / 10 intervention-order / 10 recovery-spacing / 10 joint-intervention.
+- No mechanism information beyond the brief. Nothing contradicts PLAN.md §8.
+
+## Prior hypotheses and A/B/C table (from PLAN.md §8; update with evidence for/against + confidence)
+**Hypotheses**
+- 2 routes × 2 classes, with approach, junction and exit buffers.
+- The junction is split by the signal; clearance moves the shared crew from junction to exits.
+- Spillback across routes.
+- Speed = an EMA of journey times plus the class mix.
+
+**First: resolve control semantics from the pilot plots.** Direction of ramp_metering (r=0, p=1) and toll (r=5, p=0). Does r empty the network?
+
+| Mechanism (named) | Signature | Experiment |
+|---|---|---|
+| A Route learning | Split shift survives a full drain | Long run: bias → drain → re-probe |
+| B Crew fatigue / switching | Drift under an exit-loaded hold with clearance 1; toggling 5/5 vs 30/30 at equal crew-hours differs | Long run: toggle-spacing block |
+| C Persistent spillback fronts | Slow recovery with capacity drop after overload; vanishes after a full drain | ★ **Clearance vs signal reversal after stopping arrivals** (brief) |
+
+- ★ Second contrast: **toll vs ramp preparations with similar totals** (brief).
+
+## Findings log

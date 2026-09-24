@@ -1,0 +1,11 @@
+system,version,rung,cv_fc,cv_loro,cv_sus,cv_ord,cv_rec,cv_comp,cv_by_horizon,stress_flags,runtime_s,public_score,final_eligible,zip,note
+ad_auction,persistence-v0,T3/L0,,,,,,,,,0.1,0.4711,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+epidemic,persistence-v0,T3/L0,,,,,,,,,0.1,0.272,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+hospital_queue,persistence-v0,T3/L0,,,,,,,,,0.1,0.4428,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+market,persistence-v0,T3/L0,,,,,,,,,0.1,0.1849,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+power_grid,persistence-v0,T3/L0,,,,,,,,,0.1,0.4867,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+reservoir,persistence-v0,T3/L0,,,,,,,,,0.1,0.3471,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+social_contagion,persistence-v0,T3/L0,,,,,,,,,0.1,0.3052,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+supply_chain,persistence-v0,T3/L0,,,,,,,,,0.1,0.4203,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+traffic,persistence-v0,T3/L0,,,,,,,,,0.1,0.2636,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)
+wildlife,persistence-v0,T3/L0,,,,,,,,,0.1,0.2227,yes,PUBLIC_0923_1253_9b883d70.zip,floor; determinism pair confirmed on social_contagion (0.3052 x2)

@@ -42,7 +42,10 @@ def context_for(system, meta, static_dir=None):
     if static_dir:
         d = Path(static_dir) / system
         if (d / "brief.json").is_file():
-            brief = json.loads((d / "brief.json").read_text())
+            full = json.loads((d / "brief.json").read_text())
+            if "forecast_context" in full:          # the gateway ships the exact scoring context
+                return full["forecast_context"]
+            brief = full
         if (d / "documents.json").is_file():
             documents = json.loads((d / "documents.json").read_text())
     return {
