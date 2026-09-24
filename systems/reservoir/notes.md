@@ -24,3 +24,8 @@
 - **Risks:** the period assumption for t > 2,000 (a 1% period error gives a 0.69 rad phase error at t=4,000); level integrates small biases.
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- inflow is an exogenous sinusoid: period 67.75 ticks, amplitude 2.2, R^2=0.992 over the whole run including the pulse (independent of actions). The 365 prior is rejected; the long run will cover ~17 periods. Phase vs reset still to test (twin head). Level rises from ~460 to spill cap ~955 within ~100 ticks; once full, outflow ~ release + spill tracks inflow. Pulse requests 20/tick but delivers ~15 (screens/availability); level drains ~4.9/tick and refills after. Quality drifts 0.95->0.93. G1=SLOW (clock).
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.

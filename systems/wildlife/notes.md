@@ -23,3 +23,8 @@
 - **Risks:** phase error over 4,000 steps; unknown split of the hunting quota; extinction.
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- Prey overshoot from reset (~200 at t~20) then settle ~121 N / ~97 S; predators decline steadily from ~10-13 to ~2.3 under r (surprise: predators collapse under the recovery action). Pulse crashes prey to ~8 within ~14 ticks; recovery overshoots (+47-54% of the step, prey ~180) and relaxes over >100 ticks -> consumer-resource rebound (mechanism A candidate). G1=SLOW.
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.

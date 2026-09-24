@@ -22,3 +22,8 @@
 - **Risk:** the saturation plateau is never reached in our runs. The long run needs one long campaign hold.
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- Steady growth under r (a: ~40->77 over 200 ticks, unsettled); pulse accelerates to ~195; after the pulse a sharp churn drop to ~55 then slow regrowth -> strong memory (-93 sigma) + autonomous S-curve dynamics. G1=SLOW.
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.

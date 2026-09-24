@@ -25,3 +25,8 @@
 - The OAT block in the long run finds the integer dead times and whether retail has sales.
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- Under r (order 0): shipments 0; retail drains 84->56->28->2->0 in 4 ticks (~28/tick outflow = sales/demand); supplier stock rises to a cap ~365 within ~25 ticks. Pulse: shipments ~18.5, then delayed deliveries keep arriving ~55 ticks after orders stop (burst to ~56); retail peaks ~416 at t~194 then drains. Supplier stock returns exactly to 361 (no long memory). Delay lines confirmed. G1=SLOW.
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.

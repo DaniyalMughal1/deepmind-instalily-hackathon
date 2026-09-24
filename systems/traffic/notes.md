@@ -25,3 +25,8 @@
 - ★ Second contrast: **toll vs ramp preparations with similar totals** (brief).
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- r = empty network: flows ~0, speeds free-flow ~49. Pulse: speeds fall to ~9/16 (tau90 19-32); flows bursty (flow_b mean 9, sd 12, 0-39); post-pulse discharge burst to ~59 on flow_a. speed_b recovers in ~30 ticks; speed_a stays ~2.5 below pre-pulse after 120 ticks (-23 sigma): persistent memory candidate (spillback / route learning / speed reporting). ramp_metering vs toll direction unresolved (both change in r->p) -> OAT block. G1=SLOW (unsettled under stress).
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.

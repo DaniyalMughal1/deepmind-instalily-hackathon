@@ -24,3 +24,8 @@
 - The brief's "diagnostic allocation at fixed staffing" comparison goes in the OAT block.
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- r drains the queue to ~23 within ~10 ticks, wait ~0. Pulse: queue to ~330 (cap-like), wait ~90. After the pulse the queue drains slowly (~1.6/tick; still ~130 after 120 ticks): long post-stress memory. Discharges drop to ~3 during the pulse then recover erratically. G1=SLOW.
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.

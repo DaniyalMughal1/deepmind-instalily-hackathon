@@ -25,3 +25,8 @@
 - **Risks:** rebound-timing ill-conditioning; waning timescale beyond any run; bed cap unidentified if never hit.
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- First wave from reset peaks ~522 cases at t=17; hospital_load flat-tops at ~155 for ~48 ticks (bed cap binding - supports H4). Second smaller wave ~t=170 under r. Restriction pulse cuts cases to ~20 within ~28 ticks; release -> rebound wave (cases ~190 at t~320). r2 plateau far from r1 (autonomous dynamics + possible post-restriction memory). G1=SLOW.
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.

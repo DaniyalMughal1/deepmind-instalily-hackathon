@@ -21,3 +21,8 @@
 | C Performance-chasing | Overshoot or ringing; variance above noise at constant controls | Long run: long constant hold after a joint step |
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- SURPRISE: initial volume reading (80-120) is not physical - true volume ~2, reached within ~20 ticks (explains persistence 0.18). Price drifts 105->94 over r1 (unsettled), keeps falling ~20 ticks after the pulse ends (pipeline lag), recovers to ~92 over ~120 ticks. Depth 90->40 under pulse, tau90~17 both ways, full recovery. G1=SLOW (price).
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.

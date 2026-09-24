@@ -24,3 +24,8 @@
 - **Risks:** TCL phase accumulation; reserve exhaustion timing.
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- Large damped oscillation even under constant r: load 63-170, frequency 48.97-51.14 Hz (mean ~50.2-50.5, not 50.0). Pulse: load overshoot ~2.6x the step (TCL rebound candidate A); renewable_share 0.38->0.05 immediately at interconnector 0.2 and only returns to ~0.35 (derating/thermal memory candidate C). Period not pinned by the 80-tick r1 window. G1=SLOW.
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.

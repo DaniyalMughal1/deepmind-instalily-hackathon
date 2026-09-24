@@ -24,3 +24,8 @@
 - **Likely an early high scorer.**
 
 ## Findings log
+
+### 2026-09-24 P1 pilot (r->p->r)
+- win_rate ~ static map of the action (0.26 at r, 0.56 at p, tau90~23, returns exactly). Spend spikes to ~78 at pulse onset then decays to ~38 (reach depletion / rival reallocation), ends below pre-pulse (-8 sigma). Conversions build over ~40 ticks (fulfillment pipeline); post-pulse lower than before (-9 sigma): cooldown/fatigue memory. Slow upward win_rate drift during the first ~80 ticks under r. G1=SLOW.
+- Initial readings of several flow-type observables do not persist (they relax within 1-20 ticks) - y0 matters little for those; pilot sigma_n estimates from first differences are provisional (overstated where real dynamics are bursty).
+- Documents did not change any pilot assumption.
