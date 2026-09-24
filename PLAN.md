@@ -415,6 +415,11 @@ Reservoir: the long run covers ≥730 contiguous ticks, i.e. 2 periods if P=365.
 - **Leave-one-run-out** on the short runs (pilot, contrast arms, test-mimic).
 - **Weighting:** by the test horizon composition (F5), time since last switch, and category tag.
 - **Promotion:** decided by the weighted gain with a **bootstrap over runs and blocks**, not by counting folds.
+  - **Recalibrated 2026-09-24 after the L2 v1 public result** (in-run folds had predicted 2/8 public v1-vs-v0 signs). A candidate replaces the system's **best-known public model** (`models/best_known.json`), not merely the latest local one, only if all three hold (code: `src/gate.py`):
+    - **G1 out-of-run (primary):** hold out the whole long run, train candidate and best-known recipes on the same short runs (a pilot-only best-known stays fixed), forecast the long run from reset. Gain ≥ 0.01 (0.02 if the config was picked on this fold from several), 50-step block-bootstrap P(gain > 0) ≥ 0.8, and gain ≥ 0 beyond the longest training run.
+    - **G2 forward-chaining (necessary, never sufficient):** mean gain ≥ 0 with both recipes refitted on identical folds.
+    - **G3 public:** paired public gain ≥ T (§10.1) before the candidate becomes a release candidate; a public loss > T reverts to the byte-identical best-known folder (`models/release/best_public/`).
+    - Short-horizon folds (leave-one-run-out, leave-one-experiment-out) are reported only.
 - **Ensemble members:** only models trained *with* the long run.
 
 ### Checks
