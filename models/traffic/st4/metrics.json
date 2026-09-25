@@ -1,0 +1,202 @@
+{
+ "base": "best_public st2 (PUBLIC_0925_0231_5d07eb0c.zip)",
+ "incumbent": "traffic:best:st2",
+ "chain": [
+  "traffic_empty_gate",
+  "traffic_demand_flow"
+ ],
+ "screen": {
+  "gain_hol": 0.026773926485649333,
+  "gain_hol_unweighted": 0.028543833195869346,
+  "gain_extrap": 0.023009764392621992,
+  "p_within_run": 0.99975,
+  "gain_fc": 0.020279830309357167,
+  "hol_inc": 0.7409194996797388,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "flow_a": 0.7869201408146851,
+   "flow_b": 0.7994154720014179,
+   "speed_a": 0.7233933891440723,
+   "speed_b": 0.7610447027013769
+  },
+  "incumbent": {
+   "flow_a": 0.7381097142226161,
+   "flow_b": 0.7411301926508895,
+   "speed_a": 0.7233933891440723,
+   "speed_b": 0.7610447027013769
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.8346053128950184,
+   "recovery": 0.7040909174411362,
+   "composition": 0.7643840481600096
+  },
+  "incumbent": {
+   "sustained": 0.768527874239369,
+   "recovery": 0.7040909174411362,
+   "composition": 0.750139707358711
+  }
+ },
+ "layers": [
+  {
+   "kind": "traffic_empty_gate",
+   "N": 50.0,
+   "q_lo": 0.05,
+   "t_report": 20,
+   "bounds": {
+    "ramp_metering": [
+     0.0,
+     1.0
+    ],
+    "signal_timing": [
+     0.1,
+     0.9
+    ]
+   },
+   "ref": {
+    "ramp_metering": 0.0,
+    "signal_timing": 0.5
+   },
+   "g_ref_a": 0.5,
+   "g_ref_b": 0.5,
+   "cap": 49.21492631855813,
+   "lo": {
+    "a": 42.148004103286496,
+    "b": 46.889894434691485
+   },
+   "v_fresh": {
+    "a": 48.89496637932735,
+    "b": 48.89082556696183
+   },
+   "n_post": {
+    "a": 239,
+    "b": 301
+   },
+   "n_fresh": {
+    "a": 180,
+    "b": 180
+   }
+  },
+  {
+   "kind": "traffic_demand_flow",
+   "K": 25,
+   "D5_win": 10,
+   "Cp_win": 30,
+   "empty_win": 20,
+   "form": "linear",
+   "route_guard": true,
+   "cap_guard": true,
+   "split_mode": "half",
+   "mode": "replace",
+   "clock": "all",
+   "controls": [
+    "signal_timing",
+    "lane_closure",
+    "toll",
+    "ramp_metering",
+    "freight_priority",
+    "clearance_effort"
+   ],
+   "bounds": {
+    "signal_timing": [
+     0.1,
+     0.9
+    ],
+    "lane_closure": [
+     0.0,
+     0.75
+    ],
+    "toll": [
+     0.0,
+     5.0
+    ],
+    "ramp_metering": [
+     0.0,
+     1.0
+    ],
+    "freight_priority": [
+     0.0,
+     1.0
+    ],
+    "clearance_effort": [
+     0.0,
+     1.0
+    ]
+   },
+   "ref": {
+    "signal_timing": 0.5,
+    "lane_closure": 0.0,
+    "toll": 5.0,
+    "ramp_metering": 0.0,
+    "freight_priority": 0.5,
+    "clearance_effort": 1.0
+   },
+   "evidence": {
+    "D5_hold": [
+     "E102B",
+     10,
+     40
+    ],
+    "p_hold": [
+     "P1",
+     100,
+     160
+    ],
+    "cycles": [
+     [
+      47.245313853476446,
+      "E101B",
+      0,
+      75,
+      25.0
+     ],
+     [
+      38.65114589737389,
+      "E101A",
+      0,
+      75,
+      25.0
+     ],
+     [
+      31.124806509332657,
+      "P1",
+      100,
+      280,
+      60.0
+     ],
+     [
+      7.670516672085055,
+      "E103L",
+      480,
+      503,
+      20.0
+     ],
+     [
+      61.66046607193592,
+      "E103L",
+      936,
+      996,
+      15.0
+     ],
+     [
+      27.392653156498813,
+      "E102A",
+      40,
+      75,
+      20.0
+     ]
+    ]
+   },
+   "enabled": true,
+   "D5": 23.424186302927225,
+   "D0_lb": 61.66046607193592,
+   "D0": 61.66046607193592,
+   "C_p": 20.163352204643072,
+   "kappa": 51.537652363048075
+  }
+ ]
+}
