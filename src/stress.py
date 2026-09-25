@@ -68,11 +68,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", default="l2v0")
     ap.add_argument("--runtime", default="l2_predict.py")
+    ap.add_argument("--systems", help="comma-separated subset (default: all 10); results merge into the stress file")
     args = ap.parse_args()
     load_runtime(args.runtime)
     meta = load()
-    out = {}
-    for s in SYSTEMS:
+    path = ROOT / "models" / f"{args.version}_stress.json"
+    out = json.loads(path.read_text()) if args.systems and path.exists() else {}
+    for s in (args.systems.split(",") if args.systems else SYSTEMS):
         d = ROOT / "models" / s / args.version
         model = json.loads((d / "model.json").read_text())
         metrics = json.loads((d / "metrics.json").read_text())
@@ -81,7 +83,7 @@ def main():
         worst = max(f["clip_rate"].items(), key=lambda kv: kv[1])
         print(f"{s:17s} nonfinite={f['nonfinite']} late_drift={f['late_drift'] or 'none'} "
               f"max_clip_rate={worst[0]}:{worst[1]:.1%} projected_40={f['projected_40_s']}s")
-    (ROOT / "models" / f"{args.version}_stress.json").write_text(json.dumps(out, indent=2))
+    path.write_text(json.dumps(out, indent=2))
 
 
 if __name__ == "__main__":

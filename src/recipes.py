@@ -162,6 +162,9 @@ def best_known_recipe(system):
     if v.startswith("l1"):
         from l1 import L1Recipe      # lazy: l1 imports this module
         return L1Recipe(m["config"], f"{system}:best:{v}")
+    if v.startswith("st"):
+        from structure import best_recipe      # lazy: structure imports this module
+        return best_recipe(system, m, f"{system}:best:{v}")
     if v == "T3 persistence":
         return PersistenceRecipe()
     raise ValueError(f"{system}: no recipe for best-known version {v!r}")
