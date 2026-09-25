@@ -96,15 +96,15 @@
   ]
  },
  "traffic": {
-  "best_score": 0.6875,
-  "best_version": "st2",
+  "best_score": 0.7094,
+  "best_version": "st4",
   "best_arch": "corridor",
-  "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
-  "best_receipt": "1102",
-  "best_folder_sha": "4311e83b510a794c579920e28bde23e081406730814e23b56b08df7e00b248db",
-  "latest_score": 0.6875,
-  "latest_version": "st2",
-  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "best_zip": "PUBLIC_0925_1839_4dc99db4.zip",
+  "best_receipt": "1263",
+  "best_folder_sha": "f5cd9115cd7495952d1b7b892afc1d64874d15b289749d3225924abac86dd536",
+  "latest_score": 0.7094,
+  "latest_version": "st4",
+  "latest_zip": "PUBLIC_0925_1839_4dc99db4.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -126,6 +126,13 @@
     "score": 0.6875,
     "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
     "receipt": "1102"
+   },
+   {
+    "version": "st4",
+    "arch": "corridor",
+    "score": 0.7094,
+    "zip": "PUBLIC_0925_1839_4dc99db4.zip",
+    "receipt": "1263"
    }
   ]
  },
@@ -219,15 +226,15 @@
   ]
  },
  "wildlife": {
-  "best_score": 0.5978,
-  "best_version": "st2",
+  "best_score": 0.6044,
+  "best_version": "st4",
   "best_arch": "corridor",
-  "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
-  "best_receipt": "1103",
-  "best_folder_sha": "43abac3d2df776ac35ea89a84b445542254c1e411aa5961e02d61fd3d9e95f43",
-  "latest_score": 0.5978,
-  "latest_version": "st2",
-  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "best_zip": "PUBLIC_0925_1839_4dc99db4.zip",
+  "best_receipt": "1264",
+  "best_folder_sha": "013c5f6e72b1d82e52e1cd309929ba36eefc671ff4bfb9661e873def8d08f52b",
+  "latest_score": 0.6044,
+  "latest_version": "st4",
+  "latest_zip": "PUBLIC_0925_1839_4dc99db4.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -256,6 +263,13 @@
     "score": 0.5978,
     "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
     "receipt": "1103"
+   },
+   {
+    "version": "st4",
+    "arch": "corridor",
+    "score": 0.6044,
+    "zip": "PUBLIC_0925_1839_4dc99db4.zip",
+    "receipt": "1264"
    }
   ]
  },
@@ -403,9 +417,9 @@
   "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
   "best_receipt": "1098",
   "best_folder_sha": "585abcc3b470cd927188249f1201ac61d3cec20e8151cd11f5035d97265e019a",
-  "latest_score": 0.6669,
-  "latest_version": "st2",
-  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "latest_score": 0.6692,
+  "latest_version": "st4",
+  "latest_zip": "PUBLIC_0925_1839_4dc99db4.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -434,6 +448,13 @@
     "score": 0.6669,
     "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
     "receipt": "1098"
+   },
+   {
+    "version": "st4",
+    "arch": "per_control",
+    "score": 0.6692,
+    "zip": "PUBLIC_0925_1839_4dc99db4.zip",
+    "receipt": "1262"
    }
   ]
  }
