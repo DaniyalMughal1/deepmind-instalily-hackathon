@@ -1,11 +1,14 @@
-"""L2 forecaster (open-loop filter bank + ridge readout). Self-contained: numpy + scipy only.
+"""L1 forecaster: output-error state-space model in a contraction (modal) basis. Self-contained: numpy (+ scipy).
 
-Rung L2 of the approved ladder. v0 is fitted on the r->p->r pilot only, where every control moves
-together, so the driving input is the scalar corridor coordinate
-    lam(t) = mean over controls of (u_c - r_c) / (p_c - r_c)        (0 = recovery action r, 1 = pulse p)
-Features: exponential filters of lam (state starts at r), reset-transient decays exp(-t/tau), optional
-periodic terms (only where diagnosed), and a few filter products. Filter features are clipped to their
-training range, so the output stays bounded for any schedule. Any failure falls back to persistence.
+Rung L1 of the approved ladder. Per system, all observables jointly, standardized units (~):
+    phi_t = [u_t, u_t^2, periodic terms where diagnosed]        u = controls normalized to their bounds
+    z_t   = lam * z_{t-1} + (1 - |lam|) (B phi_t + b)            complex diagonal state, |lam_j| < 1
+    z_0   = xbar + K s0                                          s0 = standardized initial reading, clipped to
+                                                                 the range of training initials
+    y~_t  = Re(C z_t) + D phi_t + d,   y = mu + sd * y~          clipped to the training envelope
+A diagonal (normal) transition with |lam| < 1 is a contraction in the Euclidean norm, so rollouts stay bounded
+for any schedule and any switching. The forecast is the median over the fitted members (seeds).
+Any failure falls back to persistence.
 """
 import os
 
@@ -31,113 +34,73 @@ except Exception:
 
 _T0 = time.monotonic()
 _MODEL = None
-FILTER_TAUS = (1.0, 3.0, 10.0, 30.0, 100.0, 300.0)
-RESET_TAUS = (3.0, 10.0, 30.0, 100.0)
-PAIRS = ((0, 0), (0, 3), (2, 2), (2, 4), (3, 3), (4, 4), (1, 5), (5, 5))
 
 
-def corridor_coordinate(actions, controls, r, p):
-    lam = np.zeros(len(actions))
-    moving = [c for c in controls if abs(p[c] - r[c]) > 1e-12]
-    for c in moving:
-        u = np.array([float(a.get(c, r[c])) if a.get(c) is not None else r[c] for a in actions])
-        lam += (u - r[c]) / (p[c] - r[c])
-    return lam / max(1, len(moving))
-
-
-def ema(x, tau, x0=0.0):
-    a = 1.0 / tau
-    if lfilter is not None:
-        y, _ = lfilter([a], [1.0, -(1.0 - a)], x, zi=[(1.0 - a) * x0])
-        return y
-    y, prev = np.empty(len(x)), x0
-    for i, v in enumerate(x):
-        prev = a * v + (1.0 - a) * prev
-        y[i] = prev
-    return y
-
-
-def features(lam, period=None, filt_clip=None):
-    """Design matrix (no intercept). Returns X and the raw (pre-clip) filter matrix."""
-    n = len(lam)
-    t = np.arange(1, n + 1, dtype=float)
-    filt = np.column_stack([ema(lam, tau, 0.0) for tau in FILTER_TAUS])
-    raw = filt.copy()
-    if filt_clip is not None:
-        filt = np.clip(filt, filt_clip[0], filt_clip[1])
-    cols = [filt]
-    cols.append(np.column_stack([np.exp(-t / tau) for tau in RESET_TAUS]))
-    if period:
-        cols.append(np.column_stack([f(2 * math.pi * k * t / period) for k in (1, 2) for f in (np.sin, np.cos)]))
-    cols.append(np.column_stack([filt[:, i] * filt[:, j] for i, j in PAIRS]))
-    return np.column_stack(cols), raw
-
-
-# ---------------------------------------------------------------- v1: per-control filter bank (plan §6 L2)
-V1_TAUS = (1.0, 3.0, 10.0, 30.0, 100.0, 300.0, 1000.0)
-V1_DTAUS = (10.0, 100.0)            # filtered |delta u| (switching / orientation)
-V1_PAIR_TAUS = (10.0, 100.0)        # products of filtered controls (joint history, composition)
-V1_Y0_TAUS = (3.0, 10.0, 30.0, 100.0, 300.0)
-
-
-def features_v1(actions, initial, model, clip=True):
-    """Returns the linear design matrix (no intercept) and the raw clip-able block for range bookkeeping."""
+def phi(model, actions):
     controls = model["controls"]
     n = len(actions)
-    t = np.arange(1, n + 1, dtype=float)
     lo, hi = np.array(model["u_lo"]), np.array(model["u_hi"])
-    pre = np.array(model["prehistory"])
     U = np.empty((n, len(controls)))
     for j, c in enumerate(controls):
         U[:, j] = [float(a.get(c, model["r"][c])) if a.get(c) is not None else model["r"][c] for a in actions]
     U = np.clip((U - lo) / np.where(hi > lo, hi - lo, 1.0), -0.5, 1.5)
-    filt = np.column_stack([ema(U[:, j], tau, pre[j]) for j in range(len(controls)) for tau in V1_TAUS])
-    dU = np.abs(np.diff(np.vstack([pre, U]), axis=0))
-    dfilt = np.column_stack([ema(dU[:, j], tau, 0.0) for j in range(len(controls)) for tau in V1_DTAUS])
-    raw = np.hstack([filt, dfilt])
-    if clip and "clip_min" in model:
-        raw = np.clip(raw, np.array(model["clip_min"]), np.array(model["clip_max"]))
-    filt, dfilt = raw[:, : filt.shape[1]], raw[:, filt.shape[1]:]
-    k = len(V1_TAUS)
-    pairs = []
-    for tau in V1_PAIR_TAUS:
-        ti = V1_TAUS.index(tau)
-        cols = [filt[:, j * k + ti] for j in range(len(controls))]
-        pairs += [cols[i] * cols[j] for i in range(len(cols)) for j in range(i + 1, len(cols))]
-    blocks = [filt, dfilt]
-    if pairs:
-        blocks.append(np.column_stack(pairs))
-    blocks.append(np.column_stack([np.exp(-t / tau) for tau in RESET_TAUS]))
-    if model.get("y0_obs"):
-        z = np.array([(float(initial.get(o, mu)) - mu) / sd for o, mu, sd in
-                      zip(model["y0_obs"], model["y0_mu"], model["y0_sd"])])
-        z = np.clip(np.nan_to_num(z), -4.0, 4.0)
-        blocks.append(np.column_stack([np.full(n, zi) * np.exp(-t / tau) for zi in z for tau in V1_Y0_TAUS]
-                                      + [np.full(n, zi) for zi in z]))
+    cols = [U, U * U]
     if model.get("period"):
+        t = np.arange(1, n + 1, dtype=float)
         P = model["period"]
-        blocks.append(np.column_stack([f(2 * math.pi * kk * t / P) for kk in (1, 2) for f in (np.sin, np.cos)]))
-    return np.hstack(blocks), raw
+        cols.append(np.column_stack([f(2 * math.pi * k * t / P) for k in (1, 2) for f in (np.sin, np.cos)]))
+    return np.hstack(cols)
 
 
-def readout(m, X):
-    Z = (X[:, m["cols"]] - np.array(m["mu"])) / np.array(m["sd"])
-    if m.get("pca") is not None:
-        P = Z @ np.array(m["pca"])
-        q = np.column_stack([P[:, i] * P[:, j] for i in range(P.shape[1]) for j in range(i, P.shape[1])])
-        Z = np.hstack([Z, (q - np.array(m["q_mu"])) / np.array(m["q_sd"])])
-    return m["intercept"] + Z @ np.array(m["beta"])
+def s0_vec(model, initial):
+    z = []
+    for o, mu, sd in zip(model["obs_names"], model["y0_mu"], model["y0_sd"]):
+        try:
+            v = float(initial.get(o, mu))
+        except (TypeError, ValueError):
+            v = mu
+        z.append((v - mu) / sd)
+    z = np.clip(np.nan_to_num(np.array(z, dtype=float)), -4.0, 4.0)
+    if "s0_lo" in model:                               # never extrapolate the initial-state map beyond training
+        z = np.clip(z, np.array(model["s0_lo"]), np.array(model["s0_hi"]))
+    return z
+
+
+def filt(lam, x, z0):
+    """z_t = lam * z_{t-1} + x_t for t = 1..T, with z_0 given; returns z_1..z_T."""
+    if lfilter is not None:
+        return lfilter([1.0], [1.0, -lam], x, zi=[lam * z0])[0]
+    out, prev = np.empty(len(x), dtype=complex), z0
+    for i, v in enumerate(x):
+        prev = lam * prev + v
+        out[i] = prev
+    return out
+
+
+def member(d):
+    cx = lambda k: np.array(d[k + "_re"], dtype=float) + 1j * np.array(d[k + "_im"], dtype=float)  # noqa: E731
+    return {"lam": cx("lam"), "B": cx("B"), "b": cx("b"), "xbar": cx("xbar"), "K": cx("K"), "C": cx("C"),
+            "D": np.array(d["D"], dtype=float), "d": np.array(d["d"], dtype=float)}
+
+
+def rollout(m, Phi, s0):
+    V = (Phi @ m["B"].T + m["b"]) * (1.0 - np.abs(m["lam"]))       # unit DC gain per unit of B (conditioning)
+    z0 = m["xbar"] + m["K"] @ s0
+    Z = np.column_stack([filt(m["lam"][j], V[:, j], z0[j]) for j in range(len(m["lam"]))])
+    return Z, (Z @ m["C"].T).real + Phi @ m["D"].T + m["d"]
 
 
 def forecast(model, actions, initial=None):
-    if model.get("mode") == "per_control":
-        X, _ = features_v1(actions, initial or {}, model)
-    else:
-        lam = corridor_coordinate(actions, model["controls"], model["r"], model["p"])
-        X, _ = features(lam, model.get("period"), (np.array(model["filt_min"]), np.array(model["filt_max"])))
+    members = model.get("_members")
+    if members is None:
+        members = model["_members"] = [member(d) for d in model["members"]]
+    Phi = phi(model, actions)
+    s0 = s0_vec(model, initial or {})
+    Yt = np.median(np.stack([rollout(m, Phi, s0)[1] for m in members]), axis=0)
     out = {}
-    for o, m in model["obs"].items():
-        out[o] = np.clip(readout(m, X), m["lo"], m["hi"])
+    for i, o in enumerate(model["obs_names"]):
+        ob = model["obs"][o]
+        out[o] = np.clip(ob["mu"] + ob["sd"] * Yt[:, i], ob["lo"], ob["hi"])
     return out
 
 
