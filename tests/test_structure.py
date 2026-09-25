@@ -1,4 +1,4 @@
-"""Structure add-on (st1, st2) checks on the released folders: the base outputs are those of the model the layer was
+"""Structure add-on (st1, st2, st3) checks on the released folders: the base outputs are those of the model the layer was
 built on, byte for byte; the layer's identities hold on any schedule; predict() stays on the primary tier for awkward
 inputs."""
 import importlib.util
@@ -27,6 +27,9 @@ CASES = {
     ("st2", "hospital_queue"): ("l2v1", ("queue", "discharges")),
     ("st2", "supply_chain"): ("l2v0", ("shipments", "inventory_supplier", "inventory_retail")),
     ("st2", "wildlife"): ("l2v0", ("prey_north", "prey_south")),
+    ("st3", "epidemic"): ("l1v0", ("daily_cases", "hospital_load")),
+    ("st3", "social_contagion"): ("l2v1", ("adopters_a", "adopters_b")),
+    ("st3", "ad_auction"): ("st1", ("spend",)),
 }
 MAY_NOT_BIND = {("st1", "ad_auction"), ("st2", "power_grid"), ("st2", "wildlife")}   # layers that act only in some regimes
 STRUCT_KEYS = ("structure", "version", "base_version", "root_version")
@@ -111,15 +114,15 @@ def test_reservoir_balance_bounds():
         assert np.all(np.isfinite(out["inflow"]))
 
 
-def test_st2_runtime_layers_match_the_layer_modules():
-    """The runtimes embed each Round 3 layer's apply-side code; it must agree bit for bit with src/layers."""
+def test_chain_runtime_layers_match_the_layer_modules():
+    """The runtimes embed each Round 3-4 layer's apply-side code; it must agree bit for bit with src/layers."""
     sys.path.insert(0, str(ROOT / "src"))
     import importlib as il
     rts = [module(ROOT / "runtime" / f, f"rt_{f[:-3]}") for f in ("l2st_predict.py", "l1st_predict.py", "l2v1st_predict.py")]
     for (version, system), (_, layer_obs) in CASES.items():
-        if version != "st2":
+        if version not in ("st2", "st3"):
             continue
-        d = ROOT / "models" / "release" / "st2" / system
+        d = ROOT / "models" / "release" / version / system
         if not (d / "model.json").exists():
             continue
         model = json.loads((d / "model.json").read_text())

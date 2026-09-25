@@ -1,4 +1,11 @@
-"""Structure add-ons (plan §6, rungs st1 and st2): mechanism layers on top of the best-public model, gated by src/gate.py.
+"""Structure add-ons (plan §6, rungs st1-st3): mechanism layers on top of the best-public model, gated by src/gate.py.
+
+Round 4 (st3, ST3 below): at the user's direction, a targeted search for epidemic and social_contagion (the two lowest
+best-public systems) plus strictly new mechanisms elsewhere. Mechanistic submodels may replace a failing observable
+outright (as the reservoir st1 layer did), with the best-public output kept as the runtime fallback: epidemic SEIRS with
+waning and importation plus the bed stock-flow identity (both observables), social_contagion adoption compartments per
+community (both observables), ad_auction audience-reach depletion stock (spend, chained after the st1 identities).
+Layer fits are multi-start nonlinear least squares: run this rung under the pinned numpy 2.3.5 / scipy 1.16.3.
 
 Round 3 (st2, ST2 below): at the user's direction, beyond the plan's original three-system structure phase. One
 verified layer per system on the current best-public model (market chains it after its st1 depth layer): traffic
@@ -8,10 +15,11 @@ verified Shadow builds); the runtimes embed their apply-side code verbatim. Same
 
 Round 2 (st1):
 
-  .venv/bin/python src/structure.py                    # default --version st2 -> models/<sys>/st2/,
-                                                       #   models/release/st2/<sys>/, models/st2_summary.json
+  <pinned py3.12> src/structure.py                     # default --version st3 -> models/<sys>/st3/,
+                                                       #   models/release/st3/<sys>/, models/st3_summary.json
   .venv/bin/python src/structure.py --version st1 --systems reservoir     # Round 2 (st1; needs a pre-st1 best-public)
   .venv/bin/python src/structure.py --version st2                         # Round 3 (st2) layer chains, see ST2
+  <pinned py3.12> src/structure.py --version st3                          # Round 4 (st3) layer chains, see ST3
 Selection (2026-09-25, at most 3 systems): Shadow structure review over all 10 systems (system-scientist memos,
 adversarial searches, tournaments), each record adversarially verified, then a 3-judge panel; all three judges chose
 reservoir, market and ad_auction. The layers (runtime/l2st_predict.py, runtime/l1st_predict.py):
@@ -43,12 +51,14 @@ import gate  # noqa: E402
 import ledger  # noqa: E402
 from kitmeta import ROOT, load  # noqa: E402
 from recipes import L2Recipe, best_known_recipe, envelope, spec_from_model, step_scores, system_data  # noqa: E402
-from layers import (hospital_queue_mbenv, market_trade_stock, power_grid_satclamp, supply_chain_order0,  # noqa: E402
-                    traffic_empty_gate, wildlife_rtail)
+from layers import (ad_auction_reach, epidemic_seirs, hospital_queue_mbenv, market_trade_stock,  # noqa: E402
+                    power_grid_satclamp, social_contagion_compartments, supply_chain_order0, traffic_empty_gate,
+                    wildlife_rtail)
 
 VERSION = "st1"
 SYSTEMS_ST = ("reservoir", "market", "ad_auction")
 VERSION2 = "st2"
+VERSION3 = "st3"
 
 
 def _runtime(name):
@@ -220,12 +230,19 @@ CHAIN_FIT = {
     "hospital_queue_mbenv": lambda sd, train, bp: hospital_queue_mbenv.fit(sd, train),
     "supply_chain_order0": lambda sd, train, bp: supply_chain_order0.fit(sd, train),
     "wildlife_rtail": lambda sd, train, bp: wildlife_rtail.fit(sd, train),
+    "epidemic_seirs": lambda sd, train, bp: epidemic_seirs.fit(sd, train),
+    "social_contagion_compartments": lambda sd, train, bp: social_contagion_compartments.fit(sd, train),
+    "ad_auction_reach": lambda sd, train, bp: ad_auction_reach.fit(sd, train),
 }
 # Round 3 selection (2026-09-25; Shadow builders + adversarial verifiers + 3-judge panel): chain per system,
 # starting with any st1 layer the best-public model already carries.
 ST2 = {"traffic": ["traffic_empty_gate"], "power_grid": ["power_grid_satclamp"],
        "market": ["market_depth", "market_trade_stock"], "hospital_queue": ["hospital_queue_mbenv"],
        "supply_chain": ["supply_chain_order0"], "wildlife": ["wildlife_rtail"]}
+# Round 4 selection (2026-09-25; Shadow builders + adversarial verifiers + 3-judge panel).
+ST3 = {"epidemic": ["epidemic_seirs"], "social_contagion": ["social_contagion_compartments"],
+       "ad_auction": ["auction_capkill", "ad_auction_reach"]}
+CHAINS = {VERSION2: ST2, VERSION3: ST3}
 
 
 # ------------------------------------------------------------------ recipes
@@ -362,15 +379,16 @@ def run_system(system):
 
 
 def run_chain(system, version=VERSION2):
-    """Round 3: the best-public model (root + any st1 layer) plus the Round 3 layer, gated and released as `version`."""
+    """Rounds 3-4: the best-public model (root + any earlier layers) plus the round's new layer, gated and released as
+    `version`."""
     from l1 import ALT_SEEDS, L1Recipe      # lazy: l1 imports recipes
     meta = load()[system]
     census = json.loads((ROOT / "static" / "census_summary.json").read_text())
     sd = system_data(system, meta, census)
     reg = json.loads((ROOT / "models" / "best_known.json").read_text())[system]
     best = json.loads((ROOT / "models" / "release" / "best_public" / system / "model.json").read_text())
-    kinds = ST2[system]
-    if "structure" in best:                                         # st1 incumbent: keep its root and layer(s)
+    kinds = CHAINS[version][system]
+    if "structure" in best:                                         # structured incumbent: keep its root and layer(s)
         prior = best["structure"] if isinstance(best["structure"], list) else [best["structure"]]
         assert [s["kind"] for s in prior] == kinds[:len(prior)], (system, prior, kinds)
         root_version = best.get("root_version", best["base_version"])
@@ -381,7 +399,8 @@ def run_chain(system, version=VERSION2):
     if root_version == "l2v0":
         root = root_model
     elif root_version.startswith("l1") or root_version == "l2v1":
-        root = inc                                                  # shares the incumbent's per-fold base fits
+        # the incumbent's per-fold root recipe (shared fits): the recipe itself, or the root under its layers
+        root = inc.base if isinstance(inc, LayerRecipe) else inc.root if isinstance(inc, ChainRecipe) else inc
     else:
         raise ValueError(f"{system}: no chain root for {root_version!r}")
     cand = ChainRecipe(system, root, root_version, kinds, f"{system}:{version}")
@@ -419,11 +438,11 @@ def _run(job):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", default=VERSION2, choices=[VERSION, VERSION2])
+    ap.add_argument("--version", default=VERSION3, choices=[VERSION, VERSION2, VERSION3])
     ap.add_argument("--systems")
     ap.add_argument("--procs", type=int, default=3)
     args = ap.parse_args()
-    default = SYSTEMS_ST if args.version == VERSION else tuple(ST2)
+    default = SYSTEMS_ST if args.version == VERSION else tuple(CHAINS[args.version])
     systems = [s for s in (args.systems or ",".join(default)).split(",") if s]
     with Pool(min(args.procs, len(systems))) as pool:
         results = dict(pool.map(_run, [(s, args.version) for s in systems]))
