@@ -1,4 +1,11 @@
-"""Structure add-ons (plan §6, rungs st1-st3): mechanism layers on top of the best-public model, gated by src/gate.py.
+"""Structure add-ons (plan §6, rungs st1-st4): mechanism layers on top of the best-public model, gated by src/gate.py.
+
+Round 5 (st4, ST4 below): at the user's direction, a zero-credit search on the four lowest best-public systems
+(wildlife, hospital_queue, market, traffic) plus a strict independent-correction scout for social_contagion. Each layer
+is appended to the current best-public chain and replaces one failing observable, only in the regime where its law is
+verified: traffic admitted-demand flow on settled unsaturated loaded holds (flow = ramp x D(toll); both flows),
+hospital_queue mass-balance drain at the reference action r after an overload (queue), wildlife restart of the l2v0 prey
+memory after a verified exact-r equilibrium (both prey). Market and social_contagion: no candidate.
 
 Round 4 (st3, ST3 below): at the user's direction, a targeted search for epidemic and social_contagion (the two lowest
 best-public systems) plus strictly new mechanisms elsewhere. Mechanistic submodels may replace a failing observable
@@ -15,11 +22,12 @@ verified Shadow builds); the runtimes embed their apply-side code verbatim. Same
 
 Round 2 (st1):
 
-  <pinned py3.12> src/structure.py                     # default --version st3 -> models/<sys>/st3/,
-                                                       #   models/release/st3/<sys>/, models/st3_summary.json
+  <pinned py3.12> src/structure.py                     # default --version st4 -> models/<sys>/st4/,
+                                                       #   models/release/st4/<sys>/, models/st4_summary.json
   .venv/bin/python src/structure.py --version st1 --systems reservoir     # Round 2 (st1; needs a pre-st1 best-public)
   .venv/bin/python src/structure.py --version st2                         # Round 3 (st2) layer chains, see ST2
   <pinned py3.12> src/structure.py --version st3                          # Round 4 (st3) layer chains, see ST3
+  <pinned py3.12> src/structure.py --version st4                          # Round 5 (st4) layer chains, see ST4
 Selection (2026-09-25, at most 3 systems): Shadow structure review over all 10 systems (system-scientist memos,
 adversarial searches, tournaments), each record adversarially verified, then a 3-judge panel; all three judges chose
 reservoir, market and ad_auction. The layers (runtime/l2st_predict.py, runtime/l1st_predict.py):
@@ -51,14 +59,15 @@ import gate  # noqa: E402
 import ledger  # noqa: E402
 from kitmeta import ROOT, load  # noqa: E402
 from recipes import L2Recipe, best_known_recipe, envelope, spec_from_model, step_scores, system_data  # noqa: E402
-from layers import (ad_auction_reach, epidemic_seirs, hospital_queue_mbenv, market_trade_stock,  # noqa: E402
-                    power_grid_satclamp, social_contagion_compartments, supply_chain_order0, traffic_empty_gate,
-                    wildlife_rtail)
+from layers import (ad_auction_reach, epidemic_seirs, hospital_queue_mbenv, hospital_queue_rdrain,  # noqa: E402
+                    market_trade_stock, power_grid_satclamp, social_contagion_compartments, supply_chain_order0,
+                    traffic_demand_flow, traffic_empty_gate, wildlife_restart, wildlife_rtail)
 
 VERSION = "st1"
 SYSTEMS_ST = ("reservoir", "market", "ad_auction")
 VERSION2 = "st2"
 VERSION3 = "st3"
+VERSION4 = "st4"
 
 
 def _runtime(name):
@@ -233,6 +242,9 @@ CHAIN_FIT = {
     "epidemic_seirs": lambda sd, train, bp: epidemic_seirs.fit(sd, train),
     "social_contagion_compartments": lambda sd, train, bp: social_contagion_compartments.fit(sd, train),
     "ad_auction_reach": lambda sd, train, bp: ad_auction_reach.fit(sd, train),
+    "traffic_demand_flow": lambda sd, train, bp: traffic_demand_flow.fit(sd, train),
+    "hospital_queue_rdrain": lambda sd, train, bp: hospital_queue_rdrain.fit(sd, train),
+    "wildlife_restart": lambda sd, train, bp: wildlife_restart.fit(sd, train),
 }
 # Round 3 selection (2026-09-25; Shadow builders + adversarial verifiers + 3-judge panel): chain per system,
 # starting with any st1 layer the best-public model already carries.
@@ -242,7 +254,11 @@ ST2 = {"traffic": ["traffic_empty_gate"], "power_grid": ["power_grid_satclamp"],
 # Round 4 selection (2026-09-25; Shadow builders + adversarial verifiers + 3-judge panel).
 ST3 = {"epidemic": ["epidemic_seirs"], "social_contagion": ["social_contagion_compartments"],
        "ad_auction": ["auction_capkill", "ad_auction_reach"]}
-CHAINS = {VERSION2: ST2, VERSION3: ST3}
+# Round 5 selection (2026-09-25; Shadow diagnosticians + two builders per system + adversarial verifiers + 3-judge panel).
+ST4 = {"traffic": ["traffic_empty_gate", "traffic_demand_flow"],
+       "hospital_queue": ["hospital_queue_mbenv", "hospital_queue_rdrain"],
+       "wildlife": ["wildlife_rtail", "wildlife_restart"]}
+CHAINS = {VERSION2: ST2, VERSION3: ST3, VERSION4: ST4}
 
 
 # ------------------------------------------------------------------ recipes
@@ -379,7 +395,7 @@ def run_system(system):
 
 
 def run_chain(system, version=VERSION2):
-    """Rounds 3-4: the best-public model (root + any earlier layers) plus the round's new layer, gated and released as
+    """Rounds 3-5: the best-public model (root + any earlier layers) plus the round's new layer, gated and released as
     `version`."""
     from l1 import ALT_SEEDS, L1Recipe      # lazy: l1 imports recipes
     meta = load()[system]
@@ -438,7 +454,7 @@ def _run(job):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", default=VERSION3, choices=[VERSION, VERSION2, VERSION3])
+    ap.add_argument("--version", default=VERSION4, choices=[VERSION, VERSION2, VERSION3, VERSION4])
     ap.add_argument("--systems")
     ap.add_argument("--procs", type=int, default=3)
     args = ap.parse_args()

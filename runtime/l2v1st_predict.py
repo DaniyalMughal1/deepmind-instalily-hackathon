@@ -1,4 +1,4 @@
-"""L2 (v0/v1) forecaster + structure add-on layers (rungs st2-st3). Base: runtime/l2_predict.py, unchanged.
+"""L2 (v0/v1) forecaster + structure add-on layers (rungs st2-st4). Base: runtime/l2_predict.py, unchanged.
 L2 forecaster (open-loop filter bank + ridge readout). Self-contained: numpy + scipy only.
 
 Rung L2 of the approved ladder. v0 is fitted on the r->p->r pilot only, where every control moves
@@ -1327,3 +1327,421 @@ def _make_ad_auction_reach():
 
 
 _LAYERS['ad_auction_reach'] = _make_ad_auction_reach()
+
+
+# ---- traffic_demand_flow: apply-side code of src/layers/traffic_demand_flow.py, verbatim ----
+def _make_traffic_demand_flow():
+    import math
+
+    import numpy as np
+
+    KIND = "traffic_demand_flow"
+
+    OBS = ("flow_a", "flow_b")
+
+    BASE = "best_public_chain"
+
+    K_HOLD = 25              # steps of constant action before a loaded hold is steady (E102B: flat by +15; +10 margin)
+
+    D5_WIN = 10              # last rows of the toll-5 hold averaged for D5
+
+    CP_WIN = 30              # last rows of the longest p hold averaged for C_p and kappa (P1 t130-160)
+
+    EMPTY_WIN = 20           # rows of ramp == 0 with both flows <= EMPTY_EPS certifying an empty network (transit 11 + margin)
+
+    EMPTY_EPS = 0.05
+
+    CONST_TOL = 1e-9
+
+    TOLL_TOL = 1e-6
+
+    RAMP_EPS = 1e-9
+
+    SPLIT = 0.5
+
+    TOLL_MAX = 5.0
+
+    CONTROLS = ("signal_timing", "lane_closure", "toll", "ramp_metering", "freight_priority", "clearance_effort")
+
+    DEFAULTS = {"K": K_HOLD, "D5_win": D5_WIN, "Cp_win": CP_WIN, "empty_win": EMPTY_WIN, "form": "linear",
+                "route_guard": True, "cap_guard": True, "split_mode": "half", "mode": "replace", "clock": "all"}
+
+    def _num(v, default):
+        try:
+            x = float(v)
+        except (TypeError, ValueError):
+            return default
+        return x if math.isfinite(x) else default
+
+    def _matrix(st, actions):
+        """n x 6 matrix of clipped controls (missing / non-numeric / non-finite -> reference action r)."""
+        ctl = st.get("controls", CONTROLS)
+        n = len(actions)
+        A = np.empty((n, len(ctl)), float)
+        for j, c in enumerate(ctl):
+            lo, hi = st["bounds"][c]
+            ref = min(max(float(st["ref"][c]), lo), hi)
+            for i, a in enumerate(actions):
+                x = _num(a.get(c) if isinstance(a, dict) else None, ref)
+                A[i, j] = lo if x < lo else hi if x > hi else x
+        return A
+
+    def _since_change(A, tol):
+        """Steps since the last action change (a change at c: row c differs from row c-1; row 0 is a change)."""
+        n = len(A)
+        if n == 0:
+            return np.zeros(0, int)
+        chg = np.ones(n, bool)
+        if n > 1:
+            chg[1:] = np.any(np.abs(np.diff(A, axis=0)) > tol, axis=1)
+        idx = np.where(chg, np.arange(n), 0)
+        return np.arange(n) - np.maximum.accumulate(idx)
+
+    def _demand(st, toll):
+        t = np.clip(toll, 0.0, TOLL_MAX) / TOLL_MAX
+        D0, D5 = float(st["D0"]), float(st["D5"])
+        if st.get("form", "linear") == "exp" and D0 > 0 and D5 > 0:
+            return D0 * (D5 / D0) ** t
+        return np.maximum(0.0, D0 + (D5 - D0) * t)
+
+    def qualifying(st, A):
+        """(mask, q) of qualifying steps for a clipped action matrix A (n x 6)."""
+        ctl = st.get("controls", list(CONTROLS))
+        ramp, toll, sig = A[:, ctl.index("ramp_metering")], A[:, ctl.index("toll")], A[:, ctl.index("signal_timing")]
+        q = ramp * _demand(st, toll)
+        if st.get("clock", "all") == "demand":
+            since = _since_change(A[:, [ctl.index("ramp_metering"), ctl.index("toll")]], CONST_TOL)
+        else:
+            since = _since_change(A, CONST_TOL)
+        m = (ramp > RAMP_EPS) & (since >= int(st.get("K", K_HOLD)))
+        if st.get("cap_guard", True):
+            m &= q <= float(st["C_p"])
+        if st.get("route_guard", True):
+            m &= 0.5 * q <= float(st["kappa"]) * np.minimum(sig, 1.0 - sig)
+        return m, q
+
+    def apply(st, actions, initial, out):
+        """Copy of out with flow_a / flow_b replaced on qualifying steps. Never raises; finite written values."""
+        res = dict(out)
+        try:
+            if not st.get("enabled", False):
+                return res
+            acts = list(actions) if actions is not None else []
+            n = len(acts)
+            if n == 0:
+                return res
+            A = _matrix(st, acts)
+            m, q = qualifying(st, A)
+            m &= np.isfinite(q) & (q >= 0.0)
+            if not m.any():
+                return res
+            new = {}
+            for o in OBS:
+                base = np.asarray(out[o], float)
+                if base.shape != (n,):
+                    return dict(out)
+                if st.get("split_mode", "half") == "signal":
+                    ctl = st.get("controls", list(CONTROLS))
+                    sig = A[:, ctl.index("signal_timing")]
+                    share = sig if o == "flow_a" else 1.0 - sig
+                else:
+                    share = SPLIT
+                val = share * q
+                if st.get("mode", "replace") == "floor":
+                    val = np.maximum(base, val)
+                new[o] = np.where(m, val, base)
+            if all(np.all(np.isfinite(v[m])) for v in new.values()):
+                res.update(new)
+        except Exception:
+            return dict(out)
+        return res
+    return apply
+
+
+_LAYERS['traffic_demand_flow'] = _make_traffic_demand_flow()
+
+
+# ---- hospital_queue_rdrain: apply-side code of src/layers/hospital_queue_rdrain.py, verbatim ----
+def _make_hospital_queue_rdrain():
+    import math
+
+    import numpy as np
+
+    KIND = "hospital_queue_rdrain"
+
+    OBS = ("queue",)
+
+    BASE = "best_public_chain"
+
+    CTRL = ("staffing", "elective_scheduling", "diagnostic_allocation", "urgent_priority", "overtime", "followup_capacity")
+
+    BOUNDS = {"staffing": (1.0, 20.0), "elective_scheduling": (0.0, 20.0), "diagnostic_allocation": (0.1, 0.8),
+              "urgent_priority": (0.0, 1.0), "overtime": (0.0, 1.0), "followup_capacity": (0.0, 1.0)}
+
+    REF = {"diagnostic_allocation": 0.4, "elective_scheduling": 0.0, "followup_capacity": 1.0, "overtime": 0.0,
+           "staffing": 20.0, "urgent_priority": 0.6}
+
+    R5 = (20.0, 0.0, 0.4, 0.6, 0.0)          # first five controls of r (follow-up ignored)
+
+    CONST = dict(R_TOL=1e-6, Q_ENGAGE=150.0, D_WEIGHT=0.3, DINF_LB="a0", OVERLOAD=True, LOSS="lin", SCALE="train",
+                 STARTS=((12.0, 5.0, 20.0, 0.012), (14.0, 7.0, 40.0, 0.010), (11.6, 8.0, 10.0, 0.014)))
+
+    UB = (20.0, 12.0, 200.0, 0.05)
+
+    LB_REST = (0.0, 1.0, 0.0)                # D0, tauD, rho lower bounds (Dinf lower bound from DINF_LB)
+
+    UB_QUAD_RHO = 5e-4                       # sensitivity only (quadratic reneging)
+
+    def _num(v, default):
+        try:
+            x = float(v)
+        except (TypeError, ValueError):
+            return default
+        return x if math.isfinite(x) else default
+
+    def controls(actions):
+        """(n, 6) controls clipped to the public bounds; missing / non-numeric / NaN -> reference action r."""
+        out = np.empty((len(actions), len(CTRL)))
+        for i, a in enumerate(actions):
+            a = a if isinstance(a, dict) else {}
+            for j, c in enumerate(CTRL):
+                lo, hi = BOUNDS[c]
+                out[i, j] = min(max(_num(a.get(c), REF[c]), lo), hi)
+        return out
+
+    def cap_hi(mb, U):
+        """mbenv capacity upper bound C_hi(u) = kappa_hi * m(dg) * max(staffing, s_lo) * (1 + overtime)."""
+        m = np.minimum(np.maximum(U[:, 2], mb["dg_lo"]), 1.0 - U[:, 2])
+        return mb["kappa_hi"] * m * np.maximum(U[:, 0], mb["s_lo"]) * (1.0 + U[:, 4])
+
+    def lower_envelope(mb, U):
+        """mbenv's verified lower envelope of the queue (copy of hospital_queue_mbenv.lower_envelope)."""
+        n = len(U)
+        lo = np.full(n, -np.inf)
+        if not mb.get("envelope"):
+            return lo
+        fl = mb["floor"]
+        C = cap_hi(mb, U)
+        q = fl
+        for t in range(n):
+            q = q + mb["a0_lo"] - C[t] - mb["rho_hi"] * max(q - fl, 0.0)
+            q = min(max(q, fl), mb["pin_lo"])
+            lo[t] = q
+        return lo
+
+    def is_r(U, tol):
+        return np.all(np.abs(U[:, :5] - np.array(R5)) <= tol, axis=1)
+
+    def law(p, q0, n, floor, cap, a0, loss="lin"):
+        """Drain law from q0 for n steps. p = (Dinf, D0, tauD, rho). Returns (Q, D) arrays."""
+        Dinf, D0, tauD, rho = (float(v) for v in p)
+        Q = np.empty(n)
+        D = np.empty(n)
+        q = min(max(float(q0), floor), cap)
+        quad = loss == "quad"
+        for k in range(n):
+            dc = Dinf - (Dinf - D0) * math.exp(-k / tauD)
+            x = q - floor if q > floor else 0.0
+            d = min(dc, a0 + x)
+            q = q + a0 - d - rho * (x * x if quad else x)
+            q = min(max(q, floor), cap)
+            Q[k] = q
+            D[k] = d
+        return Q, D
+
+    def segments(U, qprev, st):
+        """Engaged segments [a, e): r steps (first five controls), a >= 1, qprev(a-1) > Q_ENGAGE, previous action overloaded."""
+        n = len(U)
+        isr = is_r(U, st["r_tol"])
+        C = cap_hi(st["mb"], U)
+        out, t = [], 1
+        while t < n:
+            if isr[t] and not isr[t - 1]:
+                e = t
+                while e < n and isr[e]:
+                    e += 1
+                q = qprev(t - 1)
+                over = (st["a0"] + U[t - 1, 1] > C[t - 1]) if st["overload"] else True
+                if q is not None and math.isfinite(q) and q > st["q_engage"] and over:
+                    out.append((t, e))
+                t = e
+            else:
+                t += 1
+        return out
+
+    def apply(st, actions, initial, out):
+        """Copy of out with only the queue replaced on engaged r segments. Never raises; on any failure returns out."""
+        res = dict(out)
+        try:
+            if not st or not st.get("active"):
+                return res
+            n = len(actions)
+            if n < 2:
+                return res
+            qc = np.asarray(out["queue"], dtype=float).reshape(-1)
+            if len(qc) != n:
+                return res
+            U = controls(actions)
+            sg = segments(U, lambda t: float(qc[t]), st)
+            if not sg:
+                return res
+            fl, cap, a0 = st["floor"], st["cap"], st["a0"]
+            lo = lower_envelope(st["mb"], U)
+            q = qc.copy()
+            p = (st["Dinf"], st["D0"], st["tauD"], st["rho"])
+            for a, e in sg:
+                Ql, _ = law(p, qc[a - 1], e - a, fl, cap, a0, st.get("loss", "lin"))
+                seg = np.maximum(Ql, lo[a:e])
+                if not np.all(np.isfinite(seg)):
+                    return dict(out)
+                q[a:e] = np.minimum(np.maximum(seg, fl), cap)
+            res["queue"] = q
+        except Exception:
+            return dict(out)
+        return res
+    return apply
+
+
+_LAYERS['hospital_queue_rdrain'] = _make_hospital_queue_rdrain()
+
+
+# ---- wildlife_restart: apply-side code of src/layers/wildlife_restart.py, verbatim ----
+def _make_wildlife_restart():
+    import json
+
+    import math
+
+    import numpy as np
+
+    KIND = "wildlife_restart"
+
+    OBS = ("prey_north", "prey_south")
+
+    BASE = "best_public_chain"
+
+    CONTROLS = ("hunting_quota", "habitat_protection", "corridor_access")
+
+    FILTER_TAUS = (1.0, 3.0, 10.0, 30.0, 100.0, 300.0)
+
+    RESET_TAUS = (3.0, 10.0, 30.0, 100.0)
+
+    PAIRS = ((0, 0), (0, 3), (2, 2), (2, 4), (3, 3), (4, 4), (1, 5), (5, 5))
+
+    EPS = 1e-9                      # exact-r tolerance (wildlife_rtail.EPS)
+
+    H_DISABLED = 10 ** 9            # wildlife_rtail.H_DISABLED
+
+    def _num(v, default):
+        try:
+            x = float(v)
+        except (TypeError, ValueError):
+            return default
+        return x if math.isfinite(x) else default
+
+    def _controls(st, actions):
+        """Per-control arrays, clipped to the bounds; missing / NaN / non-numeric values default to the reference r."""
+        cols = []
+        for c in CONTROLS:
+            lo, hi = st["bounds"][c]
+            ref = st["ref"][c]
+            vals = []
+            for a in actions:
+                v = a.get(c, ref) if isinstance(a, dict) else ref
+                vals.append(min(max(_num(v, ref), lo), hi))
+            cols.append(np.array(vals, dtype=float))
+        return cols
+
+    def _run_length(st, U):
+        at_r = np.ones(len(U[0]), bool)
+        for c, u in zip(CONTROLS, U):
+            at_r &= np.abs(u - st["ref"][c]) <= EPS
+        s = np.zeros(len(at_r), int)
+        run = 0
+        for i, flag in enumerate(at_r):
+            run = run + 1 if flag else 0
+            s[i] = run
+        return s
+
+    def _lam(st, U):
+        """l2v0 corridor coordinate: mean over moving controls of (u - r) / (p - r)."""
+        lam = np.zeros(len(U[0]))
+        k = 0
+        for c, u in zip(CONTROLS, U):
+            r, p = float(st["r"][c]), float(st["p"][c])
+            if abs(p - r) > 1e-12:
+                lam += (u - r) / (p - r)
+                k += 1
+        return lam / max(1, k)
+
+    def _restart_readout(st, lam, reset, first):
+        """Prey readout rows first..n-1 with every filter state set to 0 wherever reset (the model's r state)."""
+        n = len(lam)
+        taus = [float(x) for x in st["filter_taus"]]
+        a = [1.0 / x for x in taus]
+        m = len(taus)
+        F = np.zeros((n - first, m))
+        state = [0.0] * m
+        for i in range(first, n):
+            if reset[i]:
+                state = [0.0] * m
+            else:
+                li = float(lam[i])
+                state = [a[j] * li + (1.0 - a[j]) * state[j] for j in range(m)]
+            F[i - first] = state
+        F = np.clip(F, np.array(st["filt_min"], float), np.array(st["filt_max"], float))
+        t = np.arange(first + 1, n + 1, dtype=float)
+        cols = [F, np.column_stack([np.exp(-t / float(x)) for x in st["reset_taus"]])]
+        if st.get("period"):
+            P = float(st["period"])
+            cols.append(np.column_stack([f(2 * math.pi * k * t / P) for k in (1, 2) for f in (np.sin, np.cos)]))
+        cols.append(np.column_stack([F[:, i] * F[:, j] for i, j in st["pairs"]]))
+        X = np.column_stack(cols)
+        res = {}
+        for o in st["obs_restart"]:
+            rd = st["readout"][o]
+            Z = (X[:, rd["cols"]] - np.array(rd["mu"], float)) / np.array(rd["sd"], float)
+            y = float(rd["intercept"]) + Z @ np.array(rd["beta"], float)
+            res[o] = np.clip(y, float(rd["lo"]), float(rd["hi"]))
+        return res
+
+    def apply(st, actions, initial, out):
+        """Copy of out with prey replaced by the restarted l2v0 readout on post-equilibrium steps. Never raises; on any
+        failure or non-finite value returns the incumbent output unchanged."""
+        res = dict(out)
+        try:
+            n = len(actions)
+            H = int(st["H"])
+            if n == 0 or H >= H_DISABLED or H < 1:
+                return res
+            H_tail = int(st.get("H_tail", H))
+            U = _controls(st, actions)
+            s = _run_length(st, U)
+            reset = s >= H
+            # first verified equilibrium preceded by any non-r step (before it the restarted history equals the real one,
+            # so earlier equilibria are exact no-ops and are skipped to keep those rows byte-identical)
+            qual = reset & (np.cumsum(s == 0) > 0)
+            if not qual.any():
+                return res
+            first = int(np.argmax(qual))
+            idx = np.arange(n)
+            change = (idx > first) & (s < H_tail)          # prey: r-hold tails keep rtail's K
+            if not change.any():
+                return res
+            new = _restart_readout(st, _lam(st, U), reset, first)
+            for o in st["obs_restart"]:
+                base = np.asarray(out[o], float)
+                if base.shape != (n,):
+                    return dict(out)
+                y = np.concatenate([base[:first], new[o]])
+                ch = change if o in OBS else (idx > first)  # sensitivity-only non-prey restart: no tail identity
+                y = np.where(ch, y, base)
+                if not np.all(np.isfinite(y)):
+                    return dict(out)
+                res[o] = y
+        except Exception:
+            return dict(out)
+        return res
+    return apply
+
+
+_LAYERS['wildlife_restart'] = _make_wildlife_restart()
