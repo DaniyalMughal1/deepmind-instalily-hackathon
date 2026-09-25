@@ -1,0 +1,84 @@
+{
+ "base": "best_public l2v0 (PUBLIC_0924_1020_a350f4cf.zip)",
+ "incumbent": "traffic:best:l2v0",
+ "chain": [
+  "traffic_empty_gate"
+ ],
+ "screen": {
+  "gain_hol": 0.020629756550174155,
+  "gain_hol_unweighted": 0.022826822544608934,
+  "gain_extrap": 0.027024858874651957,
+  "p_within_run": 1.0,
+  "gain_fc": 0.05313383695338784,
+  "hol_inc": 0.7202897431295645,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "flow_a": 0.7381097142226161,
+   "flow_b": 0.7411301926508895,
+   "speed_a": 0.7233933891440723,
+   "speed_b": 0.7610447027013769
+  },
+  "incumbent": {
+   "flow_a": 0.737874402472443,
+   "flow_b": 0.7197855446929217,
+   "speed_a": 0.69738952533938,
+   "speed_b": 0.7261095000135135
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.768527874239369,
+   "recovery": 0.7040909174411362,
+   "composition": 0.750139707358711
+  },
+  "incumbent": {
+   "sustained": 0.7678284323202629,
+   "recovery": 0.6968963073046188,
+   "composition": 0.696144489763812
+  }
+ },
+ "layers": [
+  {
+   "kind": "traffic_empty_gate",
+   "N": 50.0,
+   "q_lo": 0.05,
+   "t_report": 20,
+   "bounds": {
+    "ramp_metering": [
+     0.0,
+     1.0
+    ],
+    "signal_timing": [
+     0.1,
+     0.9
+    ]
+   },
+   "ref": {
+    "ramp_metering": 0.0,
+    "signal_timing": 0.5
+   },
+   "g_ref_a": 0.5,
+   "g_ref_b": 0.5,
+   "cap": 49.21492631855813,
+   "lo": {
+    "a": 42.148004103286496,
+    "b": 46.889894434691485
+   },
+   "v_fresh": {
+    "a": 48.89496637932735,
+    "b": 48.89082556696183
+   },
+   "n_post": {
+    "a": 239,
+    "b": 301
+   },
+   "n_fresh": {
+    "a": 180,
+    "b": 180
+   }
+  }
+ ]
+}

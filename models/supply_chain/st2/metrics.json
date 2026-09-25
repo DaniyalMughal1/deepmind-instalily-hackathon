@@ -1,0 +1,100 @@
+{
+ "base": "best_public l2v0 (PUBLIC_0924_1020_a350f4cf.zip)",
+ "incumbent": "supply_chain:best:l2v0",
+ "chain": [
+  "supply_chain_order0"
+ ],
+ "screen": {
+  "gain_hol": 0.005521024861867122,
+  "gain_hol_unweighted": 0.005021286141123878,
+  "gain_extrap": 0.0059447410636294185,
+  "p_within_run": 1.0,
+  "gain_fc": 0.003795425754597792,
+  "hol_inc": 0.6587431660681555,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "shipments": 0.6940639754627387,
+   "inventory_supplier": 0.7236197473222383,
+   "inventory_retail": 0.575108850005091
+  },
+  "incumbent": {
+   "shipments": 0.6916943261808315,
+   "inventory_supplier": 0.7156440483519912,
+   "inventory_retail": 0.568891123671644
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.5167469746985273,
+   "recovery": 0.721587368788653,
+   "composition": 0.7544582293028878
+  },
+  "incumbent": {
+   "sustained": 0.5156684409798397,
+   "recovery": 0.710424177984128,
+   "composition": 0.7501368792404992
+  }
+ },
+ "layers": [
+  {
+   "kind": "supply_chain_order0",
+   "bounds": {
+    "order_quantity": [
+     0.0,
+     80.0
+    ],
+    "lead_time_buy": [
+     0.0,
+     1.0
+    ],
+    "product_mix": [
+     0.0,
+     1.0
+    ],
+    "production_effort": [
+     0.0,
+     1.5
+    ],
+    "receiving_effort": [
+     0.0,
+     1.5
+    ],
+    "maintenance": [
+     0.0,
+     1.0
+    ]
+   },
+   "ref": {
+    "order_quantity": 0.0,
+    "lead_time_buy": 1.0,
+    "product_mix": 0.5,
+    "production_effort": 1.0,
+    "receiving_effort": 1.5,
+    "maintenance": 1.0
+   },
+   "N0": 80,
+   "MULT": 1.5,
+   "K_S": 40,
+   "DEAD": 3,
+   "RECV_MIN": 1.0,
+   "PROD_MIN": 1.0,
+   "cap": 361.7466942138238,
+   "s_drain": 27.658444949901508,
+   "a": [
+    -0.9219845264250566,
+    -1.905024340392437,
+    4.180464067468307,
+    16.213451472301003
+   ],
+   "g": 11.646995329432535,
+   "y0_default": {
+    "shipments": 27.985645892315212,
+    "inventory_supplier": 95.0627107566043,
+    "inventory_retail": 95.08913460615082
+   }
+  }
+ ]
+}

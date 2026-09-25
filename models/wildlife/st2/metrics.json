@@ -1,0 +1,75 @@
+{
+ "base": "best_public l2v0 (PUBLIC_0924_1020_a350f4cf.zip)",
+ "incumbent": "wildlife:best:l2v0",
+ "chain": [
+  "wildlife_rtail"
+ ],
+ "screen": {
+  "gain_hol": 0.0014162496064188113,
+  "gain_hol_unweighted": 0.0011384996836065783,
+  "gain_extrap": 0.0014658183426434696,
+  "p_within_run": 0.65,
+  "gain_fc": 0.0005223158319933955,
+  "hol_inc": 0.8277798111706192,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "prey_north": 0.7087956758712217,
+   "predator_north": 0.9497971701849133,
+   "prey_south": 0.7056191400946608,
+   "predator_south": 0.9525722569573567
+  },
+  "incumbent": {
+   "prey_north": 0.705385750961997,
+   "predator_north": 0.9497971701849133,
+   "prey_south": 0.7033640665782103,
+   "predator_south": 0.9525722569573567
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.8389262411510721,
+   "recovery": 0.8541760393690365,
+   "composition": 0.7944859018110055
+  },
+  "incumbent": {
+   "sustained": 0.8389262411510721,
+   "recovery": 0.8499272905497801,
+   "composition": 0.7944859018110055
+  }
+ },
+ "layers": [
+  {
+   "kind": "wildlife_rtail",
+   "bounds": {
+    "hunting_quota": [
+     0.0,
+     8.0
+    ],
+    "habitat_protection": [
+     0.0,
+     1.0
+    ],
+    "corridor_access": [
+     0.0,
+     1.0
+    ]
+   },
+   "ref": {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   "tol": 0.03,
+   "s_k": 100,
+   "K": [
+    121.15525584764166,
+    96.8004163585921
+   ],
+   "H": 62,
+   "n_tail_rows": 123
+  }
+ ]
+}

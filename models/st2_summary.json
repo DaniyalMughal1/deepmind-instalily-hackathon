@@ -1,0 +1,508 @@
+{
+ "traffic": {
+  "base": "best_public l2v0 (PUBLIC_0924_1020_a350f4cf.zip)",
+  "incumbent": "traffic:best:l2v0",
+  "chain": [
+   "traffic_empty_gate"
+  ],
+  "screen": {
+   "gain_hol": 0.020629756550174155,
+   "gain_hol_unweighted": 0.022826822544608934,
+   "gain_extrap": 0.027024858874651957,
+   "p_within_run": 1.0,
+   "gain_fc": 0.05313383695338784,
+   "hol_inc": 0.7202897431295645,
+   "screen_pass": true,
+   "fails": []
+  },
+  "hol_by_observable": {
+   "candidate": {
+    "flow_a": 0.7381097142226161,
+    "flow_b": 0.7411301926508895,
+    "speed_a": 0.7233933891440723,
+    "speed_b": 0.7610447027013769
+   },
+   "incumbent": {
+    "flow_a": 0.737874402472443,
+    "flow_b": 0.7197855446929217,
+    "speed_a": 0.69738952533938,
+    "speed_b": 0.7261095000135135
+   }
+  },
+  "hol_by_category": {
+   "candidate": {
+    "sustained": 0.768527874239369,
+    "recovery": 0.7040909174411362,
+    "composition": 0.750139707358711
+   },
+   "incumbent": {
+    "sustained": 0.7678284323202629,
+    "recovery": 0.6968963073046188,
+    "composition": 0.696144489763812
+   }
+  },
+  "layers": [
+   {
+    "kind": "traffic_empty_gate",
+    "N": 50.0,
+    "q_lo": 0.05,
+    "t_report": 20,
+    "bounds": {
+     "ramp_metering": [
+      0.0,
+      1.0
+     ],
+     "signal_timing": [
+      0.1,
+      0.9
+     ]
+    },
+    "ref": {
+     "ramp_metering": 0.0,
+     "signal_timing": 0.5
+    },
+    "g_ref_a": 0.5,
+    "g_ref_b": 0.5,
+    "cap": 49.21492631855813,
+    "lo": {
+     "a": 42.148004103286496,
+     "b": 46.889894434691485
+    },
+    "v_fresh": {
+     "a": 48.89496637932735,
+     "b": 48.89082556696183
+    },
+    "n_post": {
+     "a": 239,
+     "b": 301
+    },
+    "n_fresh": {
+     "a": 180,
+     "b": 180
+    }
+   }
+  ]
+ },
+ "power_grid": {
+  "base": "best_public l1v0 (PUBLIC_0924_1202_8d626785.zip)",
+  "incumbent": "power_grid:best:l1v0",
+  "chain": [
+   "power_grid_satclamp"
+  ],
+  "screen": {
+   "gain_hol": 0.017826237582087137,
+   "gain_hol_unweighted": 0.016857345962536577,
+   "gain_extrap": 0.019957547518865144,
+   "p_within_run": 1.0,
+   "gain_fc": 0.020320840103454474,
+   "hol_inc": 0.7243444882923239,
+   "gain_hol_alt_seeds": 0.027174922195119765,
+   "screen_pass": true,
+   "fails": []
+  },
+  "hol_by_observable": {
+   "candidate": {
+    "load": 0.7739110054974305,
+    "frequency": 0.6186184851720684,
+    "renewable_share": 0.8339826869537341
+   },
+   "incumbent": {
+    "load": 0.7739110054974305,
+    "frequency": 0.6186184851720684,
+    "renewable_share": 0.7805039742074729
+   }
+  },
+  "hol_by_category": {
+   "candidate": {
+    "sustained": 0.6802855118134921,
+    "recovery": 0.7565897970305682,
+    "composition": 0.7896368687791729
+   },
+   "incumbent": {
+    "sustained": 0.6802855118134921,
+    "recovery": 0.7251699116016332,
+    "composition": 0.7675780414618464
+   }
+  },
+  "layers": [
+   {
+    "kind": "power_grid_satclamp",
+    "d_sat": 105.0,
+    "ic_box": 0.44,
+    "d_max": 150.0,
+    "domain": "box_chord",
+    "bounds": {
+     "reserve_dispatch": [
+      0.0,
+      150.0
+     ],
+     "interconnector": [
+      0.0,
+      1.0
+     ]
+    },
+    "ref": {
+     "reserve_dispatch": 0.0,
+     "interconnector": 1.0
+    },
+    "y_default": 0.2455228981971928,
+    "n_rows": 531,
+    "active": true,
+    "a": 0.04217556092981805,
+    "b": 0.030677461629973143,
+    "ic_lo": 0.19999999999999996,
+    "ic_hi": 1.0,
+    "n_ic_levels": 7
+   }
+  ]
+ },
+ "market": {
+  "base": "best_public st1 (PUBLIC_0925_0118_54675f08.zip)",
+  "incumbent": "market:best:st1",
+  "chain": [
+   "market_depth",
+   "market_trade_stock"
+  ],
+  "screen": {
+   "gain_hol": 0.006667198000058474,
+   "gain_hol_unweighted": 0.006832633270428709,
+   "gain_extrap": 0.007349277881192448,
+   "p_within_run": 1.0,
+   "gain_fc": 0.0053285168033142165,
+   "hol_inc": 0.818955813863775,
+   "screen_pass": true,
+   "fails": []
+  },
+  "hol_by_observable": {
+   "candidate": {
+    "price": 0.6636704558169193,
+    "volume": 0.9795641657822655,
+    "depth": 0.8336344139923157
+   },
+   "incumbent": {
+    "price": 0.6636704558169193,
+    "volume": 0.95956257178209,
+    "depth": 0.8336344139923157
+   }
+  },
+  "hol_by_category": {
+   "candidate": {
+    "sustained": 0.7682353472323814,
+    "recovery": 0.8681277276833976,
+    "composition": 0.8405059606757215
+   },
+   "incumbent": {
+    "sustained": 0.7583402559467578,
+    "recovery": 0.8638346542612252,
+    "composition": 0.8346925313833419
+   }
+  },
+  "layers": [
+   {
+    "kind": "market_depth",
+    "tax_p": 0.05,
+    "ir_p": 0.1,
+    "bounds": {
+     "interest_rate": [
+      0.0,
+      0.1
+     ],
+     "transaction_tax": [
+      0.0,
+      0.05
+     ]
+    },
+    "ref": {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    "a": 0.8732743019917757,
+    "T0": 90.45004103802475,
+    "B": 49.64118026853364,
+    "c_ir": -0.6012184963126583,
+    "k": 0.5174364911604911,
+    "lo": 2.5071143634303965,
+    "hi": 151.1795361564388,
+    "bump_g": 10.498944453330832,
+    "bump_tau": 7.451524700871215
+   },
+   {
+    "kind": "market_trade_stock",
+    "bounds": {
+     "interest_rate": [
+      0.0,
+      0.1
+     ],
+     "transaction_tax": [
+      0.0,
+      0.05
+     ]
+    },
+    "ref": {
+     "interest_rate": 0.0,
+     "transaction_tax": 0.0
+    },
+    "tax_p": 0.05,
+    "win": 5,
+    "t0": 25,
+    "floor_q": 0.01,
+    "tax_term": true,
+    "floor_mode": "envelope",
+    "a": 0.6933033860207451,
+    "floor": 1.77075902118502,
+    "k": 1.379533644881022,
+    "c": -0.5891863710080879,
+    "s_max": 0.9101404977054045,
+    "y0_default": 112.45955934865779,
+    "y0_hi": 177.56763102966573,
+    "fit_rows": 1580,
+    "resid_rmse": 0.21306247816102353
+   }
+  ]
+ },
+ "hospital_queue": {
+  "base": "best_public l2v1 (PUBLIC_0924_1046_eb95244c.zip)",
+  "incumbent": "hospital_queue:best:l2v1",
+  "chain": [
+   "hospital_queue_mbenv"
+  ],
+  "screen": {
+   "gain_hol": 0.02197499810575468,
+   "gain_hol_unweighted": 0.02219269842027488,
+   "gain_extrap": 0.02627411422170475,
+   "p_within_run": 1.0,
+   "gain_fc": 0.020580225607743086,
+   "hol_inc": 0.7180449827510815,
+   "screen_pass": true,
+   "fails": []
+  },
+  "hol_by_observable": {
+   "candidate": {
+    "wait_time": 0.7035146332376261,
+    "queue": 0.7441741493859554,
+    "discharges": 0.772371159946927
+   },
+   "incumbent": {
+    "wait_time": 0.7035146332376261,
+    "queue": 0.7009247432014788,
+    "discharges": 0.7496955718141396
+   }
+  },
+  "hol_by_category": {
+   "candidate": {
+    "sustained": 0.8078799397377359,
+    "recovery": 0.7364317256699574,
+    "composition": 0.675748277162815
+   },
+   "incumbent": {
+    "sustained": 0.8078799397377359,
+    "recovery": 0.710025213906238,
+    "composition": 0.6362297946092705
+   }
+  },
+  "layers": [
+   {
+    "kind": "hospital_queue_mbenv",
+    "floor": 22.66386785888851,
+    "cap": 334.79922869573153,
+    "a0_lo": 11.504973602440955,
+    "a0_src": "low_queue_identity",
+    "dg_lo": 0.4,
+    "s_lo": 5.0,
+    "kappa_hi": 1.8871650322115432,
+    "rho_hi": 0.017465585074885513,
+    "pin_lo": 298.33916287191227,
+    "envelope": true,
+    "dcap": true,
+    "n_floor": 226,
+    "n_cap": 59,
+    "n_sat_windows": 149,
+    "n_rho_windows": 27,
+    "n_pin_windows": 56,
+    "const": {
+     "WIN": 8,
+     "SAT_Q": 100.0,
+     "KAPPA_MARGIN": 1.1,
+     "RHO_MARGIN": 1.25,
+     "PIN_MARGIN": 5.0,
+     "FLOOR_WIT": 10
+    }
+   }
+  ]
+ },
+ "supply_chain": {
+  "base": "best_public l2v0 (PUBLIC_0924_1020_a350f4cf.zip)",
+  "incumbent": "supply_chain:best:l2v0",
+  "chain": [
+   "supply_chain_order0"
+  ],
+  "screen": {
+   "gain_hol": 0.005521024861867122,
+   "gain_hol_unweighted": 0.005021286141123878,
+   "gain_extrap": 0.0059447410636294185,
+   "p_within_run": 1.0,
+   "gain_fc": 0.003795425754597792,
+   "hol_inc": 0.6587431660681555,
+   "screen_pass": true,
+   "fails": []
+  },
+  "hol_by_observable": {
+   "candidate": {
+    "shipments": 0.6940639754627387,
+    "inventory_supplier": 0.7236197473222383,
+    "inventory_retail": 0.575108850005091
+   },
+   "incumbent": {
+    "shipments": 0.6916943261808315,
+    "inventory_supplier": 0.7156440483519912,
+    "inventory_retail": 0.568891123671644
+   }
+  },
+  "hol_by_category": {
+   "candidate": {
+    "sustained": 0.5167469746985273,
+    "recovery": 0.721587368788653,
+    "composition": 0.7544582293028878
+   },
+   "incumbent": {
+    "sustained": 0.5156684409798397,
+    "recovery": 0.710424177984128,
+    "composition": 0.7501368792404992
+   }
+  },
+  "layers": [
+   {
+    "kind": "supply_chain_order0",
+    "bounds": {
+     "order_quantity": [
+      0.0,
+      80.0
+     ],
+     "lead_time_buy": [
+      0.0,
+      1.0
+     ],
+     "product_mix": [
+      0.0,
+      1.0
+     ],
+     "production_effort": [
+      0.0,
+      1.5
+     ],
+     "receiving_effort": [
+      0.0,
+      1.5
+     ],
+     "maintenance": [
+      0.0,
+      1.0
+     ]
+    },
+    "ref": {
+     "order_quantity": 0.0,
+     "lead_time_buy": 1.0,
+     "product_mix": 0.5,
+     "production_effort": 1.0,
+     "receiving_effort": 1.5,
+     "maintenance": 1.0
+    },
+    "N0": 80,
+    "MULT": 1.5,
+    "K_S": 40,
+    "DEAD": 3,
+    "RECV_MIN": 1.0,
+    "PROD_MIN": 1.0,
+    "cap": 361.7466942138238,
+    "s_drain": 27.658444949901508,
+    "a": [
+     -0.9219845264250566,
+     -1.905024340392437,
+     4.180464067468307,
+     16.213451472301003
+    ],
+    "g": 11.646995329432535,
+    "y0_default": {
+     "shipments": 27.985645892315212,
+     "inventory_supplier": 95.0627107566043,
+     "inventory_retail": 95.08913460615082
+    }
+   }
+  ]
+ },
+ "wildlife": {
+  "base": "best_public l2v0 (PUBLIC_0924_1020_a350f4cf.zip)",
+  "incumbent": "wildlife:best:l2v0",
+  "chain": [
+   "wildlife_rtail"
+  ],
+  "screen": {
+   "gain_hol": 0.0014162496064188113,
+   "gain_hol_unweighted": 0.0011384996836065783,
+   "gain_extrap": 0.0014658183426434696,
+   "p_within_run": 0.65,
+   "gain_fc": 0.0005223158319933955,
+   "hol_inc": 0.8277798111706192,
+   "screen_pass": true,
+   "fails": []
+  },
+  "hol_by_observable": {
+   "candidate": {
+    "prey_north": 0.7087956758712217,
+    "predator_north": 0.9497971701849133,
+    "prey_south": 0.7056191400946608,
+    "predator_south": 0.9525722569573567
+   },
+   "incumbent": {
+    "prey_north": 0.705385750961997,
+    "predator_north": 0.9497971701849133,
+    "prey_south": 0.7033640665782103,
+    "predator_south": 0.9525722569573567
+   }
+  },
+  "hol_by_category": {
+   "candidate": {
+    "sustained": 0.8389262411510721,
+    "recovery": 0.8541760393690365,
+    "composition": 0.7944859018110055
+   },
+   "incumbent": {
+    "sustained": 0.8389262411510721,
+    "recovery": 0.8499272905497801,
+    "composition": 0.7944859018110055
+   }
+  },
+  "layers": [
+   {
+    "kind": "wildlife_rtail",
+    "bounds": {
+     "hunting_quota": [
+      0.0,
+      8.0
+     ],
+     "habitat_protection": [
+      0.0,
+      1.0
+     ],
+     "corridor_access": [
+      0.0,
+      1.0
+     ]
+    },
+    "ref": {
+     "hunting_quota": 0.0,
+     "habitat_protection": 1.0,
+     "corridor_access": 0.0
+    },
+    "tol": 0.03,
+    "s_k": 100,
+    "K": [
+     121.15525584764166,
+     96.8004163585921
+    ],
+    "H": 62,
+    "n_tail_rows": 123
+   }
+  ]
+ }
+}

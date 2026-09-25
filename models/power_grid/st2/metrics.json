@@ -1,0 +1,73 @@
+{
+ "base": "best_public l1v0 (PUBLIC_0924_1202_8d626785.zip)",
+ "incumbent": "power_grid:best:l1v0",
+ "chain": [
+  "power_grid_satclamp"
+ ],
+ "screen": {
+  "gain_hol": 0.017826237582087137,
+  "gain_hol_unweighted": 0.016857345962536577,
+  "gain_extrap": 0.019957547518865144,
+  "p_within_run": 1.0,
+  "gain_fc": 0.020320840103454474,
+  "hol_inc": 0.7243444882923239,
+  "gain_hol_alt_seeds": 0.027174922195119765,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "load": 0.7739110054974305,
+   "frequency": 0.6186184851720684,
+   "renewable_share": 0.8339826869537341
+  },
+  "incumbent": {
+   "load": 0.7739110054974305,
+   "frequency": 0.6186184851720684,
+   "renewable_share": 0.7805039742074729
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.6802855118134921,
+   "recovery": 0.7565897970305682,
+   "composition": 0.7896368687791729
+  },
+  "incumbent": {
+   "sustained": 0.6802855118134921,
+   "recovery": 0.7251699116016332,
+   "composition": 0.7675780414618464
+  }
+ },
+ "layers": [
+  {
+   "kind": "power_grid_satclamp",
+   "d_sat": 105.0,
+   "ic_box": 0.44,
+   "d_max": 150.0,
+   "domain": "box_chord",
+   "bounds": {
+    "reserve_dispatch": [
+     0.0,
+     150.0
+    ],
+    "interconnector": [
+     0.0,
+     1.0
+    ]
+   },
+   "ref": {
+    "reserve_dispatch": 0.0,
+    "interconnector": 1.0
+   },
+   "y_default": 0.2455228981971928,
+   "n_rows": 531,
+   "active": true,
+   "a": 0.04217556092981805,
+   "b": 0.030677461629973143,
+   "ic_lo": 0.19999999999999996,
+   "ic_hi": 1.0,
+   "n_ic_levels": 7
+  }
+ ]
+}

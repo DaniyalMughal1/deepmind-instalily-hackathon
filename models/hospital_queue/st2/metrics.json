@@ -1,0 +1,70 @@
+{
+ "base": "best_public l2v1 (PUBLIC_0924_1046_eb95244c.zip)",
+ "incumbent": "hospital_queue:best:l2v1",
+ "chain": [
+  "hospital_queue_mbenv"
+ ],
+ "screen": {
+  "gain_hol": 0.02197499810575468,
+  "gain_hol_unweighted": 0.02219269842027488,
+  "gain_extrap": 0.02627411422170475,
+  "p_within_run": 1.0,
+  "gain_fc": 0.020580225607743086,
+  "hol_inc": 0.7180449827510815,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "wait_time": 0.7035146332376261,
+   "queue": 0.7441741493859554,
+   "discharges": 0.772371159946927
+  },
+  "incumbent": {
+   "wait_time": 0.7035146332376261,
+   "queue": 0.7009247432014788,
+   "discharges": 0.7496955718141396
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.8078799397377359,
+   "recovery": 0.7364317256699574,
+   "composition": 0.675748277162815
+  },
+  "incumbent": {
+   "sustained": 0.8078799397377359,
+   "recovery": 0.710025213906238,
+   "composition": 0.6362297946092705
+  }
+ },
+ "layers": [
+  {
+   "kind": "hospital_queue_mbenv",
+   "floor": 22.66386785888851,
+   "cap": 334.79922869573153,
+   "a0_lo": 11.504973602440955,
+   "a0_src": "low_queue_identity",
+   "dg_lo": 0.4,
+   "s_lo": 5.0,
+   "kappa_hi": 1.8871650322115432,
+   "rho_hi": 0.017465585074885513,
+   "pin_lo": 298.33916287191227,
+   "envelope": true,
+   "dcap": true,
+   "n_floor": 226,
+   "n_cap": 59,
+   "n_sat_windows": 149,
+   "n_rho_windows": 27,
+   "n_pin_windows": 56,
+   "const": {
+    "WIN": 8,
+    "SAT_Q": 100.0,
+    "KAPPA_MARGIN": 1.1,
+    "RHO_MARGIN": 1.25,
+    "PIN_MARGIN": 5.0,
+    "FLOOR_WIT": 10
+   }
+  }
+ ]
+}

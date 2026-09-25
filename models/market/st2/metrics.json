@@ -1,0 +1,104 @@
+{
+ "base": "best_public st1 (PUBLIC_0925_0118_54675f08.zip)",
+ "incumbent": "market:best:st1",
+ "chain": [
+  "market_depth",
+  "market_trade_stock"
+ ],
+ "screen": {
+  "gain_hol": 0.006667198000058474,
+  "gain_hol_unweighted": 0.006832633270428709,
+  "gain_extrap": 0.007349277881192448,
+  "p_within_run": 1.0,
+  "gain_fc": 0.0053285168033142165,
+  "hol_inc": 0.818955813863775,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "price": 0.6636704558169193,
+   "volume": 0.9795641657822655,
+   "depth": 0.8336344139923157
+  },
+  "incumbent": {
+   "price": 0.6636704558169193,
+   "volume": 0.95956257178209,
+   "depth": 0.8336344139923157
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.7682353472323814,
+   "recovery": 0.8681277276833976,
+   "composition": 0.8405059606757215
+  },
+  "incumbent": {
+   "sustained": 0.7583402559467578,
+   "recovery": 0.8638346542612252,
+   "composition": 0.8346925313833419
+  }
+ },
+ "layers": [
+  {
+   "kind": "market_depth",
+   "tax_p": 0.05,
+   "ir_p": 0.1,
+   "bounds": {
+    "interest_rate": [
+     0.0,
+     0.1
+    ],
+    "transaction_tax": [
+     0.0,
+     0.05
+    ]
+   },
+   "ref": {
+    "interest_rate": 0.0,
+    "transaction_tax": 0.0
+   },
+   "a": 0.8732743019917757,
+   "T0": 90.45004103802475,
+   "B": 49.64118026853364,
+   "c_ir": -0.6012184963126583,
+   "k": 0.5174364911604911,
+   "lo": 2.5071143634303965,
+   "hi": 151.1795361564388,
+   "bump_g": 10.498944453330832,
+   "bump_tau": 7.451524700871215
+  },
+  {
+   "kind": "market_trade_stock",
+   "bounds": {
+    "interest_rate": [
+     0.0,
+     0.1
+    ],
+    "transaction_tax": [
+     0.0,
+     0.05
+    ]
+   },
+   "ref": {
+    "interest_rate": 0.0,
+    "transaction_tax": 0.0
+   },
+   "tax_p": 0.05,
+   "win": 5,
+   "t0": 25,
+   "floor_q": 0.01,
+   "tax_term": true,
+   "floor_mode": "envelope",
+   "a": 0.6933033860207451,
+   "floor": 1.77075902118502,
+   "k": 1.379533644881022,
+   "c": -0.5891863710080879,
+   "s_max": 0.9101404977054045,
+   "y0_default": 112.45955934865779,
+   "y0_hi": 177.56763102966573,
+   "fit_rows": 1580,
+   "resid_rmse": 0.21306247816102353
+  }
+ ]
+}
