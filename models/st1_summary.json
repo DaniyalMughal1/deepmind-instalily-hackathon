@@ -1,0 +1,199 @@
+{
+ "reservoir": {
+  "base": "best_public l2v0 (PUBLIC_0924_1020_a350f4cf.zip)",
+  "incumbent": "reservoir:best:l2v0",
+  "screen": {
+   "gain_hol": 0.10724294628759136,
+   "gain_hol_unweighted": 0.10473803225063717,
+   "gain_extrap": 0.10890100307997215,
+   "p_within_run": 1.0,
+   "gain_fc": 0.10123791953719992,
+   "hol_inc": 0.7969104818948047,
+   "screen_pass": true,
+   "fails": []
+  },
+  "hol_by_observable": {
+   "candidate": {
+    "level": 0.9460474114297783,
+    "inflow": 0.9682588144399286,
+    "outflow": 0.9744511252039372,
+    "quality": 0.7278563616559408
+   },
+   "incumbent": {
+    "level": 0.8051611592035318,
+    "inflow": 0.9273058822678206,
+    "outflow": 0.7273185244519261,
+    "quality": 0.7278563616559408
+   }
+  },
+  "hol_by_category": {
+   "candidate": {
+    "sustained": 0.9211220400042549,
+    "recovery": 0.8927378175862136,
+    "composition": 0.8986004269567198
+   },
+   "incumbent": {
+    "sustained": 0.8233228054399111,
+    "recovery": 0.7609088742083407,
+    "composition": 0.8064997660361628
+   }
+  },
+  "layer": {
+   "kind": "reservoir_sf",
+   "bounds": {
+    "release_rate": [
+     0.0,
+     12.0
+    ],
+    "irrigation_allocation": [
+     0.0,
+     8.0
+    ]
+   },
+   "ref": {
+    "release_rate": 2.0,
+    "irrigation_allocation": 0.0
+   },
+   "P": 67.74849999999756,
+   "b": [
+    11.285662486848834,
+    2.2416866997800433,
+    -0.004656305882204378
+   ],
+   "a": [
+    8.772274090555513,
+    -0.015833232918849163
+   ],
+   "L0_default": 491.3425796385694,
+   "c": 0.0011754940149504016,
+   "k": 0.014617110925832138,
+   "tauG": 10.114183341181382,
+   "goff": 6.936999157034716,
+   "cap0": 15.228454445227692,
+   "cap1": 0.0075284544760930595,
+   "Lcap": 937.5545048491849
+  }
+ },
+ "market": {
+  "base": "best_public l2v0 (PUBLIC_0924_1020_a350f4cf.zip)",
+  "incumbent": "market:best:l2v0",
+  "screen": {
+   "gain_hol": 0.022566961280743876,
+   "gain_hol_unweighted": 0.02425325569840887,
+   "gain_extrap": 0.026855038451247155,
+   "p_within_run": 1.0,
+   "gain_fc": 0.055673172848948314,
+   "hol_inc": 0.7963888525830312,
+   "screen_pass": true,
+   "fails": []
+  },
+  "hol_by_observable": {
+   "candidate": {
+    "price": 0.6636704558169193,
+    "volume": 0.95956257178209,
+    "depth": 0.8336344139923157
+   },
+   "incumbent": {
+    "price": 0.6636704558169193,
+    "volume": 0.95956257178209,
+    "depth": 0.765933530150084
+   }
+  },
+  "hol_by_category": {
+   "candidate": {
+    "sustained": 0.7583402559467578,
+    "recovery": 0.8638346542612252,
+    "composition": 0.8346925313833419
+   },
+   "incumbent": {
+    "sustained": 0.7427466323391883,
+    "recovery": 0.8539777757712187,
+    "composition": 0.7924421496386863
+   }
+  },
+  "layer": {
+   "kind": "market_depth",
+   "tax_p": 0.05,
+   "ir_p": 0.1,
+   "bounds": {
+    "interest_rate": [
+     0.0,
+     0.1
+    ],
+    "transaction_tax": [
+     0.0,
+     0.05
+    ]
+   },
+   "ref": {
+    "interest_rate": 0.0,
+    "transaction_tax": 0.0
+   },
+   "a": 0.8732743019917757,
+   "T0": 90.45004103802475,
+   "B": 49.64118026853364,
+   "c_ir": -0.6012184963126583,
+   "k": 0.5174364911604911,
+   "lo": 2.5071143634303965,
+   "hi": 151.1795361564388,
+   "bump_g": 10.498944453330832,
+   "bump_tau": 7.451524700871215
+  }
+ },
+ "ad_auction": {
+  "base": "best_public l1v0 (PUBLIC_0924_1202_8d626785.zip)",
+  "incumbent": "ad_auction:best:l1v0",
+  "screen": {
+   "gain_hol": 0.05261007109860496,
+   "gain_hol_unweighted": 0.060373887416068986,
+   "gain_extrap": 0.07147713107879432,
+   "p_within_run": 1.0,
+   "gain_fc": 0.08084054914105161,
+   "hol_inc": 0.7848045907310965,
+   "gain_hol_alt_seeds": 0.04030999719372822,
+   "screen_pass": true,
+   "fails": []
+  },
+  "hol_by_observable": {
+   "candidate": {
+    "win_rate": 0.9093480614976235,
+    "spend": 0.8432139299904275,
+    "conversions": 0.7596819940010535
+   },
+   "incumbent": {
+    "win_rate": 0.8490827326217139,
+    "spend": 0.7456490455705224,
+    "conversions": 0.7596819940010535
+   }
+  },
+  "hol_by_category": {
+   "candidate": {
+    "sustained": 0.8227101313671932,
+    "recovery": 0.9062767382262076,
+    "composition": 0.783257115895704
+   },
+   "incumbent": {
+    "sustained": 0.8227101313671932,
+    "recovery": 0.9062767382262076,
+    "composition": 0.6254269025998891
+   }
+  },
+  "layer": {
+   "kind": "auction_capkill",
+   "bounds": {
+    "bid": [
+     0.0,
+     5.0
+    ],
+    "budget_cap": [
+     0.0,
+     100.0
+    ]
+   },
+   "ref": {
+    "bid": 1.5,
+    "budget_cap": 20.0
+   }
+  }
+ }
+}

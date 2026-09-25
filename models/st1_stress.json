@@ -1,0 +1,35 @@
+{
+  "reservoir": {
+    "nonfinite": 0,
+    "late_drift": [
+      "level"
+    ],
+    "clip_rate": {
+      "level": 0.0,
+      "inflow": 0.0,
+      "outflow": 0.0,
+      "quality": 0.0
+    },
+    "projected_40_s": 0.24
+  },
+  "market": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "price": 0.0,
+      "volume": 0.0,
+      "depth": 0.0
+    },
+    "projected_40_s": 0.12
+  },
+  "ad_auction": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "win_rate": 0.0,
+      "spend": 0.0,
+      "conversions": 0.0
+    },
+    "projected_40_s": 0.17
+  }
+}

@@ -1,0 +1,56 @@
+{
+ "base": "best_public l1v0 (PUBLIC_0924_1202_8d626785.zip)",
+ "incumbent": "ad_auction:best:l1v0",
+ "screen": {
+  "gain_hol": 0.05261007109860496,
+  "gain_hol_unweighted": 0.060373887416068986,
+  "gain_extrap": 0.07147713107879432,
+  "p_within_run": 1.0,
+  "gain_fc": 0.08084054914105161,
+  "hol_inc": 0.7848045907310965,
+  "gain_hol_alt_seeds": 0.04030999719372822,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "win_rate": 0.9093480614976235,
+   "spend": 0.8432139299904275,
+   "conversions": 0.7596819940010535
+  },
+  "incumbent": {
+   "win_rate": 0.8490827326217139,
+   "spend": 0.7456490455705224,
+   "conversions": 0.7596819940010535
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.8227101313671932,
+   "recovery": 0.9062767382262076,
+   "composition": 0.783257115895704
+  },
+  "incumbent": {
+   "sustained": 0.8227101313671932,
+   "recovery": 0.9062767382262076,
+   "composition": 0.6254269025998891
+  }
+ },
+ "layer": {
+  "kind": "auction_capkill",
+  "bounds": {
+   "bid": [
+    0.0,
+    5.0
+   ],
+   "budget_cap": [
+    0.0,
+    100.0
+   ]
+  },
+  "ref": {
+   "bid": 1.5,
+   "budget_cap": 20.0
+  }
+ }
+}

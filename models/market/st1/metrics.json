@@ -1,0 +1,66 @@
+{
+ "base": "best_public l2v0 (PUBLIC_0924_1020_a350f4cf.zip)",
+ "incumbent": "market:best:l2v0",
+ "screen": {
+  "gain_hol": 0.022566961280743876,
+  "gain_hol_unweighted": 0.02425325569840887,
+  "gain_extrap": 0.026855038451247155,
+  "p_within_run": 1.0,
+  "gain_fc": 0.055673172848948314,
+  "hol_inc": 0.7963888525830312,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "price": 0.6636704558169193,
+   "volume": 0.95956257178209,
+   "depth": 0.8336344139923157
+  },
+  "incumbent": {
+   "price": 0.6636704558169193,
+   "volume": 0.95956257178209,
+   "depth": 0.765933530150084
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.7583402559467578,
+   "recovery": 0.8638346542612252,
+   "composition": 0.8346925313833419
+  },
+  "incumbent": {
+   "sustained": 0.7427466323391883,
+   "recovery": 0.8539777757712187,
+   "composition": 0.7924421496386863
+  }
+ },
+ "layer": {
+  "kind": "market_depth",
+  "tax_p": 0.05,
+  "ir_p": 0.1,
+  "bounds": {
+   "interest_rate": [
+    0.0,
+    0.1
+   ],
+   "transaction_tax": [
+    0.0,
+    0.05
+   ]
+  },
+  "ref": {
+   "interest_rate": 0.0,
+   "transaction_tax": 0.0
+  },
+  "a": 0.8732743019917757,
+  "T0": 90.45004103802475,
+  "B": 49.64118026853364,
+  "c_ir": -0.6012184963126583,
+  "k": 0.5174364911604911,
+  "lo": 2.5071143634303965,
+  "hi": 151.1795361564388,
+  "bump_g": 10.498944453330832,
+  "bump_tau": 7.451524700871215
+ }
+}
