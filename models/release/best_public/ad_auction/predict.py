@@ -1,4 +1,5 @@
-"""L1 forecaster: output-error state-space model in a contraction (modal) basis. Self-contained: numpy (+ scipy).
+"""L1 forecaster + structure add-on layer (rung st1). Base: runtime/l1_predict.py, unchanged.
+L1 forecaster: output-error state-space model in a contraction (modal) basis. Self-contained: numpy (+ scipy).
 
 Rung L1 of the approved ladder. Per system, all observables jointly, standardized units (~):
     phi_t = [u_t, u_t^2, periodic terms where diagnosed]        u = controls normalized to their bounds
@@ -101,7 +102,7 @@ def forecast(model, actions, initial=None):
     for i, o in enumerate(model["obs_names"]):
         ob = model["obs"][o]
         out[o] = np.clip(ob["mu"] + ob["sd"] * Yt[:, i], ob["lo"], ob["hi"])
-    return out
+    return structure(model, actions, initial, out)
 
 
 def _persistence(initial, n):
@@ -134,3 +135,113 @@ def predict(initial, interventions, context):
         return [dict(zip(names, map(float, row))) for row in arr]
     except Exception:
         return _persistence(initial, n)
+
+
+# ------------------------------------------------------------------ structure add-ons (plan §6, rung st1)
+# Mechanism layers applied after the base model (fitted on training rows only by src/structure.py). A layer replaces
+# only the observables it names; every other observable is the base model's output, unchanged.
+#   reservoir_sf     inflow  = reset-locked river clock + start-up transient set by the initial level
+#                    level   = leaky volume balance with bank storage and a spill cap
+#                    outflow = min(release + irrigation, capacity(level)) + spill
+#   market_depth     depth   = first-order stock relaxing toward T0 - B (tax/tax_p)^k + c_ir ir/ir_p from the reset
+#                              reading, plus a reset bump g (s/tau) exp(1 - s/tau), s = 1..n; the reading and
+#                              the output are clipped to the training envelope
+#   auction_capkill  spend  <= budget_cap (per-tick budget); bid == 0 -> win_rate = spend = 0 in the same step
+# If a layer fails or returns a non-finite value, the base outputs are kept.
+def _num(v, default):
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return default
+    return x if math.isfinite(x) else default
+
+
+def _control(st, actions, c):
+    lo, hi = st["bounds"][c]
+    ref = st["ref"][c]
+    return np.array([min(max(_num(a.get(c), ref), lo), hi) for a in actions], dtype=float)
+
+
+def _clock(st, n, L0):
+    t = np.arange(1, n + 1, dtype=float)
+    w = 2.0 * math.pi * t / st["P"]
+    b, a = st["b"], st["a"]
+    return b[0] + b[1] * np.sin(w) + b[2] * np.cos(w) + (a[0] + a[1] * L0) * 0.5 ** (t - 1)
+
+
+def _reservoir_path(c, k, tauG, goff, cap0, cap1, Lcap, req, inflow, L0):
+    n = len(req)
+    L, G = float(L0), float(L0) + goff
+    level, outflow = np.empty(n), np.empty(n)
+    for i in range(n):
+        deliv = max(0.0, min(req[i], cap0 + cap1 * (L - 800.0)))
+        Ln = L + inflow[i] - deliv - c * L - k * (L - G)
+        G += (L - G) / tauG
+        spill = max(0.0, Ln - Lcap)
+        L = min(max(Ln - spill, 0.0), Lcap)
+        level[i], outflow[i] = L, deliv + spill
+    return level, outflow
+
+
+def _reservoir_level0(st, initial):
+    return min(max(_num(initial.get("level"), st["L0_default"]), 0.0), st["Lcap"])
+
+
+def _reservoir_sf(st, actions, initial, out):
+    L0 = _reservoir_level0(st, initial)
+    inflow = _clock(st, len(actions), L0)
+    req = _control(st, actions, "release_rate") + _control(st, actions, "irrigation_allocation")
+    level, outflow = _reservoir_path(st["c"], st["k"], st["tauG"], st["goff"], st["cap0"], st["cap1"], st["Lcap"],
+                                     req, inflow, L0)
+    out.update(level=level, inflow=inflow, outflow=outflow)
+    return out
+
+
+def _depth_target(st, ir, tax):
+    return st["T0"] - st["B"] * np.clip(tax / st["tax_p"], 0.0, None) ** st["k"] + st["c_ir"] * ir / st["ir_p"]
+
+
+def _depth_path(a, T, d0):
+    y, d = np.empty(len(T)), float(d0)
+    for i, v in enumerate(T):
+        d = a * d + (1.0 - a) * v
+        y[i] = d
+    return y
+
+
+def _depth_bump(g, tau, n):
+    s = np.arange(1, n + 1, dtype=float)
+    return g * (s / tau) * np.exp(1.0 - s / tau)
+
+
+def _market_depth(st, actions, initial, out):
+    T = _depth_target(st, _control(st, actions, "interest_rate"), _control(st, actions, "transaction_tax"))
+    d0 = min(max(_num(initial.get("depth"), st["T0"]), st["lo"]), st["hi"])      # training envelope (plan §6.3)
+    depth = _depth_path(st["a"], T, d0) + _depth_bump(st["bump_g"], st["bump_tau"], len(T))
+    out["depth"] = np.clip(depth, st["lo"], st["hi"])
+    return out
+
+
+def _auction_capkill(st, actions, initial, out):
+    bid, cap = _control(st, actions, "bid"), _control(st, actions, "budget_cap")
+    kill = bid <= 0.0
+    out["spend"] = np.where(kill, 0.0, np.minimum(np.maximum(out["spend"], 0.0), cap))
+    out["win_rate"] = np.where(kill, 0.0, out["win_rate"])
+    return out
+
+
+_LAYERS = {"reservoir_sf": _reservoir_sf, "market_depth": _market_depth, "auction_capkill": _auction_capkill}
+
+
+def structure(model, actions, initial, out):
+    st = model.get("structure")
+    if not st:
+        return out
+    try:
+        new = _LAYERS[st["kind"]](st, actions, initial or {}, dict(out))
+        n = len(actions)
+        if all(len(v) == n and np.all(np.isfinite(v)) for v in new.values()):
+            return new
+    except Exception:
+        pass
+    return out
