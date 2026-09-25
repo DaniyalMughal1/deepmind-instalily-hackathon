@@ -1,6 +1,8 @@
-"""Structure add-on (st1) checks on the released folders: the base outputs are the best-public model's byte for byte,
-the layer's identities hold on any schedule, and predict() stays on the primary tier for awkward inputs."""
+"""Structure add-on (st1, st2) checks on the released folders: the base outputs are those of the model the layer was
+built on, byte for byte; the layer's identities hold on any schedule; predict() stays on the primary tier for awkward
+inputs."""
 import importlib.util
+import inspect
 import json
 import math
 import sys
@@ -14,7 +16,20 @@ sys.path.insert(0, str(ROOT / "src"))
 from kitmeta import load  # noqa: E402
 from schedules import category_mimic  # noqa: E402
 
-LAYER_OBS = {"reservoir": ("level", "inflow", "outflow"), "market": ("depth",), "ad_auction": ("spend", "win_rate")}
+# (version, system) -> (release folder the layer was built on, observables the layer may change)
+CASES = {
+    ("st1", "reservoir"): ("l2v0", ("level", "inflow", "outflow")),
+    ("st1", "market"): ("l2v0", ("depth",)),
+    ("st1", "ad_auction"): ("l1v0", ("spend", "win_rate")),
+    ("st2", "traffic"): ("l2v0", ("flow_a", "flow_b", "speed_a", "speed_b")),
+    ("st2", "power_grid"): ("l1v0", ("renewable_share",)),
+    ("st2", "market"): ("st1", ("volume",)),
+    ("st2", "hospital_queue"): ("l2v1", ("queue", "discharges")),
+    ("st2", "supply_chain"): ("l2v0", ("shipments", "inventory_supplier", "inventory_retail")),
+    ("st2", "wildlife"): ("l2v0", ("prey_north", "prey_south")),
+}
+MAY_NOT_BIND = {("st1", "ad_auction"), ("st2", "power_grid"), ("st2", "wildlife")}   # layers that act only in some regimes
+STRUCT_KEYS = ("structure", "version", "base_version", "root_version")
 
 
 def module(path, name):
@@ -24,48 +39,55 @@ def module(path, name):
     return mod
 
 
-def released(system):
-    d = ROOT / "models" / "release" / "st1" / system
+def released(version, system):
+    d = ROOT / "models" / "release" / version / system
     if not (d / "model.json").exists():
-        pytest.skip(f"no released st1 folder for {system}")
+        pytest.skip(f"no released {version} folder for {system}")
     return d
+
+
+def forecast(mod, model, acts, init):
+    return mod.forecast(model, acts, init) if len(inspect.signature(mod.forecast).parameters) >= 3 else mod.forecast(model, acts)
 
 
 def schedules(meta, rng):
     return [category_mimic(meta, k, 4000, rng) for k in ("sustained", "order", "recovery", "composition")]
 
 
-@pytest.mark.parametrize("system", sorted(LAYER_OBS))
-def test_base_is_best_public_and_layer_only_touches_its_observables(system):
-    d = released(system)
+def strip(model):
+    return {k: v for k, v in model.items() if k not in STRUCT_KEYS}
+
+
+@pytest.mark.parametrize("version,system", sorted(CASES))
+def test_base_is_the_built_on_model_and_layer_only_touches_its_observables(version, system):
+    d = released(version, system)
+    ref_version, layer_obs = CASES[(version, system)]
     meta = load()[system]
-    st = module(d / "predict.py", f"st_{system}")
+    st = module(d / "predict.py", f"st_{version}_{system}")
     model = json.loads((d / "model.json").read_text())
-    bp = ROOT / "models" / "release" / "best_public" / system
-    base_model = json.loads((bp / "model.json").read_text())
-    inc = module(bp / "predict.py", f"inc_{system}")
-    assert {k: v for k, v in model.items() if k not in ("structure", "version", "base_version")} == \
-           {k: v for k, v in base_model.items() if k != "version"}
-    rng = np.random.default_rng(3)
+    rd = ROOT / "models" / "release" / ref_version / system
+    ref_model = json.loads((rd / "model.json").read_text())
+    ref = module(rd / "predict.py", f"ref_{version}_{system}")
+    assert strip(model) == strip(ref_model)
     stats = json.loads((ROOT / "static" / "census_summary.json").read_text())[system]["stats"]
     init = {o: float(stats[o]["mean"]) for o in model["obs"]}
-    for acts in schedules(meta, rng):
-        a = inc.forecast(base_model, acts, init) if system == "ad_auction" else inc.forecast(base_model, acts)
-        b = st.forecast(model, acts, init)
+    moved = False
+    for acts in schedules(meta, np.random.default_rng(3)):
+        a = forecast(ref, json.loads(json.dumps(ref_model)), acts, init)
+        b = st.forecast(json.loads(json.dumps(model)), acts, init)
         for o in model["obs"]:
-            if o not in LAYER_OBS[system]:
+            if o not in layer_obs:
                 assert np.array_equal(a[o], b[o]), o
-        if system != "ad_auction":         # the auction identities bind only where spend > cap or bid == 0
-            assert any(not np.array_equal(a[o], b[o]) for o in LAYER_OBS[system])
+        moved |= any(not np.array_equal(a[o], b[o]) for o in layer_obs)
+    assert moved or (version, system) in MAY_NOT_BIND
 
 
 def test_auction_identities():
-    d = released("ad_auction")
+    d = released("st1", "ad_auction")
     meta = load()["ad_auction"]
     st = module(d / "predict.py", "st_ad")
     model = json.loads((d / "model.json").read_text())
-    rng = np.random.default_rng(5)
-    for acts in schedules(meta, rng):
+    for acts in schedules(meta, np.random.default_rng(5)):
         acts = [dict(a) for a in acts]
         for a in acts[::97]:
             a["bid"] = 0.0
@@ -77,7 +99,7 @@ def test_auction_identities():
 
 
 def test_reservoir_balance_bounds():
-    d = released("reservoir")
+    d = released("st1", "reservoir")
     meta = load()["reservoir"]
     st = module(d / "predict.py", "st_res")
     model = json.loads((d / "model.json").read_text())
@@ -89,11 +111,35 @@ def test_reservoir_balance_bounds():
         assert np.all(np.isfinite(out["inflow"]))
 
 
-@pytest.mark.parametrize("system", sorted(LAYER_OBS))
-def test_predict_primary_on_awkward_inputs(system):
-    d = released(system)
+def test_st2_runtime_layers_match_the_layer_modules():
+    """The runtimes embed each Round 3 layer's apply-side code; it must agree bit for bit with src/layers."""
+    sys.path.insert(0, str(ROOT / "src"))
+    import importlib as il
+    rts = [module(ROOT / "runtime" / f, f"rt_{f[:-3]}") for f in ("l2st_predict.py", "l1st_predict.py", "l2v1st_predict.py")]
+    for (version, system), (_, layer_obs) in CASES.items():
+        if version != "st2":
+            continue
+        d = ROOT / "models" / "release" / "st2" / system
+        if not (d / "model.json").exists():
+            continue
+        model = json.loads((d / "model.json").read_text())
+        layer = model["structure"][-1]
+        mod = il.import_module(f"layers.{layer['kind']}")
+        meta = load()[system]
+        rng = np.random.default_rng(11)
+        for acts in schedules(meta, rng):
+            base = {o: rng.uniform(0, 100, len(acts)) for o in model["obs"]}
+            want = mod.apply(layer, acts, {}, dict(base))
+            for rt in rts:
+                got = rt._LAYERS[layer["kind"]](layer, acts, {}, dict(base))
+                assert all(np.array_equal(np.asarray(got[o]), np.asarray(want[o])) for o in want), (system, rt.__name__)
+
+
+@pytest.mark.parametrize("version,system", sorted(CASES))
+def test_predict_primary_on_awkward_inputs(version, system):
+    d = released(version, system)
     meta = load()[system]
-    st = module(d / "predict.py", f"st_p_{system}")
+    st = module(d / "predict.py", f"st_p_{version}_{system}")
     obs = list(json.loads((d / "model.json").read_text())["obs"])
     r = meta["r"]
     cases = [

@@ -1,8 +1,17 @@
-"""Structure add-ons (plan §6, rung st1): mechanism layers on top of the best-public model, gated by src/gate.py.
+"""Structure add-ons (plan §6, rungs st1 and st2): mechanism layers on top of the best-public model, gated by src/gate.py.
 
-  .venv/bin/python src/structure.py                    # reservoir, market, ad_auction -> models/<sys>/st1/,
-                                                       #   models/release/st1/<sys>/, models/st1_summary.json
-  .venv/bin/python src/structure.py --systems reservoir
+Round 3 (st2, ST2 below): at the user's direction, beyond the plan's original three-system structure phase. One
+verified layer per system on the current best-public model (market chains it after its st1 depth layer): traffic
+drain gate, power_grid renewable plateau, market traded-volume stock, hospital_queue mass-balance envelope,
+supply_chain order-0 identities, wildlife r-hold prey equilibrium. Layer code: src/layers/*.py (verbatim from the
+verified Shadow builds); the runtimes embed their apply-side code verbatim. Same screen, same parity-by-construction.
+
+Round 2 (st1):
+
+  .venv/bin/python src/structure.py                    # default --version st2 -> models/<sys>/st2/,
+                                                       #   models/release/st2/<sys>/, models/st2_summary.json
+  .venv/bin/python src/structure.py --version st1 --systems reservoir     # Round 2 (st1; needs a pre-st1 best-public)
+  .venv/bin/python src/structure.py --version st2                         # Round 3 (st2) layer chains, see ST2
 Selection (2026-09-25, at most 3 systems): Shadow structure review over all 10 systems (system-scientist memos,
 adversarial searches, tournaments), each record adversarially verified, then a 3-judge panel; all three judges chose
 reservoir, market and ad_auction. The layers (runtime/l2st_predict.py, runtime/l1st_predict.py):
@@ -33,10 +42,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gate  # noqa: E402
 import ledger  # noqa: E402
 from kitmeta import ROOT, load  # noqa: E402
-from recipes import best_known_recipe, envelope, step_scores, system_data  # noqa: E402
+from recipes import L2Recipe, best_known_recipe, envelope, spec_from_model, step_scores, system_data  # noqa: E402
+from layers import (hospital_queue_mbenv, market_trade_stock, power_grid_satclamp, supply_chain_order0,  # noqa: E402
+                    traffic_empty_gate, wildlife_rtail)
 
 VERSION = "st1"
 SYSTEMS_ST = ("reservoir", "market", "ad_auction")
+VERSION2 = "st2"
 
 
 def _runtime(name):
@@ -48,6 +60,9 @@ def _runtime(name):
 
 RT_L2S = _runtime("l2st_predict")
 RT_L1S = _runtime("l1st_predict")
+RT_L2V1S = _runtime("l2v1st_predict")
+RUNTIME = {"l2v0": ("l2st_predict.py", RT_L2S), "l1v0": ("l1st_predict.py", RT_L1S),
+           "l2v1": ("l2v1st_predict.py", RT_L2V1S)}
 
 
 def _meta_block(sd, controls):
@@ -192,6 +207,26 @@ def fit_ad_auction(sd, train):
 
 LAYER_FIT = {"reservoir": fit_reservoir, "market": fit_market, "ad_auction": fit_ad_auction}
 
+# ------------------------------------------------------------------ Round 3 (rung st2): layer chains
+# kind -> fit(sd, train, base_pred): layer params from the fold's training rows; base_pred(run) is the chain's output
+# so far (only market_trade_stock uses it: its driver is the best-public price). Round 3 layers: src/layers/*.py.
+CHAIN_FIT = {
+    "reservoir_sf": lambda sd, train, bp: fit_reservoir(sd, train),
+    "market_depth": lambda sd, train, bp: fit_market(sd, train),
+    "auction_capkill": lambda sd, train, bp: fit_ad_auction(sd, train),
+    "traffic_empty_gate": lambda sd, train, bp: traffic_empty_gate.fit(sd, train),
+    "power_grid_satclamp": lambda sd, train, bp: power_grid_satclamp.fit(sd, train),
+    "market_trade_stock": lambda sd, train, bp: market_trade_stock.fit(sd, train, base_pred=bp),
+    "hospital_queue_mbenv": lambda sd, train, bp: hospital_queue_mbenv.fit(sd, train),
+    "supply_chain_order0": lambda sd, train, bp: supply_chain_order0.fit(sd, train),
+    "wildlife_rtail": lambda sd, train, bp: wildlife_rtail.fit(sd, train),
+}
+# Round 3 selection (2026-09-25; Shadow builders + adversarial verifiers + 3-judge panel): chain per system,
+# starting with any st1 layer the best-public model already carries.
+ST2 = {"traffic": ["traffic_empty_gate"], "power_grid": ["power_grid_satclamp"],
+       "market": ["market_depth", "market_trade_stock"], "hospital_queue": ["hospital_queue_mbenv"],
+       "supply_chain": ["supply_chain_order0"], "wildlife": ["wildlife_rtail"]}
+
 
 # ------------------------------------------------------------------ recipes
 class LayerRecipe:
@@ -214,8 +249,56 @@ class LayerRecipe:
         return lambda run: rt.forecast(model, run["actions"], run["initial"])
 
 
+class ChainRecipe:
+    """Root model + an ordered chain of structure layers (rung st2), each fitted on the fold's training rows on top of
+    the chain so far. root: a fixed model dict (uploaded l2v0, or a frozen best-public model for deployment exports),
+    an L1Recipe or an L2Recipe (refitted per fold exactly as the best-known recipe). Predictions: the root forecast,
+    then the deployed runtime's structure() over the fitted layers (parity by construction)."""
+
+    def __init__(self, system, root, root_version, kinds, name):
+        self.system, self.root, self.kinds, self.name = system, root, list(kinds), name
+        self.rt = RUNTIME[root_version][1]
+
+    def fit(self, sd, train):
+        if isinstance(self.root, dict):
+            model = self.root
+
+            def base(run):
+                return self.rt.forecast(model, run["actions"], run["initial"])
+        else:
+            base = self.root.fit(sd, train)
+        layers = []
+        for kind in self.kinds:
+            def so_far(run, done=list(layers)):
+                return self.rt.structure({"structure": done}, run["actions"], run["initial"], base(run))
+            layers.append(CHAIN_FIT[kind](sd, train, so_far))
+        self.layers = layers
+        return lambda run: self.rt.structure({"structure": layers}, run["actions"], run["initial"], base(run))
+
+
+def _root_model(model):
+    """The root (pre-structure) model inside a released structure model."""
+    root = {k: v for k, v in model.items() if k not in ("structure", "base_version", "root_version")}
+    root["version"] = model.get("root_version", model.get("base_version"))
+    return root
+
+
+def _root_recipe(model, root_version):
+    if root_version == "l2v0":
+        return _root_model(model)
+    if root_version.startswith("l1"):
+        from l1 import L1Recipe      # lazy: l1 imports recipes
+        return L1Recipe(model["config"])
+    if root_version == "l2v1":
+        return L2Recipe(spec_from_model(_root_model(model)), "l2v1-root")
+    raise ValueError(f"no root recipe for {root_version!r}")
+
+
 def best_recipe(system, model, name):
-    """Recipe behind a released st1 model (used by recipes.best_known_recipe once st1 is best-known)."""
+    """Recipe behind a released structure model (used by recipes.best_known_recipe once it is best-known)."""
+    if isinstance(model.get("structure"), list):                     # st2: root + ordered layers
+        rv = model["root_version"]
+        return ChainRecipe(system, _root_recipe(model, rv), rv, [s["kind"] for s in model["structure"]], name)
     base = {k: v for k, v in model.items() if k not in ("structure", "base_version")}
     base["version"] = model["base_version"]
     if model["base_version"].startswith("l1"):
@@ -278,15 +361,73 @@ def run_system(system):
     return system, metrics
 
 
+def run_chain(system, version=VERSION2):
+    """Round 3: the best-public model (root + any st1 layer) plus the Round 3 layer, gated and released as `version`."""
+    from l1 import ALT_SEEDS, L1Recipe      # lazy: l1 imports recipes
+    meta = load()[system]
+    census = json.loads((ROOT / "static" / "census_summary.json").read_text())
+    sd = system_data(system, meta, census)
+    reg = json.loads((ROOT / "models" / "best_known.json").read_text())[system]
+    best = json.loads((ROOT / "models" / "release" / "best_public" / system / "model.json").read_text())
+    kinds = ST2[system]
+    if "structure" in best:                                         # st1 incumbent: keep its root and layer(s)
+        prior = best["structure"] if isinstance(best["structure"], list) else [best["structure"]]
+        assert [s["kind"] for s in prior] == kinds[:len(prior)], (system, prior, kinds)
+        root_version = best.get("root_version", best["base_version"])
+    else:
+        prior, root_version = [], reg["best_version"]
+    root_model = _root_model(best) if "structure" in best else best
+    inc = best_known_recipe(system)
+    if root_version == "l2v0":
+        root = root_model
+    elif root_version.startswith("l1") or root_version == "l2v1":
+        root = inc                                                  # shares the incumbent's per-fold base fits
+    else:
+        raise ValueError(f"{system}: no chain root for {root_version!r}")
+    cand = ChainRecipe(system, root, root_version, kinds, f"{system}:{version}")
+    alt = (ChainRecipe(system, L1Recipe(root_model["config"], seeds=ALT_SEEDS), root_version, kinds,
+                       f"{system}:{version}:alt") if root_version.startswith("l1") else None)
+    rec = gate.judge(sd, cand, inc, cand_alt=alt)
+    obs_c, cat_c = hol_detail(sd, cand)
+    obs_i, cat_i = hol_detail(sd, inc)
+    dep = ChainRecipe(system, json.loads(json.dumps(root_model)), root_version, kinds, f"{system}:{version}:deploy")
+    dep.fit(sd, [(r, None) for r in sd["runs"]])                    # layers on all runs, over the frozen best-public root
+    if prior:
+        assert json.loads(json.dumps(dep.layers[:len(prior)])) == prior, f"{system}: refitted st1 layer != best-public"
+    final = {**root_model, "version": version, "root_version": root_version, "base_version": reg["best_version"],
+             "structure": json.loads(json.dumps(dep.layers))}
+    d = ROOT / "models" / system / version
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "model.json").write_text(json.dumps(final))
+    shutil.copy(ROOT / "runtime" / RUNTIME[root_version][0], d / "predict.py")
+    metrics = {"base": f"best_public {reg['best_version']} ({reg['best_zip']})", "incumbent": inc.name, "chain": kinds,
+               "screen": rec, "hol_by_observable": {"candidate": obs_c, "incumbent": obs_i},
+               "hol_by_category": {"candidate": cat_c, "incumbent": cat_i}, "layers": final["structure"]}
+    (d / "metrics.json").write_text(json.dumps(metrics, indent=1))
+    rd = ROOT / "models" / "release" / version / system
+    if rd.exists():
+        ledger.guard_release_dir(rd)
+        shutil.rmtree(rd)
+    shutil.copytree(d, rd, ignore=shutil.ignore_patterns("metrics.json"))
+    return system, metrics
+
+
+def _run(job):
+    system, version = job
+    return run_system(system) if version == VERSION else run_chain(system, version)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--systems", default=",".join(SYSTEMS_ST))
+    ap.add_argument("--version", default=VERSION2, choices=[VERSION, VERSION2])
+    ap.add_argument("--systems")
     ap.add_argument("--procs", type=int, default=3)
     args = ap.parse_args()
-    systems = [s for s in args.systems.split(",") if s]
+    default = SYSTEMS_ST if args.version == VERSION else tuple(ST2)
+    systems = [s for s in (args.systems or ",".join(default)).split(",") if s]
     with Pool(min(args.procs, len(systems))) as pool:
-        results = dict(pool.map(run_system, systems))
-    path = ROOT / "models" / f"{VERSION}_summary.json"
+        results = dict(pool.map(_run, [(s, args.version) for s in systems]))
+    path = ROOT / "models" / f"{args.version}_summary.json"
     summary = json.loads(path.read_text()) if path.exists() else {}
     summary.update(results)
     path.write_text(json.dumps(summary, indent=1))
