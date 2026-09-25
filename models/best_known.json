@@ -41,15 +41,15 @@
   ]
  },
  "market": {
-  "best_score": 0.6289,
-  "best_version": "st1",
+  "best_score": 0.6796,
+  "best_version": "st2",
   "best_arch": "corridor",
-  "best_zip": "PUBLIC_0925_0118_54675f08.zip",
-  "best_receipt": null,
-  "best_folder_sha": "b4a2b69fcd9eaaa5f45a1ef28481080d1aefa8d5722d81d6dde81cd295d4a2ae",
-  "latest_score": 0.6289,
-  "latest_version": "st1",
-  "latest_zip": "PUBLIC_0925_0118_54675f08.zip",
+  "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "best_receipt": "1099",
+  "best_folder_sha": "0f60bbd1a83f092d526f53b2a94d1e4028d19b6752bd7248192df266c8222f2a",
+  "latest_score": 0.6796,
+  "latest_version": "st2",
+  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -78,19 +78,26 @@
     "score": 0.6289,
     "zip": "PUBLIC_0925_0118_54675f08.zip",
     "receipt": null
+   },
+   {
+    "version": "st2",
+    "arch": "corridor",
+    "score": 0.6796,
+    "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+    "receipt": "1099"
    }
   ]
  },
  "traffic": {
-  "best_score": 0.6149,
-  "best_version": "l2v0",
+  "best_score": 0.6875,
+  "best_version": "st2",
   "best_arch": "corridor",
-  "best_zip": "PUBLIC_0924_1020_a350f4cf.zip",
-  "best_receipt": null,
-  "best_folder_sha": "ef768e5eb754e2bf521b2752fd9ff5fac5b3da62698eb7acda80be59b5581ee3",
-  "latest_score": 0.6149,
-  "latest_version": "l2v0",
-  "latest_zip": "PUBLIC_0924_1020_a350f4cf.zip",
+  "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "best_receipt": "1102",
+  "best_folder_sha": "4311e83b510a794c579920e28bde23e081406730814e23b56b08df7e00b248db",
+  "latest_score": 0.6875,
+  "latest_version": "st2",
+  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -105,19 +112,26 @@
     "score": 0.6149,
     "zip": "PUBLIC_0924_1020_a350f4cf.zip",
     "receipt": null
+   },
+   {
+    "version": "st2",
+    "arch": "corridor",
+    "score": 0.6875,
+    "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+    "receipt": "1102"
    }
   ]
  },
  "power_grid": {
-  "best_score": 0.7415,
-  "best_version": "l1v0",
+  "best_score": 0.7553,
+  "best_version": "st2",
   "best_arch": "corridor",
-  "best_zip": "PUBLIC_0924_1202_8d626785.zip",
-  "best_receipt": "908",
-  "best_folder_sha": "782ada1fd46f6e0d5c66e08a78a5dc3ff8bdb7546756347ed018c1d483b27f05",
-  "latest_score": 0.7415,
-  "latest_version": "l1v0",
-  "latest_zip": "PUBLIC_0924_1202_8d626785.zip",
+  "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "best_receipt": "1100",
+  "best_folder_sha": "547ea058585f066ff378bf2339846ba6e041c162a9ae303e026e3ff7f566002b",
+  "latest_score": 0.7553,
+  "latest_version": "st2",
+  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -146,19 +160,26 @@
     "score": 0.7415,
     "zip": "PUBLIC_0924_1202_8d626785.zip",
     "receipt": "908"
+   },
+   {
+    "version": "st2",
+    "arch": "corridor",
+    "score": 0.7553,
+    "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+    "receipt": "1100"
    }
   ]
  },
  "supply_chain": {
-  "best_score": 0.7224,
-  "best_version": "l2v0",
+  "best_score": 0.7402,
+  "best_version": "st2",
   "best_arch": "corridor",
-  "best_zip": "PUBLIC_0924_1020_a350f4cf.zip",
-  "best_receipt": null,
-  "best_folder_sha": "390b7247b8b0df3214f92fc6da3da3321b90cff3855ea026af1609c3bb1aa73f",
-  "latest_score": 0.6801,
-  "latest_version": "l2v1",
-  "latest_zip": "PUBLIC_0924_1046_eb95244c.zip",
+  "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "best_receipt": "1101",
+  "best_folder_sha": "ee9b4315353b05ac67a36107ea55fe02c7491a246f19e7db9d8cc2bb59885015",
+  "latest_score": 0.7402,
+  "latest_version": "st2",
+  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -180,19 +201,26 @@
     "score": 0.6801,
     "zip": "PUBLIC_0924_1046_eb95244c.zip",
     "receipt": "511"
+   },
+   {
+    "version": "st2",
+    "arch": "corridor",
+    "score": 0.7402,
+    "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+    "receipt": "1101"
    }
   ]
  },
  "wildlife": {
-  "best_score": 0.5834,
-  "best_version": "l2v0",
+  "best_score": 0.5978,
+  "best_version": "st2",
   "best_arch": "corridor",
-  "best_zip": "PUBLIC_0924_1020_a350f4cf.zip",
-  "best_receipt": null,
-  "best_folder_sha": "658424f0ca696a72fdac50ead67e2b34daa29183e7d11546d1061ce238c95eae",
-  "latest_score": 0.5815,
-  "latest_version": "l2v1",
-  "latest_zip": "PUBLIC_0924_1046_eb95244c.zip",
+  "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "best_receipt": "1103",
+  "best_folder_sha": "43abac3d2df776ac35ea89a84b445542254c1e411aa5961e02d61fd3d9e95f43",
+  "latest_score": 0.5978,
+  "latest_version": "st2",
+  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -214,6 +242,13 @@
     "score": 0.5815,
     "zip": "PUBLIC_0924_1046_eb95244c.zip",
     "receipt": "512"
+   },
+   {
+    "version": "st2",
+    "arch": "corridor",
+    "score": 0.5978,
+    "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+    "receipt": "1103"
    }
   ]
  },
@@ -341,15 +376,15 @@
   ]
  },
  "hospital_queue": {
-  "best_score": 0.6418,
-  "best_version": "l2v1",
+  "best_score": 0.6669,
+  "best_version": "st2",
   "best_arch": "per_control",
-  "best_zip": "PUBLIC_0924_1046_eb95244c.zip",
-  "best_receipt": "506",
-  "best_folder_sha": "8ffdd259a6a3188a55c773154843d22ec388ef637cb5d43ff6c576d45fb1e094",
-  "latest_score": 0.6418,
-  "latest_version": "l2v1",
-  "latest_zip": "PUBLIC_0924_1046_eb95244c.zip",
+  "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "best_receipt": "1098",
+  "best_folder_sha": "585abcc3b470cd927188249f1201ac61d3cec20e8151cd11f5035d97265e019a",
+  "latest_score": 0.6669,
+  "latest_version": "st2",
+  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -371,6 +406,13 @@
     "score": 0.6418,
     "zip": "PUBLIC_0924_1046_eb95244c.zip",
     "receipt": "506"
+   },
+   {
+    "version": "st2",
+    "arch": "per_control",
+    "score": 0.6669,
+    "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+    "receipt": "1098"
    }
   ]
  }
