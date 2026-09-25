@@ -1,0 +1,115 @@
+{
+ "base": "best_public st1 (PUBLIC_0925_0118_54675f08.zip)",
+ "incumbent": "ad_auction:best:st1",
+ "chain": [
+  "auction_capkill",
+  "ad_auction_reach"
+ ],
+ "screen": {
+  "gain_hol": 0.0270579488151237,
+  "gain_hol_unweighted": 0.027077138321744874,
+  "gain_extrap": 0.02287832026605559,
+  "p_within_run": 1.0,
+  "gain_fc": 0.02902603930508929,
+  "hol_inc": 0.8374146618297015,
+  "gain_hol_alt_seeds": 0.022034604761496893,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "win_rate": 0.9093480614976235,
+   "spend": 0.9243877764357986,
+   "conversions": 0.7596819940010535
+  },
+  "incumbent": {
+   "win_rate": 0.9093480614976235,
+   "spend": 0.8432139299904275,
+   "conversions": 0.7596819940010535
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.8636669365915824,
+   "recovery": 0.9291624301791716,
+   "composition": 0.8005884651637215
+  },
+  "incumbent": {
+   "sustained": 0.8227101313671932,
+   "recovery": 0.9062767382262076,
+   "composition": 0.783257115895704
+  }
+ },
+ "layers": [
+  {
+   "kind": "auction_capkill",
+   "bounds": {
+    "bid": [
+     0.0,
+     5.0
+    ],
+    "budget_cap": [
+     0.0,
+     100.0
+    ]
+   },
+   "ref": {
+    "bid": 1.5,
+    "budget_cap": 20.0
+   }
+  },
+  {
+   "kind": "ad_auction_reach",
+   "bounds": {
+    "bid": [
+     0.0,
+     5.0
+    ],
+    "budget_cap": [
+     0.0,
+     100.0
+    ],
+    "targeting_breadth": [
+     0.1,
+     1.0
+    ]
+   },
+   "ref": {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   "edges": [
+    0.0,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+   ],
+   "par": {
+    "c": 429.18898337345337,
+    "g": 1.1426248654399414,
+    "beta": 1.5144049816902407,
+    "kappa": 0.11813956208616423,
+    "tau": 69.64623535572947
+   },
+   "fit_cost": 7.586557017566001,
+   "n_rows": 1730
+  }
+ ]
+}

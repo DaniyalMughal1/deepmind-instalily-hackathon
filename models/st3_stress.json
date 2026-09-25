@@ -1,0 +1,30 @@
+{
+  "epidemic": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "daily_cases": 0.0,
+      "hospital_load": 0.0
+    },
+    "projected_40_s": 0.47
+  },
+  "ad_auction": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "win_rate": 0.0,
+      "spend": 0.0,
+      "conversions": 0.0
+    },
+    "projected_40_s": 2.51
+  },
+  "social_contagion": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "adopters_a": 0.0,
+      "adopters_b": 0.0
+    },
+    "projected_40_s": 1.31
+  }
+}
