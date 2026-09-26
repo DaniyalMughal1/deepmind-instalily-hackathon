@@ -1,0 +1,17 @@
+{
+  "market": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "price": 0.0,
+      "volume": 0.0,
+      "depth": 0.0
+    },
+    "sigma_source": {
+      "price": "score_sigma",
+      "volume": "score_sigma",
+      "depth": "score_sigma"
+    },
+    "projected_40_s": 0.19
+  }
+}
