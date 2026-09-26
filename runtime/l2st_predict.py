@@ -1,4 +1,4 @@
-"""L2 v0 forecaster + structure add-on layers (rungs st1-st4). Base: the l2v0 runtime deployed in best_public, unchanged.
+"""L2 v0 forecaster + structure add-on layers (rungs st1-st5). Base: the l2v0 runtime deployed in best_public, unchanged.
 L2 forecaster (open-loop filter bank + ridge readout). Self-contained: numpy + scipy only.
 
 Rung L2 of the approved ladder. v0 is fitted on the r->p->r pilot only, where every control moves
@@ -1688,3 +1688,144 @@ def _make_wildlife_restart():
 
 
 _LAYERS['wildlife_restart'] = _make_wildlife_restart()
+
+
+# ---- power_grid_tcl: apply-side code of src/layers/power_grid_tcl.py, verbatim ----
+def _make_power_grid_tcl():
+    import math
+
+    import warnings
+
+    import numpy as np
+
+    KIND = "power_grid_tcl"
+
+    OBS = ("load",)
+
+    BASE = "best_public_chain"
+
+    SYSTEM = "power_grid"
+
+    N_LOADS = 400
+
+    GOLD = 0.6180339887498949
+
+    P_REF = 0.8                                  # reference price of the reset population (kit brief)
+
+    NAMES = ("B", "P", "A", "Em", "beta", "tau_med", "sig_tau", "ko", "rho")
+
+    LO = (50.0, 40.0, 1.05, 1.05, 0.1, 3.0, 0.0, 0.05, 0.3)
+
+    HI = (80.0, 200.0, 8.0, 12.0, 6.0, 120.0, 1.2, 1.0, 0.98)
+
+    DE_SEED, DE_POPSIZE, DE_MAXITER = 0, 15, 600
+
+    MIN_ROWS = 50
+
+    PRICE, LOAD = "price_signal", "load"
+
+    def _num(v, default):
+        try:
+            x = float(v)
+        except (TypeError, ValueError):
+            return default
+        return x if math.isfinite(x) else default
+
+    def _price(st, actions):
+        lo, hi = st["bounds"]
+        ref = st["ref"]
+        out = np.empty(len(actions), dtype=float)
+        for i, a in enumerate(actions):
+            v = a.get(PRICE, ref) if isinstance(a, dict) else ref
+            out[i] = min(max(_num(v, ref), lo), hi)
+        return out
+
+    def _ppf(q):
+        """Standard normal quantile (Acklam's rational approximation, |err| < 1.2e-9); numpy only."""
+        a = (-3.969683028665376e+01, 2.209460984245205e+02, -2.759285104469687e+02, 1.383577518672690e+02,
+             -3.066479806614716e+01, 2.506628277459239e+00)
+        b = (-5.447609879822406e+01, 1.615858368580409e+02, -1.556989798598866e+02, 6.680131188771972e+01,
+             -1.328068155288572e+01)
+        c = (-7.784894002430293e-03, -3.223964580411365e-01, -2.400758277161838e+00, -2.549732539343734e+00,
+             4.374664141464968e+00, 2.938163982698783e+00)
+        d = (7.784695709041462e-03, 3.224671290700398e-01, 2.445134137142996e+00, 3.754408661907416e+00)
+        q = np.asarray(q, float)
+        out = np.empty_like(q)
+        lo, hi = q < 0.02425, q > 1 - 0.02425
+        mid = ~(lo | hi)
+        r = q[mid] - 0.5
+        s = r * r
+        out[mid] = ((((((a[0] * s + a[1]) * s + a[2]) * s + a[3]) * s + a[4]) * s + a[5]) * r /
+                    (((((b[0] * s + b[1]) * s + b[2]) * s + b[3]) * s + b[4]) * s + 1))
+        for m, sign, qq in ((lo, 1.0, q[lo]), (hi, -1.0, 1 - q[hi])):
+            t = np.sqrt(-2 * np.log(qq))
+            out[m] = sign * ((((((c[0] * t + c[1]) * t + c[2]) * t + c[3]) * t + c[4]) * t + c[5]) /
+                             ((((d[0] * t + d[1]) * t + d[2]) * t + d[3]) * t + 1))
+        return out
+
+    def _population(A, E, tau_med, sig_tau, n):
+        """Reset population for parameter arrays of shape (S,): tau, x, on of shape (S, n)."""
+        z = _ppf((np.arange(n) + 0.5) / n)[None, :]
+        tau = tau_med[:, None] * np.exp(sig_tau[:, None] * z)
+        t_off = tau * np.log((A + 1.0) / (A - 1.0))[:, None]           # warm from -1 to +1 towards A (s = 0)
+        t_on = tau * np.log((1.0 - E) / (-1.0 - E))[:, None]            # cool from +1 to -1 towards E = -Em
+        ph = ((np.arange(n) * GOLD) % 1.0)[None, :] * (t_off + t_on)
+        off = ph < t_off
+        Ac, Ec = A[:, None], E[:, None]
+        x = np.where(off, Ac + (-1.0 - Ac) * np.exp(-ph / tau), Ec + (1.0 - Ec) * np.exp(-(ph - t_off) / tau))
+        return tau, x, ~off
+
+    def simulate(th, price, L0, n_loads=N_LOADS):
+        """Single parameter set th (9,), price sequence (clipped), L0 float or None. Returns (T,). Same element-wise
+        arithmetic as simulate_batch (bit-identical), written 1-D for speed."""
+        B, P, A, Em, beta, tau_med, sig_tau, ko, rho = (float(v) for v in th)
+        E = -Em
+        tau, x, on = (v[0] for v in _population(np.array([A]), np.array([E]), np.array([tau_med]), np.array([sig_tau]),
+                                                  n_loads))
+        a = np.exp(-1.0 / tau)
+        c1, c2 = (1.0 - a) * A, (1.0 - a) * (A - E)
+        zero = np.zeros(n_loads)
+        Lref = B + P * (np.count_nonzero(on) / n_loads)
+        F = Lref
+        D = (min(max(float(L0), B), B + P) - Lref) if L0 is not None else 0.0
+        T = len(price)
+        out = np.empty(T)
+        for t in range(T):
+            s = beta * (float(price[t]) - P_REF)
+            x = x * a + c1 - np.where(on, c2, zero)
+            on = np.where(on, x > s - 1.0, x >= s + 1.0)
+            F += ko * (B + P * (np.count_nonzero(on) / n_loads) - F)
+            D *= rho
+            out[t] = F + D
+        return out
+
+    def _valid(th):
+        th = np.asarray(th, float)
+        return bool(th.shape == (9,) and np.all(np.isfinite(th)) and np.all(th >= np.array(LO) - 1e-12)
+                    and np.all(th <= np.array(HI) + 1e-12))
+
+    def _L0(initial):
+        v = initial.get(LOAD) if isinstance(initial, dict) else None
+        x = _num(v, float("nan"))
+        return x if math.isfinite(x) else None
+
+    def apply(st, actions, initial, out):
+        """Copy of out with load replaced by the TCL population path. Never raises; incumbent output on any failure."""
+        new = dict(out)
+        try:
+            if not isinstance(st, dict) or not st.get("active") or not _valid(st.get("theta")):
+                return new
+            actions = list(actions) if actions is not None else []
+            n = len(actions)
+            if n == 0:
+                return new
+            path = simulate(st["theta"], _price(st, actions), _L0(initial), int(st.get("n_loads", N_LOADS)))
+            if len(path) == n and np.all(np.isfinite(path)):
+                new[LOAD] = np.maximum(path, 0.0)
+        except Exception:
+            return dict(out)
+        return new
+    return apply
+
+
+_LAYERS['power_grid_tcl'] = _make_power_grid_tcl()

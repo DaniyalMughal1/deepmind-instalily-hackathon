@@ -1,4 +1,8 @@
-"""Structure add-ons (plan §6, rungs st1-st4): mechanism layers on top of the best-public model, gated by src/gate.py.
+"""Structure add-ons (plan §6, rungs st1-st5): mechanism layers on top of the best-public model, gated by src/gate.py.
+
+Round 6 (st5, ST5 below): at the user's direction, a Friday slot-harvest audit of already-built zero-credit candidates
+(no new mechanism search). power_grid thermostatic-load (TCL) population (Round 4 scout, pre-declared, gated then
+against the same st2 incumbent) replaces load only; frequency and renewable_share stay the best-public output.
 
 Round 5 (st4, ST4 below): at the user's direction, a zero-credit search on the four lowest best-public systems
 (wildlife, hospital_queue, market, traffic) plus a strict independent-correction scout for social_contagion. Each layer
@@ -22,12 +26,13 @@ verified Shadow builds); the runtimes embed their apply-side code verbatim. Same
 
 Round 2 (st1):
 
-  <pinned py3.12> src/structure.py                     # default --version st4 -> models/<sys>/st4/,
-                                                       #   models/release/st4/<sys>/, models/st4_summary.json
+  <pinned py3.12> src/structure.py                     # default --version st5 -> models/<sys>/st5/,
+                                                       #   models/release/st5/<sys>/, models/st5_summary.json
   .venv/bin/python src/structure.py --version st1 --systems reservoir     # Round 2 (st1; needs a pre-st1 best-public)
   .venv/bin/python src/structure.py --version st2                         # Round 3 (st2) layer chains, see ST2
   <pinned py3.12> src/structure.py --version st3                          # Round 4 (st3) layer chains, see ST3
   <pinned py3.12> src/structure.py --version st4                          # Round 5 (st4) layer chains, see ST4
+  <pinned py3.12> src/structure.py --version st5                          # Round 6 (st5) layer chains, see ST5
 Selection (2026-09-25, at most 3 systems): Shadow structure review over all 10 systems (system-scientist memos,
 adversarial searches, tournaments), each record adversarially verified, then a 3-judge panel; all three judges chose
 reservoir, market and ad_auction. The layers (runtime/l2st_predict.py, runtime/l1st_predict.py):
@@ -60,7 +65,8 @@ import ledger  # noqa: E402
 from kitmeta import ROOT, load  # noqa: E402
 from recipes import L2Recipe, best_known_recipe, envelope, spec_from_model, step_scores, system_data  # noqa: E402
 from layers import (ad_auction_reach, epidemic_seirs, hospital_queue_mbenv, hospital_queue_rdrain,  # noqa: E402
-                    market_trade_stock, power_grid_satclamp, social_contagion_compartments, supply_chain_order0,
+                    market_trade_stock, power_grid_satclamp, power_grid_tcl, social_contagion_compartments,
+                    supply_chain_order0,
                     traffic_demand_flow, traffic_empty_gate, wildlife_restart, wildlife_rtail)
 
 VERSION = "st1"
@@ -68,6 +74,7 @@ SYSTEMS_ST = ("reservoir", "market", "ad_auction")
 VERSION2 = "st2"
 VERSION3 = "st3"
 VERSION4 = "st4"
+VERSION5 = "st5"
 
 
 def _runtime(name):
@@ -245,6 +252,7 @@ CHAIN_FIT = {
     "traffic_demand_flow": lambda sd, train, bp: traffic_demand_flow.fit(sd, train),
     "hospital_queue_rdrain": lambda sd, train, bp: hospital_queue_rdrain.fit(sd, train),
     "wildlife_restart": lambda sd, train, bp: wildlife_restart.fit(sd, train),
+    "power_grid_tcl": lambda sd, train, bp: power_grid_tcl.fit(sd, train),
 }
 # Round 3 selection (2026-09-25; Shadow builders + adversarial verifiers + 3-judge panel): chain per system,
 # starting with any st1 layer the best-public model already carries.
@@ -258,7 +266,9 @@ ST3 = {"epidemic": ["epidemic_seirs"], "social_contagion": ["social_contagion_co
 ST4 = {"traffic": ["traffic_empty_gate", "traffic_demand_flow"],
        "hospital_queue": ["hospital_queue_mbenv", "hospital_queue_rdrain"],
        "wildlife": ["wildlife_rtail", "wildlife_restart"]}
-CHAINS = {VERSION2: ST2, VERSION3: ST3, VERSION4: ST4}
+# Round 6 (Friday slot-harvest, 2026-09-25): already-built candidates re-checked against the current best-public.
+ST5 = {"power_grid": ["power_grid_satclamp", "power_grid_tcl"]}
+CHAINS = {VERSION2: ST2, VERSION3: ST3, VERSION4: ST4, VERSION5: ST5}
 
 
 # ------------------------------------------------------------------ recipes
@@ -395,7 +405,7 @@ def run_system(system):
 
 
 def run_chain(system, version=VERSION2):
-    """Rounds 3-5: the best-public model (root + any earlier layers) plus the round's new layer, gated and released as
+    """Rounds 3-6: the best-public model (root + any earlier layers) plus the round's new layer, gated and released as
     `version`."""
     from l1 import ALT_SEEDS, L1Recipe      # lazy: l1 imports recipes
     meta = load()[system]
@@ -454,7 +464,7 @@ def _run(job):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", default=VERSION4, choices=[VERSION, VERSION2, VERSION3, VERSION4])
+    ap.add_argument("--version", default=VERSION5, choices=[VERSION, VERSION2, VERSION3, VERSION4, VERSION5])
     ap.add_argument("--systems")
     ap.add_argument("--procs", type=int, default=3)
     args = ap.parse_args()
