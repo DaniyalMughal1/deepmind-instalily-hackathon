@@ -1,4 +1,4 @@
-"""L2 v0 forecaster + structure add-on layers (rungs st1-st5). Base: the l2v0 runtime deployed in best_public, unchanged.
+"""L2 v0 forecaster + structure add-on layers (rungs st1-st6). Base: the l2v0 runtime deployed in best_public, unchanged.
 L2 forecaster (open-loop filter bank + ridge readout). Self-contained: numpy + scipy only.
 
 Rung L2 of the approved ladder. v0 is fitted on the r->p->r pilot only, where every control moves
@@ -1829,3 +1829,103 @@ def _make_power_grid_tcl():
 
 
 _LAYERS['power_grid_tcl'] = _make_power_grid_tcl()
+
+
+# ---- market_price_desat: apply-side code of src/layers/market_price_desat.py, verbatim ----
+def _make_market_price_desat():
+    import math
+
+    import numpy as np
+
+    KIND = "market_price_desat"
+
+    OBS = ("price",)
+
+    BASE = "best_public_chain"
+
+    CONTROLS = ("interest_rate", "transaction_tax")
+
+    IR_P, TAX_P = 0.1, 0.05          # pulse levels (corridor normalisers)
+
+    TAU = 100.0                       # correction time constant (pre-declared: the incumbent readout's own tau-100 filter)
+
+    GRID_N = 101                      # lam grid for the incumbent's static curve
+
+    HOLD_N = 4000                     # synthetic hold length for P_inc
+
+    HOLD_LAST = 300                   # P_inc = mean over the last 300 steps of the hold
+
+    HOLD_U_MAX = 0.2                  # qualifying interior hold: |u| <= 0.2
+
+    HOLD_LAM = (0.1, 0.9)             #                           0.1 <= lam <= 0.9
+
+    HOLD_MIN = 100                    #                           >= 100 constant steps inside the training rows
+
+    S_MAX_MULT = 3.0                  # s searched on [s_lin, 3 s_lin]
+
+    S_STEP = 1e-3                     # grid step for s (deterministic)
+
+    def _num(v, default):
+        try:
+            x = float(v)
+        except (TypeError, ValueError):
+            return default
+        return x if math.isfinite(x) else default
+
+    def _control(st, actions, c):
+        lo, hi = st["bounds"][c]
+        ref = st["ref"][c]
+        out = np.empty(len(actions))
+        for i, a in enumerate(actions):
+            v = _num(a.get(c) if isinstance(a, dict) else None, ref)
+            out[i] = min(max(v, lo), hi)
+        return out
+
+    def _coords(st, actions):
+        a = _control(st, actions, "interest_rate") / st["ir_p"]
+        b = _control(st, actions, "transaction_tax") / st["tax_p"]
+        lam = np.clip(0.5 * (a + b), 0.0, 1.0)
+        u = a - b
+        w = np.clip(1.0 - np.abs(u), 0.0, 1.0)
+        return lam, u, w
+
+    def _ema(x, tau, x0=0.0):
+        out, d = np.empty(len(x)), float(x0)
+        k = 1.0 / tau
+        for i, v in enumerate(x):
+            d += (v - d) * k
+            out[i] = d
+        return out
+
+    def correction(st, actions):
+        lam, u, w = _coords(st, actions)
+        if st.get("weight", "fade") == "none":
+            w = np.ones(len(lam))
+        elif st.get("weight") == "gate02":
+            w = (np.abs(u) <= 0.2).astype(float)
+        g = w * np.interp(lam, np.asarray(st["grid"], float), np.asarray(st["G"], float))
+        return _ema(g, float(st["tau"]))
+
+    def apply(st, actions, initial, out):
+        """Copy of `out` with only 'price' replaced. Never raises; on any failure the incumbent price is kept."""
+        new = dict(out) if isinstance(out, dict) else {}
+        try:
+            n = len(actions)
+            price = new.get("price")
+            if n == 0 or price is None:
+                return new
+            p = np.asarray(price, dtype=float)
+            if p.shape != (n,) or not np.all(np.isfinite(p)):
+                return new
+            acts = [a if isinstance(a, dict) else {} for a in actions]
+            d = correction(st, acts)
+            q = np.clip(p + d, st["lo"], st["hi"])
+            if len(q) == n and np.all(np.isfinite(q)):
+                new["price"] = q
+        except Exception:
+            pass
+        return new
+    return apply
+
+
+_LAYERS['market_price_desat'] = _make_market_price_desat()

@@ -1,4 +1,10 @@
-"""Structure add-ons (plan §6, rungs st1-st5): mechanism layers on top of the best-public model, gated by src/gate.py.
+"""Structure add-ons (plan §6, rungs st1-st6): mechanism layers on top of the best-public model, gated by src/gate.py.
+
+Round 6 Saturday (st6, ST6 below): after the Wave-1 long-run extensions (data/reserve/), eight Shadow lanes each
+pre-registered one change per system before any gate score (Shadow structure/r6/sat/, tag r6sat-protocol-2026-09-26),
+then an independent verifier re-ran every gate-passer. Only market qualified: market_price_desat, Round 5 lane A's
+kinked on-corridor price-level law, with the Wave-1 lambda-0.25 hold added to its deployment slope fit
+(src/reserve_data.py; gate folds never see Wave-1 rows). It replaces price only; volume and depth stay st2.
 
 Round 6 (st5, ST5 below): at the user's direction, a Friday slot-harvest audit of already-built zero-credit candidates
 (no new mechanism search). power_grid thermostatic-load (TCL) population (Round 4 scout, pre-declared, gated then
@@ -26,13 +32,14 @@ verified Shadow builds); the runtimes embed their apply-side code verbatim. Same
 
 Round 2 (st1):
 
-  <pinned py3.12> src/structure.py                     # default --version st5 -> models/<sys>/st5/,
-                                                       #   models/release/st5/<sys>/, models/st5_summary.json
+  <pinned py3.12> src/structure.py                     # default --version st6 -> models/<sys>/st6/,
+                                                       #   models/release/st6/<sys>/, models/st6_summary.json
   .venv/bin/python src/structure.py --version st1 --systems reservoir     # Round 2 (st1; needs a pre-st1 best-public)
   .venv/bin/python src/structure.py --version st2                         # Round 3 (st2) layer chains, see ST2
   <pinned py3.12> src/structure.py --version st3                          # Round 4 (st3) layer chains, see ST3
   <pinned py3.12> src/structure.py --version st4                          # Round 5 (st4) layer chains, see ST4
   <pinned py3.12> src/structure.py --version st5                          # Round 6 (st5) layer chains, see ST5
+  <pinned py3.12> src/structure.py --version st6                          # Round 6 Saturday (st6), see ST6
 Selection (2026-09-25, at most 3 systems): Shadow structure review over all 10 systems (system-scientist memos,
 adversarial searches, tournaments), each record adversarially verified, then a 3-judge panel; all three judges chose
 reservoir, market and ad_auction. The layers (runtime/l2st_predict.py, runtime/l1st_predict.py):
@@ -65,9 +72,10 @@ import ledger  # noqa: E402
 from kitmeta import ROOT, load  # noqa: E402
 from recipes import L2Recipe, best_known_recipe, envelope, spec_from_model, step_scores, system_data  # noqa: E402
 from layers import (ad_auction_reach, epidemic_seirs, hospital_queue_mbenv, hospital_queue_rdrain,  # noqa: E402
-                    market_trade_stock, power_grid_satclamp, power_grid_tcl, social_contagion_compartments,
-                    supply_chain_order0,
+                    market_price_desat, market_trade_stock, power_grid_satclamp, power_grid_tcl,
+                    social_contagion_compartments, supply_chain_order0,
                     traffic_demand_flow, traffic_empty_gate, wildlife_restart, wildlife_rtail)
+import reserve_data  # noqa: E402
 
 VERSION = "st1"
 SYSTEMS_ST = ("reservoir", "market", "ad_auction")
@@ -75,6 +83,7 @@ VERSION2 = "st2"
 VERSION3 = "st3"
 VERSION4 = "st4"
 VERSION5 = "st5"
+VERSION6 = "st6"
 
 
 def _runtime(name):
@@ -253,6 +262,7 @@ CHAIN_FIT = {
     "hospital_queue_rdrain": lambda sd, train, bp: hospital_queue_rdrain.fit(sd, train),
     "wildlife_restart": lambda sd, train, bp: wildlife_restart.fit(sd, train),
     "power_grid_tcl": lambda sd, train, bp: power_grid_tcl.fit(sd, train),
+    "market_price_desat": lambda sd, train, bp: market_price_desat.fit(sd, train, base_pred=bp),
 }
 # Round 3 selection (2026-09-25; Shadow builders + adversarial verifiers + 3-judge panel): chain per system,
 # starting with any st1 layer the best-public model already carries.
@@ -268,7 +278,15 @@ ST4 = {"traffic": ["traffic_empty_gate", "traffic_demand_flow"],
        "wildlife": ["wildlife_rtail", "wildlife_restart"]}
 # Round 6 (Friday slot-harvest, 2026-09-25): already-built candidates re-checked against the current best-public.
 ST5 = {"power_grid": ["power_grid_satclamp", "power_grid_tcl"]}
-CHAINS = {VERSION2: ST2, VERSION3: ST3, VERSION4: ST4, VERSION5: ST5}
+# Round 6 (Saturday 2026-09-26, after the Wave-1 long-run extensions): at most one change per system on the current
+# best-public chain, pre-registered in Shadow before any gate score. ST6_REPLACES: a Round-6 kind that takes the
+# place of a best-public layer at the same chain position (a refit, or a successor law). ST6_W1: Round-6 kinds whose
+# DEPLOYMENT fit adds E103L's Wave-1 extension rows (src/reserve_data.py), as fit(sd, w1_train, base_pred, train) with
+# train = the data/runs deployment rows; gate folds never see W1 rows.
+ST6 = {"market": ["market_depth", "market_trade_stock", "market_price_desat"]}
+ST6_REPLACES = {}
+ST6_W1 = {"market_price_desat": lambda sd, w1, bp, train: market_price_desat.fit(sd, w1, base_pred=bp)}
+CHAINS = {VERSION2: ST2, VERSION3: ST3, VERSION4: ST4, VERSION5: ST5, VERSION6: ST6}
 
 
 # ------------------------------------------------------------------ recipes
@@ -302,7 +320,8 @@ class ChainRecipe:
         self.system, self.root, self.kinds, self.name = system, root, list(kinds), name
         self.rt = RUNTIME[root_version][1]
 
-    def fit(self, sd, train):
+    def fit(self, sd, train, w1_train=None):
+        """w1_train (deployment only): the training set with E103L's Wave-1 extension, used by the ST6_W1 kinds."""
         if isinstance(self.root, dict):
             model = self.root
 
@@ -314,7 +333,10 @@ class ChainRecipe:
         for kind in self.kinds:
             def so_far(run, done=list(layers)):
                 return self.rt.structure({"structure": done}, run["actions"], run["initial"], base(run))
-            layers.append(CHAIN_FIT[kind](sd, train, so_far))
+            if w1_train is not None and kind in ST6_W1:
+                layers.append(ST6_W1[kind](sd, w1_train, so_far, train))
+            else:
+                layers.append(CHAIN_FIT[kind](sd, train, so_far))
         self.layers = layers
         return lambda run: self.rt.structure({"structure": layers}, run["actions"], run["initial"], base(run))
 
@@ -416,7 +438,11 @@ def run_chain(system, version=VERSION2):
     kinds = CHAINS[version][system]
     if "structure" in best:                                         # structured incumbent: keep its root and layer(s)
         prior = best["structure"] if isinstance(best["structure"], list) else [best["structure"]]
-        assert [s["kind"] for s in prior] == kinds[:len(prior)], (system, prior, kinds)
+        if version == VERSION6:                                     # prior layers keep their order; a Round-6 kind
+            eff = [ST6_REPLACES.get(k, k) for k in kinds]            # may be appended, inserted or replace one
+            assert [k for k in eff if k in {s["kind"] for s in prior}] == [s["kind"] for s in prior], (system, prior, kinds)
+        else:
+            assert [s["kind"] for s in prior] == kinds[:len(prior)], (system, prior, kinds)
         root_version = best.get("root_version", best["base_version"])
     else:
         prior, root_version = [], reg["best_version"]
@@ -436,11 +462,22 @@ def run_chain(system, version=VERSION2):
     obs_c, cat_c = hol_detail(sd, cand)
     obs_i, cat_i = hol_detail(sd, inc)
     dep = ChainRecipe(system, json.loads(json.dumps(root_model)), root_version, kinds, f"{system}:{version}:deploy")
-    dep.fit(sd, [(r, None) for r in sd["runs"]])                    # layers on all runs, over the frozen best-public root
-    if prior:
+    w1 = reserve_data.deploy_train(sd) if version == VERSION6 and any(k in ST6_W1 for k in kinds) else None
+    dep.fit(sd, [(r, None) for r in sd["runs"]], w1_train=w1)      # layers on all runs, over the frozen best-public root
+    if prior and version == VERSION6:                               # every kept best-public layer refits byte-identically
+        frozen = {s["kind"]: s for s in prior}
+        kept = [(k, lay) for k, lay in zip(kinds, json.loads(json.dumps(dep.layers))) if k in frozen]
+        assert len(kept) == len(prior) - sum(k in ST6_REPLACES for k in kinds), (system, kinds)
+        assert all(lay == frozen[k] for k, lay in kept), f"{system}: refitted best-public layer != best-public"
+    elif prior:
         assert json.loads(json.dumps(dep.layers[:len(prior)])) == prior, f"{system}: refitted st1 layer != best-public"
     final = {**root_model, "version": version, "root_version": root_version, "base_version": reg["best_version"],
              "structure": json.loads(json.dumps(dep.layers))}
+    if w1 is not None:                                              # record the deployment data scope in the block
+        t1 = 1150 + len(reserve_data.load_w1(system)["actions"])
+        for k, lay in zip(kinds, final["structure"]):
+            if k in ST6_W1:
+                lay["deploy_scope"] = f"data/runs short runs + E103L extended with W1 (t1151-{t1}); base frozen at best-public"
     d = ROOT / "models" / system / version
     d.mkdir(parents=True, exist_ok=True)
     (d / "model.json").write_text(json.dumps(final))
@@ -448,6 +485,9 @@ def run_chain(system, version=VERSION2):
     metrics = {"base": f"best_public {reg['best_version']} ({reg['best_zip']})", "incumbent": inc.name, "chain": kinds,
                "screen": rec, "hol_by_observable": {"candidate": obs_c, "incumbent": obs_i},
                "hol_by_category": {"candidate": cat_c, "incumbent": cat_i}, "layers": final["structure"]}
+    if version == VERSION6:
+        metrics["w1_deploy_fit"] = [k for k in kinds if k in ST6_W1]
+        metrics["replaces"] = {k: ST6_REPLACES[k] for k in kinds if k in ST6_REPLACES}
     (d / "metrics.json").write_text(json.dumps(metrics, indent=1))
     rd = ROOT / "models" / "release" / version / system
     if rd.exists():
@@ -464,7 +504,7 @@ def _run(job):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", default=VERSION5, choices=[VERSION, VERSION2, VERSION3, VERSION4, VERSION5])
+    ap.add_argument("--version", default=VERSION6, choices=[VERSION, VERSION2, VERSION3, VERSION4, VERSION5, VERSION6])
     ap.add_argument("--systems")
     ap.add_argument("--procs", type=int, default=3)
     args = ap.parse_args()

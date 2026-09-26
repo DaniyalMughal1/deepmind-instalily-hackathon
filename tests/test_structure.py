@@ -1,4 +1,4 @@
-"""Structure add-on (st1-st5) checks on the released folders: the base outputs are those of the model the layer was
+"""Structure add-on (st1-st6) checks on the released folders: the base outputs are those of the model the layer was
 built on, byte for byte; the layer's identities hold on any schedule; predict() stays on the primary tier for awkward
 inputs."""
 import importlib.util
@@ -34,6 +34,7 @@ CASES = {
     ("st4", "hospital_queue"): ("st2", ("queue",)),
     ("st4", "wildlife"): ("st2", ("prey_north", "prey_south")),
     ("st5", "power_grid"): ("st2", ("load",)),
+    ("st6", "market"): ("st2", ("price",)),
 }
 MAY_NOT_BIND = {("st1", "ad_auction"), ("st2", "power_grid"), ("st2", "wildlife")}   # layers that act only in some regimes
 STRUCT_KEYS = ("structure", "version", "base_version", "root_version")
@@ -124,7 +125,7 @@ def test_chain_runtime_layers_match_the_layer_modules():
     import importlib as il
     rts = [module(ROOT / "runtime" / f, f"rt_{f[:-3]}") for f in ("l2st_predict.py", "l1st_predict.py", "l2v1st_predict.py")]
     for (version, system), (_, layer_obs) in CASES.items():
-        if version not in ("st2", "st3", "st4", "st5"):
+        if version not in ("st2", "st3", "st4", "st5", "st6"):
             continue
         d = ROOT / "models" / "release" / version / system
         if not (d / "model.json").exists():
