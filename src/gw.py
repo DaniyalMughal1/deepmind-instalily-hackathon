@@ -7,7 +7,12 @@ Guarantees
   * Write-ahead log per run: 'sent' is fsynced before the POST, 'ok' after the response.
   * Per-system lock (one live run per system) and a long-run guard: resets are refused
     while a long run is open on that system unless allow_long_reset=True.
-  * Budget reconciliation: server remaining must equal 2000 - logged charged steps.
+  * Budget reconciliation: server remaining must equal 2000 - logged charged steps (data/runs + data/reserve).
+  * Long-run extension (reserve, 2026-09-26): `extend` continues a GUARDED long run from its last logged step with a
+    sealed design (no reset). Extension steps are logged in their own segment file under data/reserve/<system>/,
+    never appended to the original run log; step keys continue the run's t numbering, so they never collide.
+    data/reserve/ is a separate data version: the v1 loaders (l2v1.load_runs, recipes) read data/runs/ only, so
+    every deployed layer refits exactly as before. A design may be sent in parts (the 1-step probe, then the rest).
 
 Credentials come from the environment (GROUNDTRUTH_GATEWAY_URL, GROUNDTRUTH_KEY) or from
 ~/.groundtruth.env, either as KEY=VALUE lines or as the portal's JSON download
@@ -17,6 +22,7 @@ CLI
   python src/gw.py status                     # budgets, logged steps, open long runs
   python src/gw.py fetch-static               # brief() + documents() for all 10 -> static/<sys>/
   python src/gw.py resume <system> <run_id>   # finish a crashed run from its WAL
+  python src/gw.py extend <design.json> [--steps N]   # continue a guarded long run with a sealed design (N: probe)
 """
 import hashlib
 import json
@@ -102,6 +108,12 @@ def action_hash(action):
 
 def step_key(run_id, t, action):
     return str(uuid.uuid5(NAMESPACE, f"{run_id}/{t}/{action_hash(action)}"))
+
+
+def actions_sha256(actions):
+    """Content hash of a schedule (canonical floats, sorted keys); a sealed design records it."""
+    canon = [{k: float(v) for k, v in sorted(a.items())} for a in actions]
+    return hashlib.sha256(json.dumps(canon, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
 def append_jsonl(path, record):
@@ -234,12 +246,12 @@ class Gateway:
             if not (lo <= float(v) <= hi):
                 raise ValueError(f"{system}: {c}={v} outside [{lo}, {hi}]")
 
-    def _wal(self, system, run_id):
-        return DATA / "runs" / system / f"{run_id}.jsonl"
+    def _wal(self, system, run_id, store="runs"):
+        return DATA / store / system / f"{run_id}.jsonl"
 
-    def _step(self, system, run_id, t, action):
+    def _step(self, system, run_id, t, action, wal=None):
         key = step_key(run_id, t, action)
-        wal = self._wal(system, run_id)
+        wal = wal or self._wal(system, run_id)
         append_jsonl(wal, {"kind": "sent", "t": t, "key": key, "action": action, "ts": now()})
         t0 = time.monotonic()
         res = self._request("POST", "/step", {"run_id": run_id, "intervention": action}, idem_key=key)
@@ -248,8 +260,9 @@ class Gateway:
         return res["observation"]
 
     def run(self, system, actions, exp_id, purpose, long=False, reroll_target=None, reroll_tol=1.0,
-            max_cumulative=None, reroll_max_tries=60):
-        """Execute a whole schedule from a fresh reset. Returns (run_id, initial, observations)."""
+            max_cumulative=None, reroll_max_tries=60, store="runs"):
+        """Execute a whole schedule from a fresh reset. Returns (run_id, initial, observations).
+        store="reserve" logs the run under data/reserve/ (the reserve data version; see the module docstring)."""
         for a in actions:
             self._check_action(system, a)
         with self.lock(system):
@@ -262,29 +275,33 @@ class Gateway:
             self.reconcile(system, remaining)
             res = self.reroll(system, f"{exp_id}:{purpose}", reroll_target, max_tries=reroll_max_tries, tol=reroll_tol)
             run_id, initial = res["run_id"], res["observation"]
-            append_jsonl(self._wal(system, run_id), {
+            wal = self._wal(system, run_id, store)
+            append_jsonl(wal, {
                 "kind": "header", "system": system, "run_id": run_id, "exp_id": exp_id, "purpose": purpose,
                 "long": long, "initial": initial, "reroll": res.get("reroll"), "n_steps": len(actions),
                 "actions": actions, "ts": now()})
             if long:
                 self._longrun_marker(system).write_text(json.dumps({"run_id": run_id, "exp_id": exp_id, "since": now()}))
-            observations = self._continue(system, run_id, actions, start_t=1)
+            observations = self._continue(system, run_id, actions, start_t=1, wal=wal)
             if long:
                 self._longrun_marker(system).unlink(missing_ok=True)
             self.reconcile(system)
         return run_id, initial, observations
 
-    def _continue(self, system, run_id, actions, start_t):
+    def _continue(self, system, run_id, actions, start_t, wal=None):
         out = []
         for t in range(start_t, len(actions) + 1):
-            out.append(self._step(system, run_id, t, actions[t - 1]))
+            out.append(self._step(system, run_id, t, actions[t - 1], wal=wal))
             if t % 100 == 0:
                 print(f"  {system} {run_id[:8]} t={t}/{len(actions)}", flush=True)
         return out
 
     def resume(self, system, run_id):
         """Finish a crashed run: resend any 'sent' step without 'ok' (same key, no double charge), then continue."""
-        log = read_jsonl(self._wal(system, run_id))
+        wal = self._wal(system, run_id)
+        if not wal.exists():
+            wal = self._wal(system, run_id, "reserve")
+        log = read_jsonl(wal)
         header = next(r for r in log if r["kind"] == "header")
         done = {r["t"] for r in log if r["kind"] == "ok"}
         with self.lock(system):
@@ -293,24 +310,109 @@ class Gateway:
             for r in pending:
                 if r["t"] != last_ok + 1:
                     raise SystemExit(f"WAL gap at t={r['t']} (last ok {last_ok}); inspect manually")
-            self._continue(system, run_id, header["actions"], start_t=last_ok + 1)
+            self._continue(system, run_id, header["actions"], start_t=last_ok + 1, wal=wal)
             if header.get("long"):
                 self._longrun_marker(system).unlink(missing_ok=True)
             self.reconcile(system)
 
+    # ------------------------------------------------- long-run extension (reserve)
+    def extend(self, design, max_steps=None):
+        """Continue the GUARDED long run design["parent_run_id"] with a sealed design, without any reset.
+
+        design: {system, design_id, parent_run_id, start_t, actions, actions_sha256, ...}. The run must be the one the
+        long-run guard protects, the schedule must match its sealed hash, and start_t must be the run's next step.
+        Steps are logged in data/reserve/<system>/<run_id>.<design_id>.jsonl with the run's global t, so the keys
+        continue the run's key space. max_steps: send at most this many NEW steps now (the 1-step probe); calling
+        again continues where it stopped (a lost response is resent with the same key: no double charge). If the
+        server says the run is closed or superseded, the refusal is logged, nothing is charged, and SystemExit is
+        raised. The guard stays in place afterwards (the run may be extended again)."""
+        system, run_id, actions = design["system"], design["parent_run_id"], design["actions"]
+        if actions_sha256(actions) != design.get("actions_sha256"):
+            raise SystemExit("REFUSED: design actions do not match their sealed actions_sha256")
+        guard = self.open_long_run(system)
+        if not guard or guard.get("run_id") != run_id:
+            raise SystemExit(f"REFUSED: {run_id} is not the guarded long run on {system}")
+        for a in actions:
+            self._check_action(system, a)
+        start_t, design_id = int(design["start_t"]), str(design["design_id"])
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+", design_id):
+            raise SystemExit(f"REFUSED: bad design_id {design_id!r}")
+        parent = read_jsonl(self._wal(system, run_id))
+        if not parent:
+            raise SystemExit(f"REFUSED: no log for run {run_id} on {system}")
+        wal = DATA / "reserve" / system / f"{run_id}.{design_id}.jsonl"
+        last_t = max((r["t"] for r in parent if r["kind"] == "ok"), default=0)
+        for seg in (DATA / "reserve" / system).glob(f"{run_id}.*.jsonl"):
+            if seg != wal:
+                last_t = max([last_t] + [r["t"] for r in read_jsonl(seg) if r["kind"] == "ok"])
+        log = read_jsonl(wal)
+        if log:
+            header = next(r for r in log if r["kind"] == "header")
+            if header["actions_sha256"] != design["actions_sha256"] or header["start_t"] != start_t:
+                raise SystemExit(f"REFUSED: segment {wal.name} belongs to a different design")
+            if any(r["kind"] == "refused" for r in log):
+                raise SystemExit(f"REFUSED: {system} run {run_id} already refused an extension step")
+        elif start_t != last_t + 1:
+            raise SystemExit(f"REFUSED: design starts at t={start_t} but run {run_id} is at t={last_t}")
+        done = {r["t"] for r in log if r["kind"] == "ok"}
+        last_ok = max(done, default=start_t - 1)
+        for r in log:
+            if r["kind"] == "sent" and r["t"] not in done and r["t"] != last_ok + 1:
+                raise SystemExit(f"WAL gap at t={r['t']} (last ok {last_ok}); inspect {wal} manually")
+        in_flight = int(any(r["kind"] == "sent" and r["t"] == last_ok + 1 for r in log))   # resent with its own key
+        end_t = start_t + len(actions) - 1
+        n_new = end_t - last_ok if max_steps is None else min(int(max_steps), end_t - last_ok)
+        if n_new <= 0:
+            return []
+        out = []
+        with self.lock(system):
+            remaining = self.budget(system)
+            if n_new - in_flight > remaining:
+                raise SystemExit(f"REFUSED: {system} needs {n_new} steps, {remaining} remain")
+            self.reconcile(system, remaining, pending=in_flight)
+            if not log:
+                append_jsonl(wal, {
+                    "kind": "header", "segment": "extension", "system": system, "run_id": run_id,
+                    "parent_exp_id": guard.get("exp_id"), "design_id": design_id,
+                    "actions_sha256": design["actions_sha256"], "start_t": start_t, "n_steps": len(actions),
+                    "actions": actions, "ts": now()})
+            for t in range(last_ok + 1, last_ok + 1 + n_new):
+                try:
+                    out.append(self._step(system, run_id, t, actions[t - start_t], wal=wal))
+                except GatewayError as exc:
+                    if exc.status in (404, 409, 410):
+                        append_jsonl(wal, {"kind": "refused", "t": t, "status": exc.status, "body": exc.body[:300],
+                                           "ts": now()})
+                        self.reconcile(system)
+                        raise SystemExit(f"EXTENSION REFUSED on {system} at t={t}: HTTP {exc.status} "
+                                         f"(run closed or superseded; reconciled, nothing charged)")
+                    raise
+            self.reconcile(system)
+        return out
+
+    def release_long_run(self, system, run_id):
+        """Deliberately lift the guard (e.g. before a fresh-reset reserve design). Only for the exact guarded run."""
+        guard = self.open_long_run(system)
+        if not guard or guard.get("run_id") != run_id:
+            raise SystemExit(f"REFUSED: {run_id} is not the guarded long run on {system}")
+        self._longrun_marker(system).unlink()
+
     # ------------------------------------------------------------- accounting
     def logged_charged_steps(self, system):
         keys = set()
-        for wal in (DATA / "runs" / system).glob("*.jsonl"):
+        for wal in list((DATA / "runs" / system).glob("*.jsonl")) + list((DATA / "reserve" / system).glob("*.jsonl")):
             for r in read_jsonl(wal):
                 if r["kind"] == "ok":
                     keys.add(r["key"])
         return len(keys)
 
-    def reconcile(self, system, remaining=None):
+    def reconcile(self, system, remaining=None, pending=0):
+        """Server spend must equal the logged charged steps. pending: steps logged as 'sent' with no 'ok' that are
+        about to be resent with the same key (a lost response may already have been charged); spend may exceed the
+        log by at most that many."""
         remaining = self.budget(system) if remaining is None else remaining
         logged = self.logged_charged_steps(system)
-        if BUDGET_TOTAL - remaining != logged:
+        if not 0 <= (BUDGET_TOTAL - remaining) - logged <= pending:
             raise SystemExit(f"RECONCILE FAIL {system}: server spent {BUDGET_TOTAL - remaining}, logged {logged}. Halt and inspect.")
         return remaining
 
@@ -335,6 +437,15 @@ def main():
                 print(f"{s}: brief + documents saved")
         elif cmd == "resume":
             gw.resume(sys.argv[2], sys.argv[3])
+        elif cmd == "extend":
+            design = json.loads(Path(sys.argv[2]).read_text())
+            steps = int(sys.argv[sys.argv.index("--steps") + 1]) if "--steps" in sys.argv else None
+            obs = gw.extend(design, max_steps=steps)
+            print(f"{design['system']}: {len(obs)} extension step(s) sent and logged; "
+                  f"remaining={gw.budget(design['system'])}")
+        elif cmd == "release-long-run":
+            gw.release_long_run(sys.argv[2], sys.argv[3])
+            print(f"{sys.argv[2]}: long-run guard lifted for {sys.argv[3]}")
         else:
             raise SystemExit(__doc__)
 
