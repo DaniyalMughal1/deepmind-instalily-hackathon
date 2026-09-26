@@ -1,0 +1,200 @@
+{
+ "systems": {
+  "epidemic": {
+   "design_id": "W1-epidemic",
+   "parent_run_id": "KnF2Hv-k7IQUk7WPSllwZSvwJveUmQGm",
+   "credits": 130,
+   "cap": 130,
+   "actions_sha256": "a522e344e565a297f170b26bad7d2c2e5e85e0260f4fd71e0f33362b8988ddc3",
+   "forecast_sha256": "b2fcd4430b5ee9b2002d443777d39e39171ef99a12e6dd3bdc7f975cadb34ff8",
+   "fallback_design_id": "W1-epidemic-FB",
+   "fallback_credits": 129,
+   "fallback_actions_sha256": "99861f4db8b355f2af6d735d50fcbe5da6e3dc876d470cb8de6b212fb7c02c24",
+   "shadow_evaluator": "reserve/wave1/epidemic/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "0460a55e22d22eca4faf38099cf64a13dfccc3694fe406d5ab0aaecad14498c3",
+    "forecast.json": "b2fcd4430b5ee9b2002d443777d39e39171ef99a12e6dd3bdc7f975cadb34ff8",
+    "README.md": "c09358da1e09f48883f90d6685cb64160eb85e7842bf7e1b287e09eb1cd214a4",
+    "fallback.json": "d9bc9a4f9d385a662304765c5408e2e46677796cc50c63488f70cf4e38817687"
+   }
+  },
+  "power_grid": {
+   "design_id": "W1-power_grid",
+   "parent_run_id": "DA8rDoCANIcav3JhTFMGanMrXxyE7HNr",
+   "credits": 175,
+   "cap": 175,
+   "actions_sha256": "8595624205fe6ce9f82af86a753147c844d21e7dc2ebea77ada23f8412c1a495",
+   "forecast_sha256": "2c49eee4b93e046a0306ce923cd07de8ddb49cedbfede9316835027b97e68528",
+   "fallback_design_id": "W1-power_grid-fallback",
+   "fallback_credits": 174,
+   "fallback_actions_sha256": "082cde9c448d4f92b07176b0910f9256353afd0314e7375da6989c8a642417c4",
+   "shadow_evaluator": "reserve/wave1/power_grid/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "ca7afa51692a31d8b899ec03dbfb91c46dc198f72de2bc25d179d0ce53f75ca9",
+    "forecast.json": "2c49eee4b93e046a0306ce923cd07de8ddb49cedbfede9316835027b97e68528",
+    "README.md": "65beae9b9ea5006693c9fdc6aaa1dab6f41aef4cc9d15a6d13ab0a89d2ce3634",
+    "fallback.json": "ee2fe8e73676b2cfb6e5d4257702556760ee06e73adcd6332f45f827ff2ad07d"
+   }
+  },
+  "social_contagion": {
+   "design_id": "W1-social_contagion",
+   "parent_run_id": "yPghUeZYuJgS2Aaipp-tXKj5aTh0tHiS",
+   "credits": 120,
+   "cap": 130,
+   "actions_sha256": "4df29e12748d18599382b190c283b4bf98ad6b9d748e09fbe2755b6262b67949",
+   "forecast_sha256": "f05176686113963ecf3170ba0999539d9a317408934e8d7239354ebfa49ef272",
+   "fallback_design_id": "W1-social_contagion-FB",
+   "fallback_credits": 85,
+   "fallback_actions_sha256": "e40bdbdb0db2be683952fc8cafa04e4b730b7901bf31b12d11ec3e7864059b50",
+   "shadow_evaluator": "reserve/wave1/social_contagion/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "a381867f211257fc377b4fc0dc73d480f7a686e123d2ad73e5d311146ca10d89",
+    "forecast.json": "f05176686113963ecf3170ba0999539d9a317408934e8d7239354ebfa49ef272",
+    "README.md": "c4a414139b986ed43a66ba328b9e05ac1840f7cec51667acb0babc3fa5d26ee5",
+    "fallback.json": "0d22e8ca5c4680e5ffddea0d06f5f5a42c073cb28903e9935cb1aac795732ee2"
+   }
+  },
+  "market": {
+   "design_id": "W1-market",
+   "parent_run_id": "egplHGfE15iAsTeOgDxQ6deuEa854OvP",
+   "credits": 130,
+   "cap": 174,
+   "actions_sha256": "0bc19f27c9380f1d09e5611134217de0d160c31a9e7598deb8dce2c4a4122ae9",
+   "forecast_sha256": "28ceec48942ecb1abcfb033b59b95e70f3868a11325e9027ee57cd8c60c2963b",
+   "fallback_design_id": "W1-market-FB",
+   "fallback_credits": 170,
+   "fallback_actions_sha256": "c3032cc92dea6f8218e8c84845a06144a3c7e4e3831579e445e62684ac70fb53",
+   "shadow_evaluator": "reserve/wave1/market/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "06186ec7860d8eda29d647e70b273febf07566fdd0d8d49d70528773042af8db",
+    "forecast.json": "28ceec48942ecb1abcfb033b59b95e70f3868a11325e9027ee57cd8c60c2963b",
+    "README.md": "a1ed2f5c5ef06b38b1da2aa05a32b24b1fdbf3919ed1fc3e96dc850f8d3afa50",
+    "fallback.json": "03972ff66fe8374ce0ab170c52a22091a25e0d2535e600c2e1c9b0acf083319b"
+   }
+  },
+  "reservoir": {
+   "design_id": "W1-reservoir",
+   "parent_run_id": "9AsXuHKf546Ms6dWmfriFJPCIE6f26ck",
+   "credits": 130,
+   "cap": 130,
+   "actions_sha256": "f9937b1d842ca196fc4011bbff8cc56a46c535294bade925c7e9abc24755f66f",
+   "forecast_sha256": "1095d38b0ed47ad4ddee6fec3e7474e718f413adc3e14cae9f3cb1c1979fc9c1",
+   "fallback_design_id": "W1-reservoir-FB",
+   "fallback_credits": 129,
+   "fallback_actions_sha256": "1e5d3dffb3fc53ce616b20e8d920e115dcbf393a25be7b9e8db2835e8fdb65e5",
+   "shadow_evaluator": "reserve/wave1/reservoir/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "f4ad51fec97adc3baf084775ae940b0df6046ab6f9e42380cf35a61e4df4d645",
+    "forecast.json": "1095d38b0ed47ad4ddee6fec3e7474e718f413adc3e14cae9f3cb1c1979fc9c1",
+    "README.md": "e8e3b9f74643aa94d66b55ca883f0bee1866ad55499cf891bb92a33b6860e7f9",
+    "fallback.json": "71ae7a8543f4bc3f3e7d11abe0f9e5294a1340d31af9f0a14a3b078eb68e6e6a"
+   }
+  },
+  "wildlife": {
+   "design_id": "W1-wildlife",
+   "parent_run_id": "jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF",
+   "credits": 130,
+   "cap": 130,
+   "actions_sha256": "7c0374f30d311e8a26f8a51ce589895d0d89f0c494070a635dfd174b5909fad3",
+   "forecast_sha256": "cbb793b36858fc3834fca7e9892cb4d040d2d3e461b94ccf2c03d97d012ea8b5",
+   "fallback_design_id": "W1-wildlife-FB",
+   "fallback_credits": 130,
+   "fallback_actions_sha256": "7c0374f30d311e8a26f8a51ce589895d0d89f0c494070a635dfd174b5909fad3",
+   "shadow_evaluator": "reserve/wave1/wildlife/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "7889c1a078b3e3d493fbdd3dad672ad7d4589a888ee40228cc6a03d8e96f8bf9",
+    "forecast.json": "cbb793b36858fc3834fca7e9892cb4d040d2d3e461b94ccf2c03d97d012ea8b5",
+    "README.md": "603e0fd60a81b4f301a82bd4f985d81a373285591d455f00439b95a37773a75d",
+    "fallback.json": "8dabb3e0b3169294bf36a047363e6ca3a2b899b8dfb565f5f0fc3d017f269a05"
+   }
+  },
+  "hospital_queue": {
+   "design_id": "W1-hospital_queue",
+   "parent_run_id": "EY7Rg8zAuWKuEVcS3g0KSG-97l3l9eVC",
+   "credits": 150,
+   "cap": 175,
+   "actions_sha256": "9710ef242efdab01d7b63d878766124a3bb505ae5f8917b71e677551fe3797df",
+   "forecast_sha256": "71b21147d0274a48147fc66539569179bc02d49e8fc486088f91b35e7ca1078e",
+   "fallback_design_id": "W1-hospital_queue-FB",
+   "fallback_credits": 165,
+   "fallback_actions_sha256": "e7badac7d9f685f15c87b300e2f903d8283ce4be7e6d69863bccc8b409ed3d17",
+   "shadow_evaluator": "reserve/wave1/hospital_queue/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "f6c77c5374684bab23f96a9d16fd9d712e7336b5dd3707c445021d9af1957191",
+    "forecast.json": "71b21147d0274a48147fc66539569179bc02d49e8fc486088f91b35e7ca1078e",
+    "README.md": "7b119db336affe932a1554841600d015b8221c55f0973acc5b1ef2e49ffd8efb",
+    "fallback.json": "8fb574b96408850073ab4be7a886ce4a33394e7c2f8d18bc8bad5eea577293f9"
+   }
+  },
+  "traffic": {
+   "design_id": "W1-traffic",
+   "parent_run_id": "hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC",
+   "credits": 170,
+   "cap": 175,
+   "actions_sha256": "edb7a6279beea84cc0cf013d655a7e4625677e0305cb9c025ca7d969db4dab8d",
+   "forecast_sha256": "05af58643771c9dd7053ed617dcffe55fbfefda69ea02534303c720aad88d33f",
+   "fallback_design_id": "W1-traffic-FB",
+   "fallback_credits": 170,
+   "fallback_actions_sha256": "edb7a6279beea84cc0cf013d655a7e4625677e0305cb9c025ca7d969db4dab8d",
+   "shadow_evaluator": "reserve/wave1/traffic/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "e2349f827c1101214f88838888aa835743737add846bdd18a9cf1f7663e090db",
+    "forecast.json": "05af58643771c9dd7053ed617dcffe55fbfefda69ea02534303c720aad88d33f",
+    "README.md": "39a59b667e8a501cf2a1b8cee3c1f864654ed3c3f7238b06a977fd83a61fbc4c",
+    "fallback.json": "f7ad974c306e3f2be2a236d8858c2e100b48e0cac6120aa8f54c2605088287a9"
+   }
+  },
+  "supply_chain": {
+   "design_id": "W1-supply_chain",
+   "parent_run_id": "arnKyHiK6Tgn-sVPLBtO6slYoXmaRVYc",
+   "credits": 165,
+   "cap": 175,
+   "actions_sha256": "c2e40b9fde6d659563c6acc60f6d0934c3dca660cc192b1ce19111bba997567e",
+   "forecast_sha256": "fe3a0662836080a671052e7d17c542fb2f52edb94a30cf87a5eac5a8228e92df",
+   "fallback_design_id": "W1-supply_chain-FB",
+   "fallback_credits": 165,
+   "fallback_actions_sha256": "30a3f47ae830b7e253b885afb6e74a192e2e1a6e1ea45e105bbae3fa417f1ad8",
+   "shadow_evaluator": "reserve/wave1/supply_chain/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "190cc09c3cf05c16e1a4d208b6016c4571735da22e7522b3ce8289aef718f9ba",
+    "forecast.json": "fe3a0662836080a671052e7d17c542fb2f52edb94a30cf87a5eac5a8228e92df",
+    "README.md": "85af6b395e15fa2157a1300da724e8c54d02ab98731de60726b004cf7d6c3560",
+    "fallback.json": "c1cba4cd9dddc4054bec949eb621afe5b661c3b02c825ed2582ad105438d83d2"
+   }
+  },
+  "ad_auction": {
+   "design_id": "W1-ad_auction",
+   "parent_run_id": "-6j6lXrAQeVHJgFdyTpJSz2KnIqepoOb",
+   "credits": 160,
+   "cap": 175,
+   "actions_sha256": "b1dc8e76b867316c33bb8e3f3b05bd454c56ef91e8ac6ee37f6a875342952236",
+   "forecast_sha256": "d22b9a78892a72c8186b7066eba1e344be7a163554182b6c4ed49e4ee61830c8",
+   "fallback_design_id": "W1-ad_auction-FB",
+   "fallback_credits": 90,
+   "fallback_actions_sha256": "3779198fa49220b30a18db02d4b76f5bdb1a5abff21b43ffa710736bf5b0ece8",
+   "shadow_evaluator": "reserve/wave1/ad_auction/evaluate_w1.py (sealed separately; see evaluators_tag)",
+   "files": {
+    "design.json": "67e67b831a05e44f9b4956360b119413a3a68673373dc3311a85d6ddf35ccd06",
+    "forecast.json": "d22b9a78892a72c8186b7066eba1e344be7a163554182b6c4ed49e4ee61830c8",
+    "README.md": "033a860a2bac5c5fa2708f907435632f378bdcba77cfc67634116b68c56aa60d",
+    "fallback.json": "d1dc6e5efc57c4c8431264105130550fcf0075658b932d338a22bc5313920062"
+   }
+  }
+ },
+ "shadow_commit": "5337c5d90d8ada68e3ef798b3b9f643a3adb0dbb",
+ "shadow_tag": "wave1-designs-sealed-2026-09-26",
+ "order": [
+  "epidemic",
+  "power_grid",
+  "social_contagion",
+  "market",
+  "reservoir",
+  "wildlife",
+  "hospital_queue",
+  "traffic",
+  "supply_chain",
+  "ad_auction"
+ ],
+ "evaluators_tag": null,
+ "total_credits": 1460
+}

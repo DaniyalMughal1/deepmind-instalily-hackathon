@@ -1,0 +1,1372 @@
+{
+ "design_id": "W1-traffic-FB",
+ "system": "traffic",
+ "actions": [
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  }
+ ],
+ "actions_sha256": "edb7a6279beea84cc0cf013d655a7e4625677e0305cb9c025ca7d969db4dab8d",
+ "credits": 170,
+ "reroll": null,
+ "reroll_note": "sealed: no reroll (FIXED_STATE); fallback actions = design actions",
+ "use_only_if": "Use ONLY if the 1-step probe (the first action of this design sent as t=1151 of run hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC without a reset) is refused.",
+ "source": "reserve/wave1/traffic/design.json fallback_fresh_reset (Shadow 5337c5d90d8ada68e3ef798b3b9f643a3adb0dbb, tag wave1-designs-sealed-2026-09-26)"
+}

@@ -1,0 +1,2255 @@
+{
+ "design_id": "W1-reservoir",
+ "system": "reservoir",
+ "parent_run_id": "9AsXuHKf546Ms6dWmfriFJPCIE6f26ck",
+ "parent_exp_id": "E103L",
+ "start_t": 1151,
+ "actions": [
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 12.0,
+   "irrigation_allocation": 8.0,
+   "withdrawal_depth": 1.0,
+   "aeration": 0.0
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  },
+  {
+   "release_rate": 7.0,
+   "irrigation_allocation": 4.0,
+   "withdrawal_depth": 0.5,
+   "aeration": 0.5
+  }
+ ],
+ "actions_sha256": "f9937b1d842ca196fc4011bbff8cc56a46c535294bade925c7e9abc24755f66f",
+ "credits": 130,
+ "cap": 130,
+ "question": "Below the lowest level ever operated (656), does the real reservoir follow the promoted st1 reservoir_sf balance (leak proportional to volume, linear outlet capacity, no dead pool), and is the late-horizon quality bias of st1 a release-driven or a level-driven slow state?",
+ "hypotheses": [
+  {
+   "id": "H1_st1_balance",
+   "statement": "The promoted st1 reservoir_sf layer extrapolates below level 656: leak = c*L (c = 0.0011755), bank-storage exchange k(L-G) (k 0.0146, tau_G 10.1), linear outlet capacity 15.228 + 0.00753 (L-800), no dead pool.",
+   "predicted_signature": "level (forecast.json best_public_st1): 712.6 at t1151, 557.2 at t1205 (end of p drain), 524.9 at t1280; outflow on p 14.60 -> 13.43, midpoint hold outflow 11.00 exactly. Metrics: D_leak -0.077 (noise SE 0.033) at Lbar 555; curv 0.000 (SE 0.015); C_ref 0.000; drain_longest_run_out_lt_12 = 0; hold_shortfall_below_576 = 0.00. evidence: models/release/best_public/reservoir/model.json; in-range anchor computed by forecast.py (hypothesis_paths.json anchor_E103L_interior_hold): the same D_leak metric on the recorded E103L interior hold, t126-404, gives -0.013/-0.098/-0.067/-0.106 vs st1's own path -0.088/-0.095/-0.089/-0.083."
+  },
+  {
+   "id": "H2_memo_bank_balance",
+   "statement": "Same proportional-leak law with the memo's bank-storage parameterisation (loss 0.948 + 0.1206 (L-800)/100, k 0.0046, tau_G 29.9, G0 = L0 - 142).",
+   "predicted_signature": "D_leak -0.143 at Lbar 551 (the slower bank return adds ~-0.07 to D_leak vs H1); drain end level 550; curv 0.000. evidence: lanes/sys_reservoir/level_openloop.json ('bank' theta), SYSTEM_RESEARCH_MEMO.md sections 4-5."
+  },
+  {
+   "id": "H3_constant_loss",
+   "statement": "Below the observed range the loss stops scaling with volume: a constant loss of about 1 per tick (memo section 7 item 2 rival).",
+   "predicted_signature": "D_leak +0.252 (loss_hat 0.879 at Lbar 534 vs H1 0.576); midpoint-hold level falls -0.72/tick instead of -0.41 (extension minimum 492 vs H1 525); capacity metrics as H1. evidence: lanes/sys_reservoir/SYSTEM_RESEARCH_MEMO.md sections 2.1 and 7."
+  },
+  {
+   "id": "H4_sqrt_head_capacity",
+   "statement": "Outlet capacity follows the recorded square-root head law cap0*sqrt(L/800) rather than the linear law.",
+   "predicted_signature": "curv -0.322 (C_ref -0.232 at L~700, C_low -0.553 at L~595); outflow over the last 10 p steps 13.13 vs H1 13.59; drain ends higher (572); D_leak -0.074. evidence: structure/reservoir/adv/v04_hypothetical_truths.py (H_sqrt); structure/r4/reservoir/scout reserve_experiment ('linear vs square-root law')."
+  },
+  {
+   "id": "H5_fouling_long_memory",
+   "statement": "Screen fouling builds over hundreds of ticks of low aeration and multiplies capacity: r4 scout all-run fit tauF 1000 (fouling_exposure.json refit: fmax 0.214, cap1 0.0098).",
+   "predicted_signature": "C_ref -0.731 (fouled offset after 202 ticks at aeration 0.38/0.09), curv -0.244, C_low -0.975; drain ends at 590; D_leak -0.072. The fouling_ident tauF1000 fit quoted by the r4 judge (fmax 0.286, cap1 0.0109; sensitivity S_ident_tauF1000) gives C_ref -1.029, curv -0.326: the same rule outcome. evidence: structure/r4/reservoir/scout/fouling_exposure.json (theta_all_run_tauF1000), fouling_ident.json, judge_input/reservoir_scout.json."
+  },
+  {
+   "id": "H6_fouling_short_memory",
+   "statement": "Screen fouling with the r4 scout all-run fit tauF 200 (fmax 0.119, cap1 0.0066).",
+   "predicted_signature": "C_ref -0.306 (on the -0.30 threshold: 'no fouling build' or wave-2, never a wrong build), curv +0.003, drain end 558; D_leak -0.081. evidence: structure/r4/reservoir/scout/fouling_exposure.json (theta_all_run_tauF200)."
+  },
+  {
+   "id": "H7_dead_pool",
+   "statement": "A dead pool / outlet floor exists between 576 (lowest level with exact delivery, E101B) and the drain's lowest level; dead pools at 650-700 (adv v04) are already refuted by E101A/B delivering the 10.0 request (step means 9.98-10.00) at L 577-635.",
+   "predicted_signature": "p-step outflow collapses toward inflow minus loss (< 12.0 for >= 3 consecutive p steps, where every recorded non-floor hypothesis keeps every p-step outflow >= 12.29) and/or midpoint delivery falls short of the 11.0 request by >= 0.30 on hold steps below 576 (all recorded non-floor hypotheses: 0.00). The quantitative recorded instance is H10 (r6 dead pool at 300). evidence: PLAN.md section 8 / systems/reservoir/notes.md ('with spill and dead pool')."
+  },
+  {
+   "id": "H8_r6_const_cap_below_662",
+   "statement": "Outlet capacity stops falling below the verified range: capacity = cap(662) = 14.19 for L < 662, st1 above (tonight's r6 check; second-largest score-scale disagreement in r04, 0.055 over all mimic categories and 0.092 on composition; in r05 it empties the reservoir at R = 20, equilibrium 0 vs st1 239).",
+   "predicted_signature": "curv +0.641, C_ref +0.000, D_leak -0.081, drain end 548.6, extension minimum 517.5, drain_longest_run_out_lt_12 = 0, hold_shortfall_below_576 = 0.00; fallback (L0 400-430): C_abs +2.011..+2.225, curv_fb +0.136..+0.138; last-10 p outflow 14.19 vs H1 13.59. curv is 44 noise SE above zero. evidence: structure/r6/checks/reservoir_drift/r04_exposure.py (LAWS) and r05_realcheck_and_design.log"
+  },
+  {
+   "id": "H9_r6_sqrt_head_below_662",
+   "statement": "Outlet capacity follows a square-root head law below 662, anchored to cap(662): 14.19 sqrt(L/662) (tonight's r6 check; r05 equilibrium at R = 20 is 386 vs st1 239).",
+   "predicted_signature": "curv -0.274, C_ref +0.000, D_leak -0.075, drain end 560.9, extension minimum 528.1, drain_longest_run_out_lt_12 = 0, hold_shortfall_below_576 = 0.00; fallback (L0 400-430): C_abs -1.038..-0.913, curv_fb +0.051..+0.075. evidence: structure/r6/checks/reservoir_drift/r04_exposure.py (LAWS) and r05_realcheck_and_design.log"
+  },
+  {
+   "id": "H10_r6_dead_pool_300",
+   "statement": "A dead pool at 300 below 662: capacity = 14.19 (L - 300)/362 for L < 662 (tonight's r6 check; r05 equilibrium at R = 20 is 571).",
+   "predicted_signature": "curv -1.967, C_ref +0.000, D_leak -0.050, drain end 584.7, extension minimum 559.6, drain_longest_run_out_lt_12 = 7, hold_shortfall_below_576 = 0.42; fallback (L0 400-430): C_abs -4.773..-4.337, curv_fb +1.283..+1.487; last-10 p outflow 11.75; fallback hold shortfall +1.143..+1.223. evidence: structure/r6/checks/reservoir_drift/r04_exposure.py (LAWS) and r05_realcheck_and_design.log"
+  },
+  {
+   "id": "H11_r6_leak_frozen_below_487",
+   "statement": "The leak stops scaling below the lowest real level 487: leak = c max(L, 487) (tonight's r6 check).",
+   "predicted_signature": "Identical to H1 on the extension (minimum level 525 > 487): D_leak -0.077, curv 0.000. Not resolvable by the extension; the fallback (L 340-415) predicts D_leak +0.083..+0.109 vs st1 -0.026..-0.022. evidence: structure/r6/checks/reservoir_drift/r04_exposure.py (LAWS) and r05_realcheck_and_design.log"
+  },
+  {
+   "id": "S12_fouling_ident_sensitivity",
+   "statement": "Sensitivity, not a complete recorded theta: the r4 fouling_ident all-run fits (tauF 100 / 400 / 1000: tauF, fmax, cap0, cap1) run with the bank/leak/spill terms of the complete tauF200 exposure theta. It shows that a flatter fitted capacity slope (tauF100, cap1 0.0042) also gives a positive curv, so a positive curv calls for a capacity refit over the flattening forms, not for one form.",
+   "predicted_signature": "extension: ident_tauF100 curv +0.225 C_ref -0.242 D_leak -0.084; ident_tauF400 curv -0.149 C_ref -0.549 D_leak -0.077; ident_tauF1000 curv -0.326 C_ref -1.029 D_leak -0.070. Fallback (L0 400-430): ident_tauF100 C_abs +1.914..+2.004 curv_fb -0.112..-0.108; ident_tauF400 C_abs +0.102..+0.117 curv_fb -0.062..-0.059; ident_tauF1000 C_abs -0.957..-0.883 curv_fb -0.029..-0.017. evidence: structure/r4/reservoir/scout/fouling_ident.json (all_runs), a05_fouling_ident.py, fouling_exposure.json."
+  },
+  {
+   "id": "HQ1_st1_quality",
+   "statement": "Late-horizon quality follows the deployed st1 quality (= l2v0 corridor filter bank, unchanged by the layer).",
+   "predicted_signature": "quality ~0.9293 flat over the hold (q_change over hold steps 16..75 +0.0002, SE 0.0022); note st1 is already +0.0178 too high on E103L t1101-1150. evidence: forecast.json; structure/r4/judge_input/reservoir_scout.json (quality +0.016 too high for t>=1085)."
+  },
+  {
+   "id": "HQ2_release_slow_state",
+   "statement": "Stored-layer quality is a slow state driven by release history: -0.0058 x EMA_300(release) plus instant depth/aeration effects (memo section 1.5).",
+   "predicted_signature": "quality ~0.9087 in the hold; q_change +0.0009 (not separable from a flat offset in 60 steps); st1 bias (obs - st1, j6-130) -0.0199 (SE 0.0004). evidence: lanes/sys_reservoir/mechanism_signatures.json coef, quality_tau_scan.json, quality_slow.json."
+  },
+  {
+   "id": "HQ3_level_deficit_driver",
+   "statement": "The quality slow state is driven by level deficit, EMA_1000((950 - L)/100) (memo rival driver, a08).",
+   "predicted_signature": "quality falls through the hold: q_change -0.0135 (mean 0.8955); st1 bias -0.0274. evidence: lanes/sys_reservoir/quality_slow.json (driver scan), a08_quality_slow.py."
+  }
+ ],
+ "decision_rule": [
+  {
+   "metric": "continuity of the 1-step probe (j = 1, t = 1151): level_obs(j=1) and inflow_obs(j=1) against the sealed st1 forecast (712.6, 11.131); st1 residual on E103L t1101-1150: level sd 4.45, max 9.3; inflow sd 0.056, max 0.16",
+   "threshold": "|level_obs(1) - 712.6| <= 20 and |inflow_obs(1) - 11.13| <= 0.50",
+   "consequence": "Continuation accepted: send j = 2..130 exactly as sealed; every rule below applies."
+  },
+  {
+   "metric": "continuity (as above)",
+   "threshold": "otherwise (e.g. a silently reset state reads level 400-600)",
+   "consequence": "Not a continuation: send no further extension steps, do not score the probe row against forecast.json, and run fallback_fresh_reset (129 credits, so probe + fallback <= cap 130)."
+  },
+  {
+   "metric": "D_leak = decision_metrics.leak(rows, n_drain=55, w0=0, c_st1=0.0011754940149504016)['D_leak'] on the observed extension rows j = 1..130 (t = 1150 + j): hold steps h = j - 55; A = mean level h 1..7, B = mean level h 69..75, net = sum over h 5..72 of (inflow - outflow), loss_hat = (A - B + net)/68 (one river-clock period), D_leak = loss_hat - c_st1 * mean level h 4..72 [decision_metrics.py sha256 c6c4950c967a66ce...]",
+   "threshold": "-0.21 <= D_leak <= -0.01",
+   "consequence": "Leak is proportional to volume down to ~550: keep st1 reservoir_sf leak/bank law, no build; st1's deficit equilibria (midpoint -> ~247 by t~3000) stand; record the late-drift stress flag as the known sigma=1 artifact (structure/r6/checks/reservoir_drift)."
+  },
+  {
+   "metric": "D_leak (as above)",
+   "threshold": "D_leak >= +0.08",
+   "consequence": "Loss does not scale down with volume below the observed range: Round 6 build reservoir_sf v2 with loss = a + c*L refit on all runs + the extension, gate S1/S2 with the extension as holdout; flag st1 level on deficit schedules for triage."
+  },
+  {
+   "metric": "D_leak (as above)",
+   "threshold": "D_leak <= -0.25",
+   "consequence": "Loss well below c*L at low level (larger bank-storage return, mechanism A): Round 6 refit bank terms (k, tau_G, G0) and leak with the extension, gate S1/S2; flag st1 level on deficit schedules."
+  },
+  {
+   "metric": "D_leak (as above)",
+   "threshold": "-0.25 < D_leak < -0.21 or -0.01 < D_leak < +0.08",
+   "consequence": "Ambiguous: no build; wave-2 design = the fallback low-reset schedule (L0 ~415) to measure the loss at L ~340-415, where H1 and H3 differ by 0.53 and H11 (leak frozen below 487) reads +0.083..+0.109."
+  },
+  {
+   "metric": "curv = decision_metrics.capacity(rows, prev_level=714.9620020981298 (E103L t1150 reading), n_drain=55, st=st1 structure, ref=(2,11))['curv'] on the observed extension rows j = 1..130 (t = 1150 + j): r_j = outflow_j - (15.228454445227692 + 0.0075284544760930595 (level_{j-1} - 800)) on p steps; curv = mean r over j 46..55 minus mean r over j 2..11 [decision_metrics.py sha256 c6c4950c967a66ce...]",
+   "threshold": "-0.08 <= curv <= +0.08",
+   "consequence": "Linear head law holds to ~560 in both directions: keep st1 capacity law, no build."
+  },
+  {
+   "metric": "curv (as above)",
+   "threshold": "curv >= +0.16",
+   "consequence": "Capacity falls more slowly than st1's linear law below 656 (recorded forms: r6 const-cap-below-662 +0.641 with C_ref +0.000; a flatter fitted slope, r4 fouling_ident tauF100 +0.225 with C_ref -0.242): Round 6 refit the reservoir_sf capacity law on all runs + the extension over the recorded forms INCLUDING the flattening / constant-below-662 form (r6 r04) and a free slope, gate S1/S2 with the extension as holdout; re-run the r6 r04 exposure and r05 equilibrium checks on the refit (const-cap empties the reservoir at R = 20); flag st1 level on capacity-bound deficit schedules for triage."
+  },
+  {
+   "metric": "curv (as above)",
+   "threshold": "+0.08 < curv < +0.16",
+   "consequence": "Ambiguous flattening: no build; wave-2 runs the fallback low-reset p probe (L0 400-430), where const-cap-below-662 reads C_abs +2.011..+2.225 with curv_fb +0.136..+0.138."
+  },
+  {
+   "metric": "curv (as above)",
+   "threshold": "curv <= -0.16",
+   "consequence": "Capacity falls faster than st1's linear law below 656: Round 6 refit the reservoir_sf capacity law on all runs + the extension (recorded forms: linear refit, v04 sqrt-head, r6 sqrt-head-below-662, r6 dead-pool-300, r6 const-cap-below-662, r4 fouling variants) and gate S1/S2 with the extension as holdout; re-run the r6 r04 exposure check on st1's capacity-bound equilibrium (~240)."
+  },
+  {
+   "metric": "curv (as above)",
+   "threshold": "-0.16 < curv < -0.08",
+   "consequence": "Ambiguous: no build; wave-2 p probe from a fresh low reset (clean screen) at L ~400."
+  },
+  {
+   "metric": "C_ref = decision_metrics.capacity(...)['C_ref'] (mean r_j over p steps j 2..11, level ~700) [decision_metrics.py sha256 c6c4950c967a66ce...]",
+   "threshold": "C_ref <= -0.45",
+   "consequence": "Fouled offset exceeds every E103 pulse (-0.04..-0.27 vs the st1 law) after 202 low-aeration ticks: a long-memory fouling state is now identifiable; Round 6 build the r4 scout fouling capacity variant cap x (1 - fmax EMA_tauF(1 - aeration)) fitted on all runs + extension, gate S1/S2."
+  },
+  {
+   "metric": "C_ref (as above)",
+   "threshold": "-0.30 <= C_ref <= +0.30",
+   "consequence": "No fouling build (offset within the E103 range)."
+  },
+  {
+   "metric": "C_ref (as above)",
+   "threshold": "-0.45 < C_ref < -0.30",
+   "consequence": "No build; wave-2 p probe after an aerated hold to read fouling removal."
+  },
+  {
+   "metric": "C_ref (as above)",
+   "threshold": "C_ref > +0.30",
+   "consequence": "Capacity at L ~700 above every E103 pulse (no recorded hypothesis predicts this): flag st1's in-range capacity law for triage; Round 6 refit cap0/cap1 on all runs + the extension, gate S1/S2."
+  },
+  {
+   "metric": "floor = decision_metrics.floor_signature(rows, n_drain=55): drain_longest_run_out_lt_12 (longest run of p steps j 1..55 with outflow < 12.0) and hold_shortfall_below_576 (mean of 11.0 - outflow over hold steps whose level reading < 576) [decision_metrics.py sha256 c6c4950c967a66ce...]",
+   "threshold": "drain_longest_run_out_lt_12 >= 3 or hold_shortfall_below_576 >= 0.30",
+   "consequence": "Dead pool / outlet floor above ~550: Round 6 build a floor into reservoir_sf (delivery limited to keep level >= the observed floor) and flag st1 level for triage on every deficit schedule (st1 sends them to ~240)."
+  },
+  {
+   "metric": "floor (as above)",
+   "threshold": "drain_longest_run_out_lt_12 <= 2 and hold_shortfall_below_576 < 0.30",
+   "consequence": "No dead pool above the extension minimum: keep st1 (no floor)."
+  },
+  {
+   "metric": "bias_st1 = decision_metrics.quality(rows, q_st1 = forecast.json best_public_st1 quality, sigma_q)['bias'] = mean over j 6..130 of (quality_obs - quality_st1); q_change = decision_metrics.quality_hold_slope(rows, 55, skip=15)['q_hold_change'] = OLS slope of observed quality over hold steps 16..75 (j 71..130) x 59; the first 15 hold steps are skipped so the mechanism-C re-aeration dip (5-15 ticks after aeration rises from 0.048 to 0.5) cannot bias it [decision_metrics.py sha256 c6c4950c967a66ce...]",
+   "threshold": "bias_st1 <= -0.010 and q_change >= -0.005",
+   "consequence": "Late-horizon quality bias confirmed and NOT level-driven. The attribution to release history rests on the memo section 1.5 forward split (EMA_300(release) MAE 0.0051 vs a time-only drift 0.0176 and level deficit >= 0.015), not on this block: HQ2's hold change cannot be told apart from a flat offset or a slow time drift in 60 steps. Round 6 build the release-driven quality stock (EMA_tau(release), tau 250-300, plus instant depth/aeration) on top of st1, fitted on all runs + extension, gate S1/S2 with the extension as holdout; the gate must also beat a time-only drift variant."
+  },
+  {
+   "metric": "bias_st1, q_change (as above)",
+   "threshold": "bias_st1 <= -0.010 and q_change <= -0.009",
+   "consequence": "Quality slow state is level-driven: Round 6 build the level-deficit quality variant instead and flag that st1's low-level extrapolation now feeds quality."
+  },
+  {
+   "metric": "bias_st1 (as above)",
+   "threshold": "|bias_st1| < 0.005",
+   "consequence": "Keep st1 quality (l2v0), no quality build."
+  },
+  {
+   "metric": "bias_st1, q_change (as above)",
+   "threshold": "any other combination",
+   "consequence": "No quality build; carry the quality driver question to wave-2."
+  }
+ ],
+ "holdout_triage": {
+  "metric": "S(model) = mean over extension steps j = 1..130 and over the reservoir_sf layer observables {level, inflow, outflow} of 1/(1 + |obs - pred|/sigma_o), pred = the sealed forecast.json rows; delta = S(best_public_st1) - S(prev_public_l2v0) [decision_metrics.holdout]",
+  "sigma": {
+   "inflow": 1.5794249380484187,
+   "level": 108.19335570455239,
+   "outflow": 4.323229280701091,
+   "quality": 0.013643745941428344
+  },
+  "sigma_source": "recipes.system_data('reservoir', META, CENSUS)['sigma'] via structure/boot.py sd_for (std over all 6 real runs)",
+  "promoted": {
+   "label": "best_public_st1",
+   "version": "st1 (l2v0 + reservoir_sf)",
+   "folder": "<shadow-lab>/models/release/best_public/reservoir",
+   "folder_sha256": "30b93c92526d1448bc11d6233f7110022639b1b83dc1c386b55c0a9efd09b5ba"
+  },
+  "previous_public_verified": {
+   "label": "prev_public_l2v0",
+   "version": "l2v0 (public 0.7223)",
+   "folder": "<shadow-lab>/models/release/l2v0/reservoir",
+   "folder_sha256": "decb1134dbb9147859339dd4bc7b2ba6b8695c3ea0f6700e51dc2b85d2a48799"
+  },
+  "flag_threshold": "flag reservoir_sf (st1) for triage if delta < -0.02",
+  "applies_only_if": "the continuity rule accepted the continuation",
+  "predicted_delta_under_recorded_hypotheses": {
+   "H_const_loss1": 0.2462,
+   "H_foul_tauF1000": 0.1734,
+   "H_foul_tauF200": 0.2568,
+   "H_prop_memo_bank": 0.267,
+   "H_prop_st1": 0.2795,
+   "H_r6_const_cap_below_662": 0.2657,
+   "H_r6_dead_pool_300": 0.2004,
+   "H_r6_leak_frozen_below_487": 0.2795,
+   "H_r6_sqrt_head_below_662": 0.2681,
+   "H_sqrt_head": 0.2263,
+   "S_ident_tauF100": 0.254,
+   "S_ident_tauF1000": 0.1696,
+   "S_ident_tauF400": 0.2225
+  },
+  "also_report": "per-observable scores and the 4-observable score incl. quality (st1 quality = l2v0 quality, so quality cannot move delta); the quality comparison is decided by the quality rules above."
+ },
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "1095d38b0ed47ad4ddee6fec3e7474e718f413adc3e14cae9f3cb1c1979fc9c1",
+ "fallback_fresh_reset": {
+  "use_only_if": "the gateway refuses to continue E103L at t = 1151 (the first extension step is the 1-step probe), or the probe fails the sealed continuity rule",
+  "start": "fresh reset",
+  "reroll": {
+   "target": {
+    "level": 415.0
+   },
+   "accept": {
+    "level": [
+     400.0,
+     430.0
+    ]
+   },
+   "max_tries": 300
+  },
+  "actions": [
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 12.0,
+    "irrigation_allocation": 8.0,
+    "withdrawal_depth": 1.0,
+    "aeration": 0.0
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   },
+   {
+    "release_rate": 7.0,
+    "irrigation_allocation": 4.0,
+    "withdrawal_depth": 0.5,
+    "aeration": 0.5
+   }
+  ],
+  "actions_sha256": "1e5d3dffb3fc53ce616b20e8d920e115dcbf393a25be7b9e8db2835e8fdb65e5",
+  "schedule": "p (12, 8, 1, 0) x 40, then corridor midpoint (7, 4, 0.5, 0.5) x 89",
+  "credits": 129,
+  "credits_note": "129 steps so that a refused-but-charged probe still keeps the total <= cap 130",
+  "question": "From a fresh reset rerolled to L0 ~415 (lowest decile of the reset range), does the reservoir follow st1's volume-proportional leak and linear outlet capacity at L ~340-415, a regime visited so far only during reset fills at r?",
+  "decision_rule": [
+   {
+    "metric": "D_leak = decision_metrics.leak(rows, n_drain=40, w0=14, c_st1)['D_leak'] (hold steps 15..89, window centres 18 and 86, reset steps 55..129) [decision_metrics.py sha256 c6c4950c967a66ce...]",
+    "threshold": "-0.15 <= D_leak <= +0.06 keep | D_leak >= +0.20 build | D_leak <= -0.25 bank refit | +0.06 < D_leak < +0.20 or -0.25 < D_leak < -0.15 ambiguous",
+    "consequence": "keep st1 leak law | Round 6 build reservoir_sf v2 loss = a + c*L (all runs + this run) and gate | Round 6 refit bank terms (k, tau_G, G0 offset) and leak with this run, gate | no leak build; wave-2 repeats a low midpoint hold (L < 480) for a second D_leak window (r6 leak-frozen-below-487 predicts +0.083..+0.109, st1 -0.026..-0.022, constant loss +0.494..+0.521)"
+   },
+   {
+    "metric": "C_abs = decision_metrics.capacity(rows, prev_level = reset initial level reading, n_drain=40, st1, ref=(6,15), low=(6,40))['C_low'] = mean capacity residual over p steps 6..40; curv_fb = the same call's ['curv'] = C_low - C_ref (p steps 6..15), the within-drain change of the residual [decision_metrics.py sha256 c6c4950c967a66ce...]",
+    "threshold": "-0.35 <= C_abs <= +0.60 keep | C_abs <= -0.45 capacity refit | -0.45 < C_abs < -0.35 ambiguous | C_abs > +0.60 and curv_fb >= +0.10 flattening | C_abs > +0.60 and curv_fb <= +0.02 clean-screen fouling | C_abs > +0.60 and +0.02 < curv_fb < +0.10 mixed",
+    "consequence": "keep st1 capacity | Round 6 refit the capacity law with this run over the recorded forms (linear refit, v04 sqrt-head, r6 sqrt-head-below-662, r6 dead-pool-300, r6 const-cap-below-662, r4 fouling variants), gate (v04 sqrt -1.283..-1.166, r6 sqrt -1.038..-0.913, r6 dead pool -4.773..-4.337, exposure tauF1000 -0.596..-0.544, ident tauF1000 -0.957..-0.883) | no build, wave-2 | capacity flattens below 662 (r6 const-cap-below-662: C_abs +2.011..+2.225, curv_fb +0.136..+0.138): Round 6 capacity refit INCLUDING the flattening form, gate S1/S2, re-run the r6 r04 exposure and r05 equilibrium checks (const-cap empties the reservoir at R = 20), flag st1 level on capacity-bound deficit schedules | clean-screen capacity above st1's fouled compromise that falls as the screen fouls (exposure tauF200 C_abs +0.812..+0.838, curv_fb -0.076..-0.075; ident tauF100 +1.914..+2.004, -0.112..-0.108): Round 6 build the r4 fouling capacity variant (tauF, fmax, cap0, cap1 refit on all runs + this run), gate | Round 6 capacity refit over all recorded forms (linear, flattening, fouling) with this run; the refit picks the form; gate"
+   },
+   {
+    "metric": "hold_shortfall = decision_metrics.floor_signature(rows, 40)['hold_shortfall_below_576'] = mean of 11.0 - outflow over hold steps with level < 576 (all of them here)",
+    "threshold": ">= 0.30 floor | < 0.30 no floor",
+    "consequence": "dead pool / floor above ~350 (r6 dead-pool-300 1.14..1.22): Round 6 floor build + flag st1 level on deficit schedules | no floor (sqrt-head and fouling forms <= 0.14)"
+   },
+   {
+    "metric": "quality: mean over steps 16..129 of (quality_obs - quality_model) for st1 and l2v0",
+    "threshold": "none (holdout only)",
+    "consequence": "reported only; no quality build from the fallback (release history from a reset is too short to identify the slow state)"
+   }
+  ],
+  "nominal_predictions_L0_415": {
+   "H_prop_st1": {
+    "D_leak": -0.024,
+    "Lbar": 379.0,
+    "C_abs": 0.0,
+    "curv_fb": 0.0,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 402.4,
+    "level_t129": 354.4
+   },
+   "H_prop_memoG0": {
+    "D_leak": -0.01,
+    "Lbar": 363.9,
+    "C_abs": 0.0,
+    "curv_fb": 0.0,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 390.4,
+    "level_t129": 338.6
+   },
+   "H_const_loss1": {
+    "D_leak": 0.508,
+    "Lbar": 337.7,
+    "C_abs": 0.0,
+    "curv_fb": 0.0,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 386.3,
+    "level_t129": 295.2
+   },
+   "H_sqrt_head": {
+    "D_leak": -0.018,
+    "Lbar": 417.7,
+    "C_abs": -1.224,
+    "curv_fb": 0.071,
+    "hold_shortfall_below_576": 0.08,
+    "level_t40": 440.4,
+    "level_t129": 394.1
+   },
+   "H_foul_tauF200": {
+    "D_leak": 0.009,
+    "Lbar": 327.8,
+    "C_abs": 0.825,
+    "curv_fb": -0.075,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 354.3,
+    "level_t129": 303.6
+   },
+   "H_foul_tauF1000": {
+    "D_leak": -0.025,
+    "Lbar": 393.5,
+    "C_abs": -0.57,
+    "curv_fb": -0.016,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 418.5,
+    "level_t129": 368.2
+   },
+   "H_r6_const_cap_below_662": {
+    "D_leak": -0.019,
+    "Lbar": 319.4,
+    "C_abs": 2.118,
+    "curv_fb": 0.137,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 337.4,
+    "level_t129": 297.0
+   },
+   "H_r6_sqrt_head_below_662": {
+    "D_leak": -0.024,
+    "Lbar": 408.0,
+    "C_abs": -0.975,
+    "curv_fb": 0.062,
+    "hold_shortfall_below_576": 0.026,
+    "level_t40": 432.7,
+    "level_t129": 383.3
+   },
+   "H_r6_dead_pool_300": {
+    "D_leak": 0.053,
+    "Lbar": 564.4,
+    "C_abs": -4.555,
+    "curv_fb": 1.385,
+    "hold_shortfall_below_576": 1.168,
+    "level_t40": 548.9,
+    "level_t129": 549.7
+   },
+   "H_r6_leak_frozen_below_487": {
+    "D_leak": 0.096,
+    "Lbar": 370.6,
+    "C_abs": 0.0,
+    "curv_fb": 0.0,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 399.8,
+    "level_t129": 342.0
+   },
+   "S_ident_tauF100": {
+    "D_leak": 0.003,
+    "Lbar": 293.7,
+    "C_abs": 1.959,
+    "curv_fb": -0.11,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 317.1,
+    "level_t129": 271.1
+   },
+   "S_ident_tauF400": {
+    "D_leak": 0.013,
+    "Lbar": 349.2,
+    "C_abs": 0.11,
+    "curv_fb": -0.061,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 377.8,
+    "level_t129": 324.1
+   },
+   "S_ident_tauF1000": {
+    "D_leak": 0.024,
+    "Lbar": 384.4,
+    "C_abs": -0.92,
+    "curv_fb": -0.023,
+    "hold_shortfall_below_576": 0.095,
+    "level_t40": 411.5,
+    "level_t129": 361.3
+   },
+   "best_public_st1": {
+    "D_leak": -0.024,
+    "Lbar": 379.0,
+    "C_abs": 0.0,
+    "curv_fb": 0.0,
+    "hold_shortfall_below_576": 0.0,
+    "level_t40": 402.4,
+    "level_t129": 354.4
+   },
+   "prev_public_l2v0": {
+    "D_leak": 0.985,
+    "Lbar": 749.1,
+    "C_abs": -3.793,
+    "curv_fb": 1.058,
+    "hold_shortfall_below_576": null,
+    "level_t40": 611.3,
+    "level_t129": 771.1
+   }
+  },
+  "predictions_over_reroll_band_L0_400_430": {
+   "H_const_loss1": {
+    "C_abs": [
+     0.0,
+     0.0
+    ],
+    "curv_fb": [
+     0.0,
+     0.0
+    ],
+    "D_leak": [
+     0.494,
+     0.521
+    ],
+    "hold_shortfall_below_576": [
+     0.0,
+     0.0
+    ]
+   },
+   "H_foul_tauF1000": {
+    "C_abs": [
+     -0.596,
+     -0.544
+    ],
+    "curv_fb": [
+     -0.02,
+     -0.013
+    ],
+    "D_leak": [
+     -0.027,
+     -0.023
+    ],
+    "hold_shortfall_below_576": [
+     0.0,
+     0.0
+    ]
+   },
+   "H_foul_tauF200": {
+    "C_abs": [
+     0.812,
+     0.838
+    ],
+    "curv_fb": [
+     -0.076,
+     -0.075
+    ],
+    "D_leak": [
+     0.007,
+     0.011
+    ],
+    "hold_shortfall_below_576": [
+     0.0,
+     0.0
+    ]
+   },
+   "H_prop_st1": {
+    "C_abs": [
+     0.0,
+     0.0
+    ],
+    "curv_fb": [
+     0.0,
+     0.0
+    ],
+    "D_leak": [
+     -0.026,
+     -0.022
+    ],
+    "hold_shortfall_below_576": [
+     0.0,
+     0.0
+    ]
+   },
+   "H_r6_const_cap_below_662": {
+    "C_abs": [
+     2.011,
+     2.225
+    ],
+    "curv_fb": [
+     0.136,
+     0.138
+    ],
+    "D_leak": [
+     -0.021,
+     -0.017
+    ],
+    "hold_shortfall_below_576": [
+     0.0,
+     0.0
+    ]
+   },
+   "H_r6_dead_pool_300": {
+    "C_abs": [
+     -4.773,
+     -4.337
+    ],
+    "curv_fb": [
+     1.283,
+     1.487
+    ],
+    "D_leak": [
+     0.048,
+     0.058
+    ],
+    "hold_shortfall_below_576": [
+     1.143,
+     1.223
+    ]
+   },
+   "H_r6_leak_frozen_below_487": {
+    "C_abs": [
+     0.0,
+     0.0
+    ],
+    "curv_fb": [
+     0.0,
+     0.0
+    ],
+    "D_leak": [
+     0.083,
+     0.109
+    ],
+    "hold_shortfall_below_576": [
+     0.0,
+     0.0
+    ]
+   },
+   "H_r6_sqrt_head_below_662": {
+    "C_abs": [
+     -1.038,
+     -0.913
+    ],
+    "curv_fb": [
+     0.051,
+     0.075
+    ],
+    "D_leak": [
+     -0.029,
+     -0.018
+    ],
+    "hold_shortfall_below_576": [
+     0.003,
+     0.062
+    ]
+   },
+   "H_sqrt_head": {
+    "C_abs": [
+     -1.283,
+     -1.166
+    ],
+    "curv_fb": [
+     0.06,
+     0.083
+    ],
+    "D_leak": [
+     -0.025,
+     -0.011
+    ],
+    "hold_shortfall_below_576": [
+     0.04,
+     0.127
+    ]
+   },
+   "S_ident_tauF100": {
+    "C_abs": [
+     1.914,
+     2.004
+    ],
+    "curv_fb": [
+     -0.112,
+     -0.108
+    ],
+    "D_leak": [
+     0.002,
+     0.005
+    ],
+    "hold_shortfall_below_576": [
+     0.0,
+     0.0
+    ]
+   },
+   "S_ident_tauF1000": {
+    "C_abs": [
+     -0.957,
+     -0.883
+    ],
+    "curv_fb": [
+     -0.029,
+     -0.017
+    ],
+    "D_leak": [
+     0.019,
+     0.029
+    ],
+    "hold_shortfall_below_576": [
+     0.057,
+     0.14
+    ]
+   },
+   "S_ident_tauF400": {
+    "C_abs": [
+     0.102,
+     0.117
+    ],
+    "curv_fb": [
+     -0.062,
+     -0.059
+    ],
+    "D_leak": [
+     0.011,
+     0.015
+    ],
+    "hold_shortfall_below_576": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "nominal_noise_se": {
+   "C_low": 0.0055,
+   "D_leak": 0.033,
+   "curv": 0.0086,
+   "q_bias": 0.0005
+  },
+  "forecast": "computed at execution time from the reset's initial observation, before any fallback step is read: bash shadow/run.sh reserve/wave1/reservoir/forecast.py --fallback-initial '<initial json>' -> forecast_fallback.json (asserts the folder hashes and the fallback actions_sha256 below)",
+  "forecast_script": "<shadow-lab>/reserve/wave1/reservoir/forecast.py",
+  "forecast_script_sha256": "ca574fceb77124f31d36274956a1868c2cae81ec661a010b07053e99be4b8470",
+  "decision_metrics_sha256": "c6c4950c967a66ce12f385a8b31ce77865415cfdb5f2150634c318076c556f05",
+  "schedule_sha256": "decd25f141f323b11599b11898f722688a8fec335c9a3075da02ffc1af55cd12",
+  "model_folder_sha256": {
+   "best_public_st1": "30b93c92526d1448bc11d6233f7110022639b1b83dc1c386b55c0a9efd09b5ba",
+   "prev_public_l2v0": "decb1134dbb9147859339dd4bc7b2ba6b8695c3ea0f6700e51dc2b85d2a48799"
+  },
+  "model_folders": {
+   "best_public_st1": "<shadow-lab>/models/release/best_public/reservoir",
+   "prev_public_l2v0": "<shadow-lab>/models/release/l2v0/reservoir"
+  }
+ },
+ "evidence": [
+  "lanes/sys_reservoir/SYSTEM_RESEARCH_MEMO.md",
+  "lanes/sys_reservoir/level_openloop.json",
+  "lanes/sys_reservoir/mechanism_signatures.json",
+  "lanes/sys_reservoir/quality_slow.json",
+  "lanes/sys_reservoir/quality_tau_scan.json",
+  "lanes/sys_reservoir/a08_quality_slow.py",
+  "lanes/sys_reservoir/a09_level_openloop.py",
+  "lanes/sys_reservoir/a12_mechanism_signatures.py",
+  "systems/reservoir/notes.md",
+  "systems/reservoir/experiments/E103.json",
+  "data/runs/reservoir/9AsXuHKf546Ms6dWmfriFJPCIE6f26ck.jsonl",
+  "structure/r4/judge_input/reservoir_scout.json",
+  "structure/r4/reservoir/scout/fouling_ident.json",
+  "structure/r4/reservoir/scout/fouling_exposure.json",
+  "structure/r4/reservoir/scout/oracle_capacity.json",
+  "structure/r4/reservoir/scout/a05_fouling_ident.py",
+  "structure/r4/reservoir/scout/a06_exposure.py",
+  "structure/reservoir/adv/v04_hypothetical_truths.py",
+  "structure/reservoir/adv/v05_lowlevel.py",
+  "structure/reservoir/sf.py",
+  "structure/r6/checks/reservoir_drift/r01_reproduce.log",
+  "structure/r6/checks/reservoir_drift/r02_real_evidence.log",
+  "structure/r6/checks/reservoir_drift/r04_exposure.py",
+  "structure/r6/checks/reservoir_drift/r04_exposure.log",
+  "structure/r6/checks/reservoir_drift/r05_realcheck_and_design.py",
+  "structure/r6/checks/reservoir_drift/r05_realcheck_and_design.log",
+  "models/st1_stress.json",
+  "models/best_known.json",
+  "models/release/best_public/reservoir/model.json",
+  "models/release/l2v0/reservoir/model.json",
+  "static/kit_meta.json",
+  "static/reservoir/brief.json",
+  "static/reservoir/documents.json",
+  "static/census_summary.json",
+  "structure/boot.py",
+  "src/recipes.py",
+  "shadow/common.py",
+  "reserve/wave1/reservoir/hypothesis_paths.json",
+  "reserve/wave1/reservoir/review/REVIEW.md",
+  "reserve/wave1/reservoir/review/power_check.py",
+  "reserve/wave1/reservoir/review/fallback_check.py"
+ ]
+}

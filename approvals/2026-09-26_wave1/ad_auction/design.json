@@ -1,0 +1,2086 @@
+{
+ "design_id": "W1-ad_auction",
+ "system": "ad_auction",
+ "parent_run_id": "-6j6lXrAQeVHJgFdyTpJSz2KnIqepoOb",
+ "parent_exp_id": "E103L",
+ "start_t": 1151,
+ "actions": [
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  }
+ ],
+ "actions_sha256": "b1dc8e76b867316c33bb8e3f3b05bd454c56ef91e8ac6ee37f6a875342952236",
+ "credits": 160,
+ "cap": 175,
+ "question": "Continuing E103L from its t=1150 state (a cap-bound bid-4.69 hold after a pulse), is the promoted st3 chain (L1 + auction_capkill + ad_auction_reach) right late in the run (a) at the reference recovery action r after 90 steps of relaxation (st3 spend 11.18 vs the same-lag real replicates 12.45), (b) at never-observed low bid with broad targeting (bid 0.5/cap 100 and bid 1.0/cap 20 at breadth 1.0, where L1's win collapses to ~0.03 and st3/st1 spend differ by 16-28), and (c) on r re-entry after that broad exposure (st3 cap-pinned 19.9 vs st1 6.4), and do the chain's unmodelled conversions hold there (blocks: A_r_relax k=1..90 = t 1151..1240, C_bid05_cap100_br1 k=91..115 = t 1241..1265, B_bid1_cap20_br1 k=116..140 = t 1266..1290, D_r_reentry k=141..160 = t 1291..1310)?",
+ "hypotheses": [
+  {
+   "id": "H_A1_history_free_r_level",
+   "statement": "Late in the run the r relaxation from the E103L end state repeats the earlier real post-pulse r relaxations (no late-run slow state at r); the true r level at +61..+90 is ~12.45, above the promoted reach layer's 11.18.",
+   "predicted_signature": {
+    "observables": [
+     "spend",
+     "conversions",
+     "win_rate"
+    ],
+    "window": "block A, k=61..90 (t=1211..1240); k = t - 1150 (extension row index 1..160, 'ok' rows of the continued E103L run)",
+    "statistic": "L_A = mean spend, b_A = OLS slope of spend on k, C_A = mean conversions, W_A = mean win_rate; S_A0 = mean spend k=1..5",
+    "prediction": {
+     "L_A": {
+      "value": 12.448,
+      "band": [
+       11.9,
+       12.8
+      ]
+     },
+     "b_A": {
+      "value": 0.0106,
+      "band": [
+       -0.01,
+       0.03
+      ]
+     },
+     "C_A": {
+      "value": 2.937,
+      "band": [
+       2.65,
+       3.15
+      ]
+     },
+     "W_A": {
+      "band": [
+       0.25,
+       0.275
+      ]
+     },
+     "S_A0": {
+      "band": [
+       7.0,
+       11.5
+      ]
+     }
+    },
+    "replicates_same_lag": {
+     "P1_t161": {
+      "L_A": 12.4615,
+      "b_A": 0.0103,
+      "C_A": 2.9324,
+      "W_A": 0.2622,
+      "S_A0": 7.795,
+      "spend_k1": 7.431
+     },
+     "E103L_t541": {
+      "L_A": 12.4353,
+      "b_A": 0.0108,
+      "C_A": 2.9416,
+      "W_A": 0.2631,
+      "S_A0": 8.585,
+      "spend_k1": 8.334
+     }
+    },
+    "note": "replicates: the only two real r holds of >= 90 steps that start right after a pulse (P1 t=161..250, E103L t=541..630); the E103L end state is a 24-step cap-bound bid-4.69 hold after a 31-step pulse, i.e. depleted, so the approach is from below like the replicates (st3 S_A0 10.83; after the E103L cap-bound bid-5 oat hold the first r steps read 10.27->11.66, x01 0-based t831-845). The interior hold was flat for 240 steps after its first 60 (x01), so nothing in the real data needs a state slower than ~100 steps.",
+    "evidence": [
+     "data/runs/ad_auction/pWRfGpOZB_UxMazSpVYv7Yj2p_sDkmLG.jsonl",
+     "data/runs/ad_auction/-6j6lXrAQeVHJgFdyTpJSz2KnIqepoOb.jsonl",
+     "lanes/sys_ad_auction/a04_out.txt",
+     "structure/r6/checks/st3_diag/x01_segments.txt",
+     "lanes/sys_ad_auction/SYSTEM_RESEARCH_MEMO.md",
+     "reserve/wave1/ad_auction/work/w08_replicates.py"
+    ]
+   }
+  },
+  {
+   "id": "H_A2_promoted_r_level",
+   "statement": "The promoted st3 chain (L1 + auction_capkill + ad_auction_reach) has the late-run r level right (reach equilibrium 11.18 at r).",
+   "predicted_signature": {
+    "observables": [
+     "spend"
+    ],
+    "window": "k=61..90",
+    "prediction": {
+     "L_A_st3_open_loop": 11.182,
+     "b_A_st3": 0.0084,
+     "L_A_reach_replay_with_real_r_win_0.262": 11.267,
+     "band": [
+      10.9,
+      11.6
+     ]
+    },
+    "evidence": [
+     "structure/r6/checks/st3_diag/x05_holds.txt",
+     "structure/r4/judge_input/ad_auction_scout.json",
+     "reserve/wave1/ad_auction/forecast.json",
+     "reserve/wave1/ad_auction/work/w06_hyp.py"
+    ]
+   }
+  },
+  {
+   "id": "H_A3_high_or_rising_r_level",
+   "statement": "r spend late in the run sits above every earlier post-pulse relaxation at the same lag (the L1 root's r level 15.6 of st1/l1v0/pace, l2v0's 13.4, or a slow late-run state).",
+   "predicted_signature": {
+    "observables": [
+     "spend"
+    ],
+    "window": "k=61..90",
+    "prediction": {
+     "L_A": {
+      "st3_best_public": 11.182,
+      "st1_prev_public": 12.005,
+      "l1v0_public_root": 12.005,
+      "l2v0_public_corridor": 13.435,
+      "r1_candidate_pace": 12.005
+     },
+     "b_A": {
+      "st3_best_public": 0.0084,
+      "st1_prev_public": 0.1176,
+      "l1v0_public_root": 0.1176,
+      "l2v0_public_corridor": -0.0105,
+      "r1_candidate_pace": 0.1176
+     },
+     "rule": "L_A >= 13.0, or L_A > 12.8 with b_A > 0.03, with S_A0 <= 11.5 (approach from below)",
+     "note": "st1/l1v0/pace average 12.0 over k=61..90 only because they are mid-rise (0.12/step; 13.8 at k=90) toward their 15.6 r level (x05 deproot 15.61); l2v0 13.44 flat"
+    },
+    "evidence": [
+     "structure/r6/checks/st3_diag/x05_holds.txt",
+     "reserve/wave1/ad_auction/forecast.json"
+    ]
+   }
+  },
+  {
+   "id": "H_C1_reach_spend_low_at_bid_0.5",
+   "statement": "At bid 0.5, cap 100, breadth 1.0 (never observed; the largest st3-vs-st1 disagreement in the r4 verifier) spend stays win x price(bid) x reach, i.e. a few units, as the promoted reach layer forecasts.",
+   "predicted_signature": {
+    "observables": [
+     "spend",
+     "win_rate"
+    ],
+    "window": "block C read window k=96..115 (t=1246..1265)",
+    "prediction": {
+     "S_C": {
+      "st3_best_public": 3.378,
+      "st1_prev_public": 31.539,
+      "l1v0_public_root": 31.539,
+      "l2v0_public_corridor": 50.05,
+      "r1_candidate_pace": 31.539
+     },
+     "W_C": {
+      "st3_best_public": 0.043,
+      "st1_prev_public": 0.043,
+      "l1v0_public_root": 0.043,
+      "l2v0_public_corridor": 0.506,
+      "r1_candidate_pace": 0.043
+     },
+     "band_S_C": [
+      0.0,
+      8.0
+     ],
+     "reach_law_with_win_0.035/0.04/0.06/0.08": [
+      2.753,
+      3.124,
+      4.553,
+      5.898
+     ]
+    },
+    "note": "real spend/win at breadth 1.0 is 185-342 at bid 3-3.5 (a04 I3); price law 1-exp(-bid/1.514) scales it by ~0.31 at bid 0.5, so spend <= ~11 for any win <= 0.10; st1/l1v0/pace's 31.5 at their own win 0.043 means spend/win ~730, and l2v0's 50.1 needs its win 0.51 at bid 0.5 (3.5x the real fresh bid-1 win 0.144 at breadth 0.55, E102S)",
+    "evidence": [
+     "structure/r4/judge_input/ad_auction_scout.json",
+     "lanes/sys_ad_auction/a04_out.txt",
+     "reserve/wave1/ad_auction/forecast.json",
+     "reserve/wave1/ad_auction/work/w06_hyp.py"
+    ]
+   }
+  },
+  {
+   "id": "H_C2_additive_spend_at_bid_0.5",
+   "statement": "Spend at bid 0.5 x breadth 1.0 is large and decoupled from win (st1/l1v0/pace additive L1 spend, l2v0 corridor).",
+   "predicted_signature": {
+    "observables": [
+     "spend"
+    ],
+    "window": "k=96..115",
+    "prediction": {
+     "S_C": {
+      "st1_prev_public": 31.539,
+      "l2v0_public_corridor": 50.05
+     },
+     "band_S_C": [
+      15.0,
+      100.0
+     ]
+    },
+    "evidence": [
+     "reserve/wave1/ad_auction/forecast.json"
+    ]
+   }
+  },
+  {
+   "id": "H_B1_L1_win_collapse_at_bid_1",
+   "statement": "At bid 1.0, cap 20, breadth 1.0 the L1 win collapse is real (chain win ~0.03) and the promoted spend (~4) is right.",
+   "predicted_signature": {
+    "observables": [
+     "win_rate",
+     "spend"
+    ],
+    "window": "block B read window k=121..140 (t=1271..1290)",
+    "prediction": {
+     "W_B": {
+      "st3_best_public": 0.028,
+      "st1_prev_public": 0.028,
+      "l1v0_public_root": 0.028,
+      "l2v0_public_corridor": 0.432,
+      "r1_candidate_pace": 0.02
+     },
+     "S_B": {
+      "st3_best_public": 4.054,
+      "st1_prev_public": 20.0,
+      "l1v0_public_root": 27.633,
+      "l2v0_public_corridor": 31.975,
+      "r1_candidate_pace": 20.0
+     },
+     "band_W_B": [
+      0.0,
+      0.05
+     ],
+     "band_S_B": [
+      0.0,
+      7.0
+     ],
+     "reach_replay_with_win_0.028": 4.098,
+     "e_cond_B_band": [
+      0.0,
+      3.0
+     ]
+    },
+    "evidence": [
+     "structure/r4/judge_input/ad_auction_scout.json",
+     "reserve/wave1/ad_auction/forecast.json"
+    ]
+   }
+  },
+  {
+   "id": "H_B2_real_win_floor_at_bid_1",
+   "statement": "Win at bid 1 x breadth 1.0 follows the real bid map times the real breadth factor (>= 0.08), so the promoted spend under-predicts by >= 6 because L1's win collapses, while the reach law driven by the observed win holds.",
+   "predicted_signature": {
+    "observables": [
+     "win_rate",
+     "spend"
+    ],
+    "window": "k=121..140",
+    "prediction": {
+     "W_B": {
+      "value_range": [
+       0.1092,
+       0.137
+      ],
+      "band": [
+       0.08,
+       0.2
+      ]
+     },
+     "S_B": {
+      "reach_law_with_win_0.09/0.12/0.16": [
+       11.934,
+       14.75,
+       18.005
+      ],
+      "band": [
+       10.0,
+       20.0
+      ]
+     },
+     "e_cond_B": {
+      "band": [
+       0.0,
+       3.0
+      ]
+     }
+    },
+    "derivation": {
+     "E102S_win_map": {
+      "bid1_br055_up_fresh_t7_12": 0.1438,
+      "bid1_br055_down_t55_60": 0.1804,
+      "bid3_br055_up_t79_84": 0.4241,
+      "bid3_br1_up_t91_96": 0.3221
+     },
+     "breadth_factor_1.0_vs_0.55_at_bid3": 0.7595,
+     "real_rule": "every real step with bid >= 0.99 and cap >= 10 has win >= 0.1162 (adv MEMO sec. 3; the minimum is paced, (5, 10, 0.55))"
+    },
+    "evidence": [
+     "data/runs/ad_auction/SAnD55pU0_wIaCN-AaGuxuhQx5H7ee1A.jsonl",
+     "lanes/adv_ad_auction/MEMO.md",
+     "lanes/sys_ad_auction/a04_out.txt",
+     "lanes/sys_ad_auction/SYSTEM_RESEARCH_MEMO.md",
+     "reserve/wave1/ad_auction/work/w06_hyp.py"
+    ]
+   }
+  },
+  {
+   "id": "H_B3_cap_pinned_with_collapsed_win",
+   "statement": "st1/pace: spend pinned at the cap 20 while win stays ~0.02-0.03 (additive spend; physically inconsistent with spend = win x price x reach).",
+   "predicted_signature": {
+    "observables": [
+     "spend",
+     "win_rate"
+    ],
+    "window": "k=121..140",
+    "prediction": {
+     "S_B": {
+      "st1_prev_public": 20.0,
+      "r1_candidate_pace": 20.0
+     },
+     "W_B": {
+      "st1_prev_public": 0.028,
+      "r1_candidate_pace": 0.02
+     },
+     "e_cond_B": {
+      "st1_prev_public": 15.946,
+      "r1_candidate_pace": 17.04
+     }
+    },
+    "evidence": [
+     "reserve/wave1/ad_auction/forecast.json",
+     "structure/ad_auction/s08_out.txt"
+    ]
+   }
+  },
+  {
+   "id": "H_D1_rested_reentry_reach",
+   "statement": "After 50 steps of low-bid broad targeting the r audience re-enters rested as the promoted reach layer's nesting and exposure-free recovery (tau 69.6) predict: spend at the cap for a few steps, then decaying.",
+   "predicted_signature": {
+    "observables": [
+     "spend"
+    ],
+    "window": "block D k=141..160 (t=1291..1310); D5 = k=141..145",
+    "prediction": {
+     "S_D5": {
+      "st3_best_public": 19.876,
+      "st1_prev_public": 6.395,
+      "l1v0_public_root": 6.395,
+      "l2v0_public_corridor": 10.118,
+      "r1_candidate_pace": 6.395
+     },
+     "n_pin_D (spend >= 19.5)": {
+      "st3_best_public": 4.0,
+      "st1_prev_public": 0.0,
+      "l1v0_public_root": 0.0,
+      "l2v0_public_corridor": 0.0,
+      "r1_candidate_pace": 0.0
+     },
+     "reach_law_S_D5_by_CB_win": {
+      "chainlike_0.035_0.028": 19.991,
+      "floor_lo_0.04_0.09": 18.129,
+      "floor_mid_0.06_0.12": 16.769,
+      "floor_hi_0.08_0.16": 15.259
+     },
+     "reach_law_n_pin_by_CB_win": {
+      "chainlike_0.035_0.028": 6,
+      "floor_lo_0.04_0.09": 0,
+      "floor_mid_0.06_0.12": 0,
+      "floor_hi_0.08_0.16": 0
+     },
+     "e_cond_D_band": [
+      0.0,
+      2.0
+     ]
+    },
+    "evidence": [
+     "structure/r4/judge_input/ad_auction_scout.json",
+     "structure/r4/ad_auction/scout/predeclare.json",
+     "reserve/wave1/ad_auction/forecast.json",
+     "reserve/wave1/ad_auction/work/w06_hyp.py"
+    ]
+   }
+  },
+  {
+   "id": "H_D2_depleted_reentry",
+   "statement": "Broad low-bid exposure depleted the nested r audience like a pulse: r re-entry spend <= 12 (st1/l1v0/pace L1 memory 6.4; l2v0 10.1).",
+   "predicted_signature": {
+    "observables": [
+     "spend"
+    ],
+    "window": "k=141..145",
+    "prediction": {
+     "S_D5": {
+      "st3_best_public": 19.876,
+      "st1_prev_public": 6.395,
+      "l1v0_public_root": 6.395,
+      "l2v0_public_corridor": 10.118,
+      "r1_candidate_pace": 6.395
+     },
+     "band": [
+      0.0,
+      12.0
+     ],
+     "real_post_pulse_first_5_r_steps": [
+      7.795,
+      8.585
+     ]
+    },
+    "evidence": [
+     "reserve/wave1/ad_auction/forecast.json",
+     "lanes/sys_ad_auction/a04_out.txt"
+    ]
+   }
+  },
+  {
+   "id": "H_D3_fast_exposure_free_recovery",
+   "statement": "The r audience recovers faster without exposure than the fitted tau 69.6: re-entry stays cap-pinned much longer than the reach replay (a fresh audience at r pins for 30 steps).",
+   "predicted_signature": {
+    "observables": [
+     "spend"
+    ],
+    "window": "k=141..160",
+    "prediction": {
+     "bias_D": ">= +3.0 (observed minus reach replay, k=141..160)",
+     "reset_r_pinned_steps_real": {
+      "P1": 30,
+      "E103L": 30
+     },
+     "reach_replay_n_pin_by_CB_win": {
+      "chainlike_0.035_0.028": 6,
+      "floor_lo_0.04_0.09": 0,
+      "floor_mid_0.06_0.12": 0,
+      "floor_hi_0.08_0.16": 0
+     }
+    },
+    "evidence": [
+     "data/runs/ad_auction/pWRfGpOZB_UxMazSpVYv7Yj2p_sDkmLG.jsonl",
+     "data/runs/ad_auction/-6j6lXrAQeVHJgFdyTpJSz2KnIqepoOb.jsonl",
+     "reserve/wave1/ad_auction/work/w08_replicates.py"
+    ]
+   }
+  },
+  {
+   "id": "H_CONV_chain_conversions_hold",
+   "statement": "The chain's conversions (the unmodelled L1 root output; identical in st3, st1, l1v0 and pace) keep their in-sample accuracy on the late-run, off-support extension.",
+   "predicted_signature": {
+    "observables": [
+     "conversions"
+    ],
+    "window": "k=1..160",
+    "prediction": {
+     "CS_conv_band_hold": [
+      0.87,
+      1.0
+     ],
+     "CS_conv_band_fail": [
+      0.0,
+      0.8
+     ],
+     "reference": {
+      "deployed_in_sample_E103L_conversions_score": 0.874,
+      "S1_HOL_conversions_score": 0.7597
+     },
+     "st3_conversions_path_blocks": {
+      "A_r_relax": [
+       2.958,
+       1,
+       90
+      ],
+      "C_bid05_cap100_br1": [
+       1.56,
+       91,
+       115
+      ],
+      "B_bid1_cap20_br1": [
+       1.693,
+       116,
+       140
+      ],
+      "D_r_reentry": [
+       2.837,
+       141,
+       160
+      ]
+     },
+     "st3_conversions_k1": 5.368,
+     "real_E103L_t1150_conversions": 3.29
+    },
+    "evidence": [
+     "structure/r6/checks/st3_diag/x03_anatomy.txt",
+     "lanes/sys_ad_auction/SYSTEM_RESEARCH_MEMO.md",
+     "reserve/wave1/ad_auction/forecast.json"
+    ]
+   }
+  }
+ ],
+ "decision_rule": [
+  {
+   "id": "DR0_probe",
+   "metric": "conversions(k=1) of the first extension row (t=1151, action r; the reading is set by the t<=1150 state); spend(k=1) reported as a cross-check",
+   "threshold": "continuation iff conversions(k=1) >= 1.5. A reset empties the purchase queue (brief: no pending purchases at reset): first readings at r after every real reset are {\"E103L\": {\"win_rate\": 0.147, \"spend\": 20.023, \"conversions\": 0.0}, \"E101B\": {\"win_rate\": 0.139, \"spend\": 19.98, \"conversions\": 0.0}, \"E101A\": {\"win_rate\": 0.134, \"spend\": 20.062, \"conversions\": 0.0}, \"P1\": {\"win_rate\": 0.14, \"spend\": 20.148, \"conversions\": 0.002}}; continuation forecasts: conversions {\"st3_best_public\": 5.37, \"st1_prev_public\": 5.37, \"l1v0_public_root\": 5.37, \"l2v0_public_corridor\": 4.02, \"r1_candidate_pace\": 5.37} (real queue at t=1150: 3.29, draining with tau ~8), spend {\"st3_best_public\": 11.14, \"st1_prev_public\": 3.53, \"l1v0_public_root\": 3.53, \"l2v0_public_corridor\": 11.32, \"r1_candidate_pace\": 3.53} (real first post-pulse r steps 7.43 / 8.33). Cross-check, not a trigger: a reset reads spend 19.98-20.15 at r.",
+   "consequence": "continue the 160-step schedule. Otherwise, or if the gateway refuses t=1151: stop after <= 1 credit, treat the extension as refused and run fallback_fresh_reset (90 credits; probe + fallback <= 91 <= cap 175)."
+  },
+  {
+   "id": "DR0_completeness",
+   "metric": "number of 'ok' rows in each rule window; number of missing rows in k=1..160",
+   "threshold": "a window with < 80% 'ok' rows voids its rule; > 16 missing rows (10%) voids every rule except DR0_probe",
+   "consequence": "void rules are inconclusive (no build, no flag); wave-2 re-asks them"
+  },
+  {
+   "id": "DR_A1_r_level",
+   "metric": "L_A = mean observed spend over k=61..90 (t=1211..1240); b_A = OLS slope of observed spend on k over k=61..90; S_A0 = mean observed spend over k=1..5 (evaluate.py metrics: L_A, b_A, S_A0)",
+   "threshold": "(i) 11.9 <= L_A <= 12.8 and -0.01 <= b_A <= 0.03; (ii) L_A <= 11.6; (iii) (L_A >= 13.0, or L_A > 12.8 and b_A > 0.03) and S_A0 <= 11.5; otherwise inconclusive",
+   "consequence": "(i) H_A1: the promoted reach layer's r level (open loop 11.18, observed-win replay 11.27) is >= 0.6 low late in the run, as early in the run -> Round 6: build the ad_auction_reach r-level fix (recorded risk 1: breadth-dependent kappa*tau / recovery), with k=1..90 as its pre-registered holdout (pass: |mean error over k=61..90| <= 0.4). (ii) H_A2: keep the reach r level, no refit. (iii) H_A3: flag ad_auction_reach for triage (late r level >= 1.8 above it) and make wave-2 a >= 150-step r continuation. Inconclusive: report only, no build."
+  },
+  {
+   "id": "DR_A2_r_conversions",
+   "metric": "C_A = mean observed conversions over k=61..90",
+   "threshold": "2.65 <= C_A <= 3.15 (same-lag replicates 2.932 / 2.942)",
+   "consequence": "inside: the conversions r relaxation is history-free late in the run; the Round-6 conversion-queue layer (if DR_CONV triggers it) is specified time-invariant with r target ~2.94 at +61..+90. Outside: the conversion-layer spec must carry a slow late-run state and wave-2 adds a longer r read."
+  },
+  {
+   "id": "DR_C1_bid05_spend",
+   "metric": "S_C = mean observed spend over k=96..115 (t=1246..1265; block C = bid 0.5, cap 100, breadth 1.0)",
+   "threshold": "S_C <= 8.0 / S_C >= 15.0",
+   "consequence": "<= 8.0: st3 confirmed where st1/l1v0/pace (31.5) and l2v0 (50.1) are off by >= 1 sigma: keep ad_auction_reach at low bid, no action. >= 15.0: spend is not win x price(bid) x reach at bid 0.5 -> flag ad_auction_reach for triage (its price law 1-exp(-bid/beta) has never been observed below bid 1). Between: report only."
+  },
+  {
+   "id": "DR_C2_bid05_win",
+   "metric": "W_C = mean observed win_rate over k=96..115",
+   "threshold": "W_C >= 0.08",
+   "consequence": ">= 0.08: the auction_winmap build (if DR_B1/DR_B2 trigger it) must also correct the chain win at bid <= 0.5 (chain 0.043); < 0.08: the win-map keeps the chain win at bid <= 0.5."
+  },
+  {
+   "id": "DR_B1_bid1_spend",
+   "metric": "S_B = mean observed spend over k=121..140 (t=1271..1290; block B = bid 1.0, cap 20, breadth 1.0); e_cond_B = mean over k=121..140 of |observed spend - reach_cond| where reach_cond = the promoted ad_auction_reach layer (st3 model.json structure[1], deployed apply code) driven by the OBSERVED win_rate (E103L t=1..1150 then the extension; evaluate.reach_cond)",
+   "threshold": "S_B >= 10.0 and e_cond_B <= 3.0 / S_B >= 10.0 and e_cond_B > 3.0 / S_B <= 7.0 / otherwise",
+   "consequence": "BUILD in Round 6: auction_winmap = win_rate as a monotone bid CDF x breadth factor with the pacing throttle min(1, cap/demand) (memo sec. 9.1 hard structure; throttle of structure/ad_auction/candidate_pace), inserted before ad_auction_reach so the reach spend is driven by it; anchors W_B, W_C and the E102S bid map; holdout = blocks C and B. / Flag ad_auction_reach for triage (the reach law itself is off at low bid x broad) and design a wave-2 low-bid ladder. / Keep the incumbent: st3 right at the r4 verifier's 'likely layer loss' point; no low-bid build. / Inconclusive: wave-2 low-bid ladder (bid 0.75/1.25 at breadth 1.0)."
+  },
+  {
+   "id": "DR_B2_bid1_win",
+   "metric": "W_B = mean observed win_rate over k=121..140",
+   "threshold": "W_B >= 0.08 / W_B <= 0.05 / otherwise",
+   "consequence": "BUILD auction_winmap in Round 6 for the win observable itself (chain 0.028 -> error >= 0.3 sigma) / L1 win collapse confirmed; no low-bid win build / inconclusive."
+  },
+  {
+   "id": "DR_D1_reentry",
+   "metric": "S_D5 = mean observed spend over k=141..145 (t=1291..1295); bias_D = mean over k=141..160 of (observed spend - reach_cond); e_cond_D = mean over k=141..160 of |observed spend - reach_cond| (reach_cond as in DR_B1); n_pin_D / n_pin_cond (steps with spend >= 19.5) reported only",
+   "threshold": "evaluated in order: (1) S_D5 <= 12.0; (2) bias_D >= +3.0; (3) bias_D <= -3.0; (4) e_cond_D <= 2.0; (5) otherwise",
+   "consequence": "(1) broad low-bid exposure depleted the nested r audience like a pulse -> flag ad_auction_reach (nesting / coverage) for triage. (2) the r audience recovered faster without exposure than tau 69.6 -> the Round-6 reach fix (DR_A1) also refits the exposure-free recovery, with block D as holdout. (3) re-entry below the nested-reach replay -> flag ad_auction_reach nesting for triage. (4) nesting + recovery confirmed on re-entry: keep. (5) report only. (The observed-win replay stays fair under pacing because pacing is proportional on real data; on the real cap-pinned steps of all 5 runs its MAE is 0.21-1.07, work/w09_pin_check.py.)"
+  },
+  {
+   "id": "DR_CONV_conversions",
+   "metric": "CS_conv = mean over k=1..160 of 1/(1 + |observed conversions - st3 forecast conversions| / 1.5372537372485753)",
+   "threshold": "CS_conv < 0.80 / CS_conv >= 0.87 / otherwise",
+   "consequence": "< 0.80: Round 6 prioritises the conversion-queue layer build (memo sec. 9.2: inflow from wins x breadth propensity, drain tau ~8, capacity by breadth), with these 160 rows as its holdout. >= 0.87: no conversions build from this wave. Otherwise: report only."
+  }
+ ],
+ "holdout_triage": {
+  "metric": "S(m) = mean over k=1..160 of 1/(1 + |m_spend(k) - y_spend(k)| / sigma_spend), m_spend = the sealed open-loop rows of forecast.json, y_spend = the observed extension rows; delta = S(st3_best_public) - S(st1_prev_public) (evaluate.py triage)",
+  "layer": "ad_auction_reach (st3 = st1 + ad_auction_reach; models/release/best_public/ad_auction/model.json structure[1]); its only own observable is spend (win_rate and conversions are byte-identical in st3 and st1)",
+  "observables": [
+   "spend"
+  ],
+  "window": "k=1..160 (t=1151..1310), every extension row; also reported per block A/C/B/D",
+  "sigma": {
+   "win_rate": 0.16591162161208295,
+   "spend": 19.113428417065386,
+   "conversions": 1.5372537372485753
+  },
+  "sigma_source": "recipes.system_data('ad_auction', META, CENSUS)['sigma'] via structure/boot.py sd_for (pooled SD of the 5 real runs), run through shadow/run.sh",
+  "promoted": {
+   "label": "st3_best_public",
+   "folder": "<shadow-lab>/models/release/best_public/ad_auction",
+   "folder_sha256": "e703c3a632247d5202567e38bbaa90009965925de25409cb8f40963b9830c274",
+   "public": 0.7685
+  },
+  "previous_public_verified": {
+   "label": "st1_prev_public",
+   "folder": "<shadow-lab>/models/release/st1/ad_auction",
+   "folder_sha256": "e37e73954e445297f5d743350f2448029974f5de00fc95e1fb60f8dd024bf976",
+   "public": 0.7426
+  },
+  "flag_threshold": 0.02,
+  "rule": "delta < -0.02: flag ad_auction_reach for triage in Round 6 (the promoted layer loses the late-horizon holdout to st1). -0.02 <= delta: no action (promotion not contradicted).",
+  "predicted_if_truth_is": {
+   "l1v0_public_root": {
+    "S_st3": 0.7072,
+    "S_st1": 0.9569,
+    "delta": -0.2498
+   },
+   "l2v0_public_corridor": {
+    "S_st3": 0.6969,
+    "S_st1": 0.7285,
+    "delta": -0.0316
+   },
+   "r1_candidate_pace": {
+    "S_st3": 0.7218,
+    "S_st1": 1.0,
+    "delta": -0.2782
+   },
+   "st1_prev_public": {
+    "S_st3": 0.7218,
+    "S_st1": 1.0,
+    "delta": -0.2782
+   },
+   "st3_best_public": {
+    "S_st3": 1.0,
+    "S_st1": 0.7218,
+    "delta": 0.2782
+   },
+   "composite_realA_chainlikeCB": {
+    "S_st3": 0.9563,
+    "S_st1": 0.7135,
+    "delta": 0.2428
+   },
+   "composite_realA_floorCB": {
+    "S_st3": 0.8878,
+    "S_st1": 0.7623,
+    "delta": 0.1256
+   }
+  },
+  "secondary_reported_not_trigger": "S(m) for every forecast.json model on all three observables and per block; auction_capkill (st1 vs l1v0, spend) differs only where l1v0 spend exceeds the cap (block B); the chain's conversions are scored in DR_CONV",
+  "note": "the extension is a genuine holdout for every model: no model saw t > 1150; st3/st1/l1v0 were fitted on all 1,730 real rows, l2v0 on P1 only, candidate_pace is the frozen l1v0 root with a pacing stage"
+ },
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "d22b9a78892a72c8186b7066eba1e344be7a163554182b6c4ed49e4ee61830c8",
+ "fallback_fresh_reset": {
+  "use_only_if": "DR0_probe fails: the gateway refuses t=1151, or the k=1 reading is a reset reading (conversions < 1.5)",
+  "reset": "one fresh reset; the schedule starts at its first step (no probe, no r lead-in: the reset state is fixed and the reset-r trajectory t=1..100 is already known twice, P1 and E103L, |diff| <= 0.044 sigma)",
+  "reroll_target": null,
+  "reroll_reason": "ad_auction's initial reading carries no information (memo sec. 1.1: the first reading at r is ~(0.14, 20.0, 0.00) for any y0; twin-head |P1-E103L|/sigma <= 0.044) and all five forecast models are y0-invariant (st3/st1/l1v0/pace K=False, l2v0 y0-blind: rows identical for two different initials, work/fallback_preview_*.json)",
+  "actions": [
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 0.5,
+    "budget_cap": 100.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.0,
+    "budget_cap": 20.0,
+    "targeting_breadth": 1.0
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   },
+   {
+    "bid": 1.5,
+    "budget_cap": 20.0,
+    "targeting_breadth": 0.55
+   }
+  ],
+  "actions_sha256": "3779198fa49220b30a18db02d4b76f5bdb1a5abff21b43ffa710736bf5b0ece8",
+  "blocks": [
+   {
+    "id": "FC_bid05_cap100_br1",
+    "k_first": 1,
+    "k_last": 25
+   },
+   {
+    "id": "FB_bid1_cap20_br1",
+    "k_first": 26,
+    "k_last": 50
+   },
+   {
+    "id": "FD_r_reentry",
+    "k_first": 51,
+    "k_last": 90
+   }
+  ],
+  "credits": 90,
+  "cap": 175,
+  "credits_note": "probe (1) + fallback (90) = 91 <= 175; the rest stays in reserve for wave 2",
+  "question": "From a fresh reset (extension refused), does low bid with broad targeting (bid 0.5/cap 100, then bid 1.0/cap 20, breadth 1.0) keep a live auction that L1's collapsed win and the promoted reach spend miss, and does the r audience re-enter rested afterwards (cap-pinned about as long as a fresh reset's 30 steps) as the reach layer's nesting and recovery predict? (The late-run r-level question H_A* cannot be asked from a reset and is not asked.)",
+  "decision_rule": [
+   {
+    "id": "DRF_C1",
+    "metric": "S_C = mean observed spend over k=6..25 (fallback k = t)",
+    "threshold": "<= 8.0 / >= 15.0",
+    "consequence": "as DR_C1"
+   },
+   {
+    "id": "DRF_C2",
+    "metric": "W_C = mean observed win_rate over k=6..25",
+    "threshold": ">= 0.08",
+    "consequence": "as DR_C2"
+   },
+   {
+    "id": "DRF_B1",
+    "metric": "S_B = mean observed spend over k=31..50; e_cond_B = mean |spend - reach_cond| over k=31..50, reach_cond driven by the observed win from the reset (no history)",
+    "threshold": "as DR_B1",
+    "consequence": "as DR_B1"
+   },
+   {
+    "id": "DRF_B2",
+    "metric": "W_B = mean observed win_rate over k=31..50",
+    "threshold": "as DR_B2",
+    "consequence": "as DR_B2"
+   },
+   {
+    "id": "DRF_D1",
+    "metric": "S_D5 = mean spend k=51..55; bias_D = mean (spend - reach_cond) k=51..90; e_cond_D = mean |spend - reach_cond| k=51..90",
+    "threshold": "as DR_D1 (in order: S_D5 <= 12.0; bias_D >= +3.0; bias_D <= -3.0; e_cond_D <= 2.0), bias_D and e_cond_D over k=51..90",
+    "consequence": "as DR_D1"
+   },
+   {
+    "id": "DRF_CONV",
+    "metric": "CS_conv over k=1..90 against forecast_fallback.json st3 conversions",
+    "threshold": "as DR_CONV",
+    "consequence": "as DR_CONV"
+   },
+   {
+    "id": "DRF_TRIAGE",
+    "metric": "delta = S(st3) - S(st1) on spend over k=1..90 (sigma as holdout_triage)",
+    "threshold": "delta < -0.02",
+    "consequence": "flag ad_auction_reach for triage"
+   }
+  ],
+  "forecast": {
+   "script": "<shadow-lab>/reserve/wave1/ad_auction/forecast.py",
+   "script_sha256": "a801e5b698ef86cab192fc6da7f61f926bc87528b6c4838ed09506e1be720a8b",
+   "command": "cd <shadow-lab> && bash shadow/run.sh reserve/wave1/ad_auction/forecast.py --fallback-initial '<reset initial observation as JSON>'  (run BEFORE the first fallback step is sent; writes forecast_fallback.json and prints its sha256; record that sha256 before stepping)",
+   "evaluate": {
+    "script": "<shadow-lab>/reserve/wave1/ad_auction/evaluate.py",
+    "script_sha256": "249c1f0e5d86094111f8d3783d9cdf1bd9f8607f47cfd35807315595ea16375a",
+    "command": "bash shadow/run.sh reserve/wave1/ad_auction/evaluate.py --fallback-observed <fresh-run.jsonl>"
+   },
+   "model_folders": {
+    "l1v0_public_root": {
+     "folder": "<shadow-lab>/models/release/l1v0/ad_auction",
+     "folder_sha256": "03d0b5612dc75614c258614f09684aafe16a5e71d3a335933e8b7010329fd2ed"
+    },
+    "l2v0_public_corridor": {
+     "folder": "<shadow-lab>/models/release/l2v0/ad_auction",
+     "folder_sha256": "655370f3c4e83fe6e7b305128ffe12512fe43bcf693f95d9a5200672f2ad020c"
+    },
+    "r1_candidate_pace": {
+     "folder": "<shadow-lab>/structure/ad_auction/candidate_pace",
+     "folder_sha256": "3a832d4d1829e6ed238371fc5f557c1a59b79c679d5f91671a3393a6e9f0bfee"
+    },
+    "st1_prev_public": {
+     "folder": "<shadow-lab>/models/release/st1/ad_auction",
+     "folder_sha256": "e37e73954e445297f5d743350f2448029974f5de00fc95e1fb60f8dd024bf976"
+    },
+    "st3_best_public": {
+     "folder": "<shadow-lab>/models/release/best_public/ad_auction",
+     "folder_sha256": "e703c3a632247d5202567e38bbaa90009965925de25409cb8f40963b9830c274"
+    }
+   },
+   "y0_invariant_rows_sha256": "d00238e816cdd1e33cd3e88313c666d2f95388583cb19f14f09e3d0ec56ebbe4",
+   "y0_invariant_rows_note": "sha256 of json.dumps({label: rows}, sort_keys=True) of the fallback forecast rows; identical for any reset initial (checked with two initials); the execution-time forecast_fallback.json must reproduce it",
+   "preview_metrics_if_truth_is_model": {
+    "l1v0_public_root": {
+     "S_C": 42.144,
+     "W_C": 0.023,
+     "S_B": 30.834,
+     "W_B": 0.022,
+     "e_cond_B": 26.699,
+     "S_D5": 3.155,
+     "n_pin_D": 0,
+     "n_pin_cond": 21,
+     "bias_D": -8.364,
+     "e_cond_D": 8.369
+    },
+    "l2v0_public_corridor": {
+     "S_C": 57.231,
+     "W_C": 0.42,
+     "S_B": 31.762,
+     "W_B": 0.399,
+     "e_cond_B": 11.762,
+     "S_D5": 7.425,
+     "n_pin_D": 0,
+     "n_pin_cond": 0,
+     "bias_D": -1.81,
+     "e_cond_D": 1.81
+    },
+    "r1_candidate_pace": {
+     "S_C": 42.144,
+     "W_C": 0.023,
+     "S_B": 20.0,
+     "W_B": 0.014,
+     "e_cond_B": 17.294,
+     "S_D5": 3.155,
+     "n_pin_D": 0,
+     "n_pin_cond": 22,
+     "bias_D": -8.515,
+     "e_cond_D": 8.515
+    },
+    "st1_prev_public": {
+     "S_C": 42.144,
+     "W_C": 0.023,
+     "S_B": 20.0,
+     "W_B": 0.022,
+     "e_cond_B": 15.865,
+     "S_D5": 3.155,
+     "n_pin_D": 0,
+     "n_pin_cond": 21,
+     "bias_D": -8.364,
+     "e_cond_D": 8.369
+    },
+    "st3_best_public": {
+     "S_C": 2.708,
+     "W_C": 0.023,
+     "S_B": 4.135,
+     "W_B": 0.022,
+     "e_cond_B": 0.0,
+     "S_D5": 20.0,
+     "n_pin_D": 21,
+     "n_pin_cond": 21,
+     "bias_D": 0.0,
+     "e_cond_D": 0.0
+    }
+   }
+  }
+ },
+ "evidence": [
+  "data/runs/ad_auction/-6j6lXrAQeVHJgFdyTpJSz2KnIqepoOb.jsonl",
+  "data/runs/ad_auction/SAnD55pU0_wIaCN-AaGuxuhQx5H7ee1A.jsonl",
+  "data/runs/ad_auction/pWRfGpOZB_UxMazSpVYv7Yj2p_sDkmLG.jsonl",
+  "lanes/adv_ad_auction/MEMO.md",
+  "lanes/sys_ad_auction/SYSTEM_RESEARCH_MEMO.md",
+  "lanes/sys_ad_auction/a04_out.txt",
+  "models/best_known.json",
+  "reserve/wave1/ad_auction/evaluate.py",
+  "reserve/wave1/ad_auction/forecast.py",
+  "reserve/wave1/ad_auction/work/selftest.json",
+  "reserve/wave1/ad_auction/work/w01_explore.py",
+  "reserve/wave1/ad_auction/work/w02_real_r.py",
+  "reserve/wave1/ad_auction/work/w03_support.py",
+  "reserve/wave1/ad_auction/work/w04_interior.py",
+  "reserve/wave1/ad_auction/work/w06_hyp.py",
+  "reserve/wave1/ad_auction/work/w08_replicates.py",
+  "reserve/wave1/ad_auction/work/w09_pin_check.py",
+  "static/ad_auction/brief.json",
+  "static/kit_meta.json",
+  "structure/ad_auction/s08_out.txt",
+  "structure/boot.py",
+  "structure/r4/ad_auction/scout/predeclare.json",
+  "structure/r4/judge_input/ad_auction_scout.json",
+  "structure/r4/r4_context.json",
+  "structure/r6/checks/st3_diag/x01_segments.txt",
+  "structure/r6/checks/st3_diag/x03_anatomy.txt",
+  "structure/r6/checks/st3_diag/x05_holds.txt",
+  "subs/ledger.jsonl",
+  "systems/ad_auction/notes.md"
+ ]
+}

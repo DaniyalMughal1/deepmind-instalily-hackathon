@@ -1,0 +1,462 @@
+{
+ "design_id": "W1-ad_auction-FB",
+ "system": "ad_auction",
+ "actions": [
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 0.5,
+   "budget_cap": 100.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.0,
+   "budget_cap": 20.0,
+   "targeting_breadth": 1.0
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  },
+  {
+   "bid": 1.5,
+   "budget_cap": 20.0,
+   "targeting_breadth": 0.55
+  }
+ ],
+ "actions_sha256": "3779198fa49220b30a18db02d4b76f5bdb1a5abff21b43ffa710736bf5b0ece8",
+ "credits": 90,
+ "reroll": null,
+ "reroll_note": "sealed: no reroll (initial reading carries no information)",
+ "use_only_if": "DR0_probe fails: the gateway refuses t=1151, or the k=1 reading is a reset reading (conversions < 1.5)",
+ "source": "reserve/wave1/ad_auction/design.json fallback_fresh_reset (Shadow 5337c5d90d8ada68e3ef798b3b9f643a3adb0dbb, tag wave1-designs-sealed-2026-09-26)"
+}

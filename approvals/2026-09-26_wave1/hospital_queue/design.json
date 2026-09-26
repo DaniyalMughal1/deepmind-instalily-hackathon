@@ -1,0 +1,2707 @@
+{
+ "design_id": "W1-hospital_queue",
+ "system": "hospital_queue",
+ "parent_run_id": "EY7Rg8zAuWKuEVcS3g0KSG-97l3l9eVC",
+ "parent_exp_id": "E103L",
+ "start_t": 1151,
+ "actions": [
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.25,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  },
+  {
+   "staffing": 7.828753126618917,
+   "elective_scheduling": 5.0502451322972775,
+   "diagnostic_allocation": 0.1,
+   "urgent_priority": 0.6,
+   "overtime": 0.0,
+   "followup_capacity": 1.0
+  }
+ ],
+ "actions_sha256": "9710ef242efdab01d7b63d878766124a3bb505ae5f8917b71e677551fe3797df",
+ "credits": 150,
+ "cap": 175,
+ "question": "At a pinned (over-capacity) hold that differs from the settled E103L reference hold (staffing 7.83, elective 5.05, urgent 0.6, overtime 0, follow-up 1, dg 0.4: W 84.9 / Q 309.9 / D 3.853 over t1041-1124) only in diagnostic_allocation (0.25 for 60 steps, then 0.10 for 90 steps), is capacity below dg 0.4 proportional to dg (assessment-limited), flat (what the deployed chain and mbenv's flat C_hi extrapolation assume) or rising, and does the settled wait keep the E103L Little constant c = W*D/(Q - floor) of about 1.09-1.20 at these new lower-capacity operating points?",
+ "hypotheses": [
+  {
+   "id": "H_A",
+   "statement": "Below dg 0.4 the line is assessment-limited: capacity scales like mbenv's own functional form m(dg) = min(dg, 1 - dg) continued below its trained dg_lo = 0.4, i.e. D proportional to dg. The same form reproduces the only off-0.4 point on the treatment side (staffing 20, dg 0.75: real D 7.2 vs 0.625 x (9.8-11.8) = 6.1-7.4).",
+   "predicted_signature": "discharges: D1 = mean t1171-1210 in [1.9, 2.9] (point 2.41 = 0.625 x 3.853, rho1 0.625); D2 = mean t1241-1300 in [0.6, 1.4] (point 0.96, rho2 0.25; rule band rho2 <= 0.45); queue stays pinned (inflow 16.55 > capacity): Q1, Q2 in [300, 325] (pin 309.9 at excess inflow 12.7 and 313.4 at 27.6 at this staffing, E103L t1041-1124 / t1125-1150); wait (with H_L): W_inf1 in [120, 155] (point 136), W_inf2 in [290, 400] (point 341), exceeding the largest wait ever observed (96.3) about 7 steps after t1151 and the chain's wait clip 144.4 within a few steps of t1211; no 8-step D window above 5.91. Sources: lanes/sys_hospital_queue/SYSTEM_RESEARCH_MEMO.md s1.6 (capacity table), src/layers/hospital_queue_mbenv.py (m_of, cap_hi), work/w02_ref.out, work/w06_hyp.out (H_A row)."
+  },
+  {
+   "id": "H_F",
+   "statement": "Capacity is insensitive to dg below 0.4: the point value of mbenv's flat C_hi extrapolation below dg_lo 0.4, and what the deployed root forecasts because its inputs are clamped to the trained range (dg >= 0.4 in every real run).",
+   "predicted_signature": "D1, D2 in [3.3, 4.4] (rho 0.85-1.15); Q1, Q2 in [300, 320]; W stays in [78, 94] throughout (reference settled 84.9-86.3). The sealed best_public_st2 forecast is this hypothesis: D 3.60 (t1171-1210) / 3.81 (t1241-1300), Q 330.6 / 301.2, W 100.9 / 84.2 (forecast.json; work/w03_look.out); its dg 0.25/0.10 forecast differs from the same schedule at dg 0.4 by at most 2.3 W / 10.2 Q / 0.24 D (work/w04_ranges.out). Sources: models/release/best_public/hospital_queue/model.json (structure[0].dg_lo 0.4), work/w02_ref.out (min dg over all real runs 0.4)."
+  },
+  {
+   "id": "H_T",
+   "statement": "Capacity rises as dg falls below 0.4 (the line is treatment-limited at 0.4), the alternative named in the Round 5 diagnostician's reserve question; point scaling (1 - dg)/0.6.",
+   "predicted_signature": "rho1 >= 1.15 and rho2 > 1.15 (point D1 4.82, D2 5.78); W falls: W_inf2 < 75 (point 57); queue still pinned (Q in [300, 320]) because capacity stays below the 16.55 inflow; the deployed mbenv bound is violated only if an 8-step block mean of D exceeds C_hi = 5.910 (rho > 1.53). Sources: structure/r5/r5_records.json (hospital_queue diag reserve_question), work/w06_hyp.out (H_T row)."
+  },
+  {
+   "id": "H_L",
+   "statement": "The settled wait obeys the Little-throughput identity with the E103L constant: at pinned holds W = c (Q - floor) / D with c 1.09-1.20 (reference hold 1.139-1.143, tail 1.088-1.109, interior hold 1.19-1.20; Round 4 scout: 14 settled windows 1.144-1.206), W relaxing exponentially with tau 26-29 steps (interior 26.3, reference 29.0) whatever the throughput level.",
+   "predicted_signature": "in every block whose D moved (rho outside [0.85, 1.15]): c_b in [1.00, 1.30] with fitted tau_b <= 60; under H_A point c 1.14 -> W_inf1 136, W_inf2 341, W_last20 (t1281-1300) about 329. The fit recovers the settled wait of both real E103L holds within 1.6% from a 60-step hold (the B1 length) and within 0.6% from a 90-step hold (the B2 length) (work/w05_truncfit.out). Sources: structure/r4/judge_input/hospital_queue_scout.json, work/w02_ref.out, work/w05_truncfit.out."
+  },
+  {
+   "id": "H_Lx",
+   "statement": "At low capacity the settled wait does not follow the E103L Little constant (transient c in the real data spans 0.165-2.10; no wait above 96.3 has ever been observed).",
+   "predicted_signature": "a block with rho outside [0.85, 1.15] and tau_b <= 60 gives c_b outside [1.00, 1.30]; e.g. a wait that saturates near 150 while D2 is 0.96 gives c2 0.50 (work/w06_hyp.out 'W_capped' row), or tau_B2 > 60 (not settled in 90 steps). Sources: structure/r4/judge_input/hospital_queue_scout.json (robustness), work/w04_ranges.out (max real wait 96.28)."
+  }
+ ],
+ "decision_rule": [
+  {
+   "metric": "rho2 = mean(discharges, t1241..1300) / 3.8529929",
+   "threshold": "rho2 <= 0.45",
+   "consequence": "H_A: build hospital_queue_mbenv v2 in Round 6 = mbenv refit with the extension rows (dg_lo becomes 0.1) so its capacity bound and lower envelope use m(dg) proportional to dg below 0.4 (bound 4x tighter at dg 0.1); gate on S1/S2 plus the extension rows as holdout."
+  },
+  {
+   "metric": "rho2 = mean(discharges, t1241..1300) / 3.8529929",
+   "threshold": "0.45 < rho2 < 0.85",
+   "consequence": "partial: build hospital_queue_mbenv v2 in Round 6 with a piecewise m(dg) through the measured productivities at dg 0.10, 0.25 and 0.40 (1.10 margin), interpolation form set by the R2 rule."
+  },
+  {
+   "metric": "rho2 = mean(discharges, t1241..1300) / 3.8529929",
+   "threshold": "0.85 <= rho2 <= 1.15",
+   "consequence": "H_F: keep incumbent mbenv (flat below dg 0.4 confirmed as a point value); no capacity build."
+  },
+  {
+   "metric": "rho2 = mean(discharges, t1241..1300) / 3.8529929",
+   "threshold": "rho2 > 1.15",
+   "consequence": "H_T: no mbenv tightening; the capacity law below dg 0.4 is recorded as rising for any Round 6 capacity model; the bound check below decides whether mbenv itself is flagged."
+  },
+  {
+   "metric": "max8 = max over non-overlapping 8-step windows aligned at each block start (B1: t1151+8j, j=0..6; B2: t1211+8j, j=0..10) of mean(discharges)",
+   "threshold": "max8 > 5.9097 (deployed mbenv C_hi at this action; flat below dg 0.4)",
+   "consequence": "flag hospital_queue_mbenv for triage: its deployed capacity bound is violated below dg 0.4; Round 6 removes mbenv's discharge clip and lower-envelope lift for dg < 0.4 before any other hospital_queue build."
+  },
+  {
+   "metric": "dev = rho1 - (rho2 + 0.5 * (1 - rho2)); rho1 = mean(discharges, t1171..1210) / 3.8529929 [D_ref = mean discharges of E103L t1041..1124 at the identical action with dg 0.4]; evaluated only if rho2 < 0.85",
+   "threshold": "|dev| <= 0.12 linear; dev > 0.12 concave; dev < -0.12 convex",
+   "consequence": "linear: mbenv v2 interpolates productivity linearly between dg 0.10, 0.25, 0.40; concave: v2 must use the upper step envelope between measured points (linear interpolation would under-bound capacity mid-range); convex: linear interpolation (valid, looser bound)."
+  },
+  {
+   "metric": "c_b = W_inf_b * D_b / (Q_b - 22.66387) for b in {B1, B2}; W_inf_b, tau_b = least-squares fit of W(k) = W_inf - B exp(-k/tau), tau in [3, 200], start [W_last, W_last - W_first, 25], on wait_time t1166..1210 (k = t - 1150) for B1 and t1226..1300 (k = t - 1210) for B2; D_b, Q_b = means of discharges, queue over t1171..1210 (B1) and t1241..1300 (B2); computed by evaluate.py block_metrics/rules",
+   "threshold": "every block with tau_b <= 60 and rho_b outside [0.85, 1.15] has c_b in [1.00, 1.30] (at least one such block)",
+   "consequence": "H_L transfers: build the Round 6 settled-wait layer (R5 diag H1/H3-B family): W = EMA_0.888 of c (Q - floor) / EMA_tau(D) at pinned states (chain queue >= mbenv pin_lo), c fitted on the four settled points (interior, reference, B1, B2), tau from the fits, D from the (v2) capacity bound; it replaces wait only at pinned states."
+  },
+  {
+   "metric": "c_b = W_inf_b * D_b / (Q_b - 22.66387) for b in {B1, B2}; W_inf_b, tau_b = least-squares fit of W(k) = W_inf - B exp(-k/tau), tau in [3, 200], start [W_last, W_last - W_first, 25], on wait_time t1166..1210 (k = t - 1150) for B1 and t1226..1300 (k = t - 1210) for B2; D_b, Q_b = means of discharges, queue over t1171..1210 (B1) and t1241..1300 (B2); computed by evaluate.py block_metrics/rules",
+   "threshold": "a block with tau_b <= 60 and rho_b outside [0.85, 1.15] has c_b outside [1.00, 1.30]",
+   "consequence": "H_Lx: no Little-based wait layer in Round 6 (the settled constant does not transfer to low capacity); keep the chain's wait; wave 2 spends nothing on further Little points."
+  },
+  {
+   "metric": "rho1 = mean(discharges, t1171..1210) / 3.8529929 [D_ref = mean discharges of E103L t1041..1124 at the identical action with dg 0.4]; rho2 = mean(discharges, t1241..1300) / 3.8529929",
+   "threshold": "rho1 and rho2 both in [0.85, 1.15]",
+   "consequence": "Little test uninformative (no new D level): wave-2 design = staffing-2.5 pinned hold (R5 lane B leg 2, [2.5, 0, 0.4, 0.6, 0, 1], about 80 steps) for a new-D Little point."
+  },
+  {
+   "metric": "tau_B2 from the B2 W fit above",
+   "threshold": "tau_B2 > 60",
+   "consequence": "the dg 0.1 Little point is not settled: wave-2 design = continue the dg 0.10 hold 60 more steps from the extension end state before any wait build (B1 alone decides H_L meanwhile)."
+  },
+  {
+   "metric": "Wmax = max(wait_time, t1151..1300)",
+   "threshold": "Wmax > 144.42 (deployed root's wait output clip, model.json obs.wait_time.hi)",
+   "consequence": "flag the chain's wait clip for triage: any Round 6 wait layer must be allowed above 144.4 at pinned low-capacity states (the root cannot represent them)."
+  }
+ ],
+ "holdout_triage": {
+  "metric": "S_m = mean over the 150 extension steps t1151..1300 and over o in {queue, discharges} (hospital_queue_mbenv's own observables) of 1/(1 + |forecast_m,o(t) - observed_o(t)| / sigma_o), forecasts from forecast.json (open-loop from the E103L header initial through all 1,300 actions)",
+  "sigma": {
+   "queue": 105.71209217235425,
+   "discharges": 4.710642701420382
+  },
+  "sigma_source": "recipes.system_data('hospital_queue', ...)['sigma'] via structure/boot.py sd_for (pooled real SD)",
+  "promoted": "best_public_st2 = l2v1 per_control root + hospital_queue_mbenv (public 0.6669, folder 585abcc3...)",
+  "previous_public_verified": "l2v1 (public 0.6418, folder 8ffdd259...)",
+  "rule": "S_best_public_st2 - S_l2v1 < -0.02 -> flag hospital_queue_mbenv for triage",
+  "threshold": 0.02,
+  "secondary": "st4_rdrain (public 0.6692, not promoted) vs best_public_st2 on queue (rdrain's own observable): predicted exactly 0 because the schedule has no reference-action r step, so rdrain never engages; any nonzero difference flags an st4 runtime defect",
+  "predicted": "st2 - l2v1 = +0.0061 (H_A), +0.0062 (H_F), +0.0062 (H_T): no flag expected under any hypothesis (mbenv only lifts the queue from about 291 to its pin 298.3 in B2; its discharge clip 5.91 does not bind on the chain's 3.6-3.8). Promoted chain all-observable holdout score: 0.651 (H_A; wait 0.346), 0.875 (H_F; wait 0.773), 0.712 (H_T; wait 0.504) (work/w06_hyp.out).",
+  "also_reported": "per-observable and all-observable scores of all three models (late-horizon holdout, t > 1150)",
+  "computed_by": "evaluate.py triage()"
+ },
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "71b21147d0274a48147fc66539569179bc02d49e8fc486088f91b35e7ca1078e",
+ "fallback_fresh_reset": {
+  "use_only_if": "the 1-step continuation probe at t1151 is refused (the gateway requires a reset); never run in addition to the extension",
+  "start": "fresh reset",
+  "reroll_target": null,
+  "reroll_note": "no reroll: y0 is forgotten within ~12 steps (Q, D) and ~40 steps (W) and the fill block pins the queue from any census start (memo s4); rerolls would add nothing to the question",
+  "blocks": [
+   {
+    "name": "F0_fill_e20_dg025",
+    "t_first": 1,
+    "t_last": 15
+   },
+   {
+    "name": "F1_dg025",
+    "t_first": 16,
+    "t_last": 75
+   },
+   {
+    "name": "F2_dg010",
+    "t_first": 76,
+    "t_last": 165
+   }
+  ],
+  "actions": [
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 20.0,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.25,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   },
+   {
+    "staffing": 7.828753126618917,
+    "elective_scheduling": 5.0502451322972775,
+    "diagnostic_allocation": 0.1,
+    "urgent_priority": 0.6,
+    "overtime": 0.0,
+    "followup_capacity": 1.0
+   }
+  ],
+  "actions_sha256": "e7badac7d9f685f15c87b300e2f903d8283ce4be7e6d69863bccc8b409ed3d17",
+  "credits": 165,
+  "cap": 175,
+  "question": "Same question from a fresh reset: after a 15-step fill at elective 20 (same staffing 7.83, overtime 0) pins the queue, is capacity at dg 0.25 (t16-75) and dg 0.10 (t76-165) proportional to dg, flat or rising relative to D_ref 3.853, and does the settled wait keep c of about 1.09-1.20?",
+  "decision_rule": "identical metrics, thresholds and consequences as the primary decision_rule, with windows relative to the fallback blocks: B1 = F1 t16..75 (D/Q means t36..75, W fit t31..75 with k = t - 15, W_last20 t56..75, 8-step windows from t16), B2 = F2 t76..165 (D/Q means t106..165, W fit t91..165 with k = t - 75, W_last20 t146..165, 8-step windows from t76); Wmax over t16..165; holdout triage over t1..165 against forecast_fallback.json. Computed by: bash shadow/run.sh reserve/wave1/hospital_queue/evaluate.py --mode fallback --log <fallback run jsonl>. Caveat: D_ref comes from E103L (a different history).",
+  "forecast": {
+   "computed_at": "execution time, from the reset's reported initial observation, before step 1 is sent",
+   "script": "<shadow-lab>/reserve/wave1/hospital_queue/forecast.py",
+   "script_sha256": "2f95b0d1a4b616bdad4df71c26b5175af6436bcd606e5aa36b8193e48950430f",
+   "command": "cd <shadow-lab> && bash shadow/run.sh reserve/wave1/hospital_queue/forecast.py --fallback '<initial observation json>'",
+   "output": "forecast_fallback.json",
+   "model_folder_sha256": {
+    "best_public_st2": "585abcc3b470cd927188249f1201ac61d3cec20e8151cd11f5035d97265e019a",
+    "st4_rdrain": "5f8ca4c399bc6769f99f0965a744cad41e069ca9bb1e5622f2c51ebdea7e1c2b",
+    "l2v1": "8ffdd259a6a3188a55c773154843d22ec388ef637cb5d43ff6c576d45fb1e094"
+   },
+   "model_folders": {
+    "best_public_st2": "<shadow-lab>/models/release/best_public/hospital_queue",
+    "st4_rdrain": "<shadow-lab>/models/release/st4/hospital_queue",
+    "l2v1": "<shadow-lab>/models/release/l2v1/hospital_queue"
+   }
+  }
+ },
+ "evidence": [
+  "<shadow-lab>/lanes/sys_hospital_queue/SYSTEM_RESEARCH_MEMO.md",
+  "<shadow-lab>/systems/hospital_queue/notes.md",
+  "<shadow-lab>/systems/hospital_queue/experiments/E103.json",
+  "<shadow-lab>/data/runs/hospital_queue/EY7Rg8zAuWKuEVcS3g0KSG-97l3l9eVC.jsonl",
+  "<shadow-lab>/structure/r5/r5_records.json",
+  "<shadow-lab>/structure/r5/hospital_queue/diag/diag_summary.json",
+  "<shadow-lab>/structure/r4/judge_input/hospital_queue_scout.json",
+  "<shadow-lab>/structure/r4/r4_context.json",
+  "<shadow-lab>/models/best_known.json",
+  "<shadow-lab>/models/release/best_public/hospital_queue/model.json",
+  "<shadow-lab>/models/release/st4/hospital_queue/model.json",
+  "<shadow-lab>/src/layers/hospital_queue_mbenv.py",
+  "<shadow-lab>/static/kit_meta.json",
+  "<shadow-lab>/static/hospital_queue/brief.json",
+  "<shadow-lab>/static/hospital_queue/documents.json",
+  "<shadow-lab>/structure/boot.py",
+  "<shadow-lab>/shadow/common.py",
+  "<shadow-lab>/reserve/wave1/hospital_queue/work/w01_tail.out",
+  "<shadow-lab>/reserve/wave1/hospital_queue/work/w02_ref.out",
+  "<shadow-lab>/reserve/wave1/hospital_queue/work/w03_look.out",
+  "<shadow-lab>/reserve/wave1/hospital_queue/work/w04_ranges.out",
+  "<shadow-lab>/reserve/wave1/hospital_queue/work/w05_truncfit.out",
+  "<shadow-lab>/reserve/wave1/hospital_queue/work/w06_hyp.out"
+ ]
+}

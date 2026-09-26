@@ -1,0 +1,1610 @@
+{
+ "design_id": "W1-market",
+ "system": "market",
+ "parent_run_id": "egplHGfE15iAsTeOgDxQ6deuEa854OvP",
+ "parent_exp_id": "E103L",
+ "start_t": 1151,
+ "actions": [
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  }
+ ],
+ "actions_sha256": "0bc19f27c9380f1d09e5611134217de0d160c31a9e7598deb8dce2c4a4122ae9",
+ "credits": 130,
+ "cap": 174,
+ "question": "Late in a run (continuing E103L from its t = 1150 state), where does the sustained on-corridor market price settle under lambda = 0.25 (interest 0.025, tax 0.0125): at the incumbent's saturated-filter level (~84.5) or on the E103L-derived level law that the built market_price_desat layers assume (~88.9 kinked, lane A; ~90.3 linear, lane B)?",
+ "hypotheses": [
+  {
+   "id": "H0_incumbent_curve",
+   "statement": "The sustained lambda-0.25 price late in a run is the incumbent l2v0 root's own hold level (st2 = st1 price; its tau-100/300 filters clip at P1's charge): 84.53. No low-load price-level correction is needed.",
+   "predicted_signature": {
+    "observable": "price",
+    "window": "t = 1241..1280 (the last 40 of the 130 extension rows)",
+    "statistic": "mean (L) and OLS slope (S)",
+    "predicted_value": 84.53,
+    "predicted_range": [
+     83.5,
+     85.5
+    ],
+    "slope_range_per_step": [
+     -0.03,
+     0.03
+    ],
+    "note": "after the committed-order dip left by the last APRBS action ((0.0904, 0.0355) x19; E103L analog: trough 2.2 below the pulse-end price 15 steps after a 20-step (0.092, 0.038) pulse, d06) the price stays at or below ~86 and settles to 84.5 +- 1; the raw st2/st1 open-loop forecast of this window is 81.84 because every model starts the extension ~10 below the observed t=1150 price (88.40 vs st2 78.71)",
+    "evidence": [
+     "structure/r5/market/diag/d15_deploy_shape_and_reserve.json inc_curve['0.25'] = 84.528",
+     "structure/r5/market/B/deploy_params.json P_inc[0.25] = 84.528",
+     "structure/r5/r5_records.json (market diag: 4,000-step incumbent levels)",
+     "structure/r5/market/diag/d06_recovery_compare.json"
+    ]
+   }
+  },
+  {
+   "id": "H1_kinked_level_law_laneA",
+   "statement": "The sustained on-corridor price falls linearly from the r level with the slope fitted on the two E103L interior holds (s = 24.315: lambda 0.5 -> 82.83, lambda 0.78 -> 76.44) and is floored at the p level 76.21 (lane A market_price_desat): P_eq(0.25) = 94.983 - 24.315 x 0.25 = 88.90.",
+   "predicted_signature": {
+    "observable": "price",
+    "window": "t = 1241..1280 (the last 40 of the 130 extension rows)",
+    "statistic": "mean (L)",
+    "predicted_value": 88.6,
+    "predicted_range": [
+     88.0,
+     89.3
+    ],
+    "note": "88.90 minus an approach residual of 0-0.6 (approach from a trough near 86 at t~1165; after-trough time constant ~20-50 steps in four E103L/P1 recoveries, d06); implied slope s_hat = (94.983 - L)/0.25 in [22.7, 27.9]; lane A's own open-loop forecast of this window is 85.08 (state-error dominated)",
+    "evidence": [
+     "structure/r5/market/A/deploy_params.json (P_r 94.983, P_p 76.215, s 24.315, lam_floor 0.772)",
+     "structure/r5/market/diag/d15_deploy_shape_and_reserve.json sat_curve['0.25'] = 88.89",
+     "structure/r5/market/diag/d06_recovery_compare.json"
+    ]
+   }
+  },
+  {
+   "id": "H2_linear_level_law_laneB",
+   "statement": "The sustained on-corridor price is linear between the incumbent's r and p hold levels (94.98 -> 76.21; lane B market_price_desat primary): P_eq(0.25) = 90.29.",
+   "predicted_signature": {
+    "observable": "price",
+    "window": "t = 1241..1280 (the last 40 of the 130 extension rows)",
+    "statistic": "mean (L)",
+    "predicted_value": 89.9,
+    "predicted_range": [
+     89.3,
+     90.9
+    ],
+    "note": "90.29 minus an approach residual of 0-0.9 (same approach dynamics as H1); implied slope s_hat < 22.7; lane B's own open-loop forecast of this window is 86.57 (state-error dominated)",
+    "evidence": [
+     "structure/r5/market/B/deploy_params.json (gap[0.25] = 5.763 over P_inc 84.528)",
+     "structure/r5/market/diag/d15_deploy_shape_and_reserve.json lin_curve['0.25'] = 90.29",
+     "structure/r5/r5_records.json (market lane B verify: 4,000-step lam 0.25 hold 90.29)"
+    ]
+   }
+  },
+  {
+   "id": "H3_depth_sqrt_tax_law",
+   "statement": "Depth relaxes (pole ~0.873) to the deployed market_depth target, which is square-root-like in tax (k ~ 0.52): at the never-observed tax 0.0125 the target is 66.07.",
+   "predicted_signature": {
+    "observable": "depth",
+    "window": "t = 1191..1280 (extension rows 41-130)",
+    "statistic": "mean (Dm)",
+    "predicted_value": 66.07,
+    "predicted_range": [
+     64.1,
+     68.1
+    ],
+    "note": "depth's control memory is ~25 steps (0.873^40 < 0.005), so rows 41-130 are settled; the memo's segment RMSE is 0.13-0.56 with noise SD 0.28; st2 and st1 forecast 66.07",
+    "evidence": [
+     "lanes/sys_market/SYSTEM_RESEARCH_MEMO.md sec. 1.2 (T = 90.4 - 50 (tax/0.05)^0.52, pole 0.873)",
+     "models/release/best_public/market/model.json",
+     "reserve/wave1/market/forecast.json st2_best_public rows"
+    ]
+   }
+  },
+  {
+   "id": "H3b_depth_linear_in_tax",
+   "statement": "The depth target is linear in tax between the observed levels (the curvature is identified only by E103L's taxes 0.024-0.05; the short-run fit picked k = 2.99): at tax 0.0125 the target is 90.4 - 50 x 0.25 = 77.9 (k = 1); the pre-depth-layer l2v0 corridor model forecasts 80.0.",
+   "predicted_signature": {
+    "observable": "depth",
+    "window": "t = 1191..1280 (extension rows 41-130)",
+    "statistic": "mean (Dm)",
+    "predicted_value": 77.9,
+    "predicted_range": [
+     75.9,
+     80.1
+    ],
+    "evidence": [
+     "lanes/sys_market/SYSTEM_RESEARCH_MEMO.md sec. 1.2 (curvature not identifiable from the short runs)",
+     "reserve/wave1/market/forecast.json l2v0_pre_depth rows (late mean 80.01)"
+    ]
+   }
+  },
+  {
+   "id": "H4_volume_trade_floor",
+   "statement": "At tax 0.0125 the zero-tax interest trade channel is suppressed and volume sits at the trade floor (market_trade_stock, st2): 1.81-1.83.",
+   "predicted_signature": {
+    "observable": "volume",
+    "window": "t = 1191..1280 (extension rows 41-130)",
+    "statistic": "mean (Vm)",
+    "predicted_value": 1.83,
+    "predicted_range": [
+     1.72,
+     1.88
+    ],
+    "note": "real floor at tax >= 0.025: interior hold 1.78, (0.083, 0.037) hold 1.85; st1 forecasts 2.14",
+    "evidence": [
+     "structure/r5/r5_records.json (market diag residual_structure VOLUME; H3)",
+     "lanes/sys_market/SYSTEM_RESEARCH_MEMO.md sec. 1.1",
+     "reserve/wave1/market/forecast.json st2_best_public / st1_prev_public rows"
+    ]
+   }
+  },
+  {
+   "id": "H4b_volume_interest_excess_persists",
+   "statement": "The R5-diag H3 channel (excess trades ~ b (ir/0.1) with b ~ 0.5-1.0 while tax < t_min) is active at tax 0.0125 and persists through a sustained hold (persistence beyond 20 steps is unmeasured).",
+   "predicted_signature": {
+    "observable": "volume",
+    "window": "t = 1191..1280 (extension rows 41-130)",
+    "statistic": "mean (Vm)",
+    "predicted_value": 2.0,
+    "predicted_range": [
+     1.95,
+     2.1
+    ],
+    "note": "floor 1.78-1.83 + 0.125-0.25 excess at ir 0.025",
+    "evidence": [
+     "structure/r5/r5_records.json (market diag H3: E102B q 2.67-3.0; E103L t786 +0.5; none at tax >= 0.025)",
+     "lanes/sys_market/SYSTEM_RESEARCH_MEMO.md sec. 1.1"
+    ]
+   }
+  }
+ ],
+ "decision_rule": [
+  {
+   "metric": "N = number of gateway 'ok' rows of the continued run with t in 1241..1280",
+   "threshold": "N < 30",
+   "consequence": "Price-level rules below are void (inconclusive); wave-2 re-designs the lambda-0.25 read; no market_price_desat build decision from this wave."
+  },
+  {
+   "metric": "L = arithmetic mean of the observed 'price' over the gateway 'ok' rows of the continued run with t in 1241..1280; S = ordinary-least-squares slope (price units per step) of the observed 'price' on t over the 'ok' rows with t in 1241..1280",
+   "threshold": "L >= 88.0 and not (S < -0.04)",
+   "consequence": "Low-load level law holds late in a run (H1/H2, out-of-run for the first time). Round 6: rebuild market_price_desat as lane A's kinked law (structure/r5/market/A) with s refit by weighted least squares on three settled holds (E103L lambda 0.5, E103L lambda 0.78, this extension lambda 0.25), validated out-of-run on these 130 rows, then run the unchanged section-7 gate; lane B's linear primary stays rejected (it already overshoots the lambda-0.78 hold). If the gate passes, it is market's next public A/B candidate."
+  },
+  {
+   "metric": "L = arithmetic mean of the observed 'price' over the gateway 'ok' rows of the continued run with t in 1241..1280; S = ordinary-least-squares slope (price units per step) of the observed 'price' on t over the 'ok' rows with t in 1241..1280",
+   "threshold": "L <= 85.5 and not (S > +0.04)",
+   "consequence": "The incumbent's saturated curve is right at low load late in a run (H0). Keep st2. Any market_price_desat variant must be restricted to lambda >= 0.35 before it can be gated (lane B's pre-registered rule); lane A's deployed params are not shipped (they add +4.4 at lambda 0.25); no low-load price layer in Round 6."
+  },
+  {
+   "metric": "L = arithmetic mean of the observed 'price' over the gateway 'ok' rows of the continued run with t in 1241..1280; S = ordinary-least-squares slope (price units per step) of the observed 'price' on t over the 'ok' rows with t in 1241..1280",
+   "threshold": "85.5 < L < 88.0, or (L <= 85.5 and S > +0.04), or (L >= 88.0 and S < -0.04)",
+   "consequence": "Inconclusive (between the hypotheses, or still travelling toward the other threshold). Wave-2 continues the same (0.025, 0.0125) hold for up to 60 more steps if the run is still continuable and re-applies these rules to the last 40 rows; no market_price_desat build decision until then."
+  },
+  {
+   "metric": "s_hat = (94.983 - L)/0.25 (implied on-corridor slope; 94.983 = the incumbent r level both layers use)",
+   "threshold": "applies only if L >= 88.0: s_hat >= 22.73 (L <= 89.30; 89.30 = midpoint of the expected window values of H1 (88.6) and H2 (89.9) after the approach residual)",
+   "consequence": "Lane A's E103L slope (24.315) is confirmed out-of-run within its band: keep the kinked (floor-at-P_p) shape; the Round-6 refit is expected to move s by < 3."
+  },
+  {
+   "metric": "s_hat = (94.983 - L)/0.25",
+   "threshold": "applies only if L >= 88.0: s_hat < 22.73 (L > 89.30)",
+   "consequence": "The low-load slope is flatter than the E103L mid-load slope (concave level curve): the Round-6 build uses a piecewise-linear level law through the four settled holds (r 94.98, lambda 0.25 = L, lambda 0.5 = 82.83, lambda 0.78 = 76.44, floor at the p level) instead of a single slope."
+  },
+  {
+   "metric": "Dm = arithmetic mean of the observed 'depth' over the 'ok' rows with t in 1191..1280",
+   "threshold": "|Dm - 66.07| <= 2.0",
+   "consequence": "market_depth's square-root tax law is confirmed at a never-observed tax (0.0125): keep market_depth unchanged; no depth work in Round 6."
+  },
+  {
+   "metric": "Dm = arithmetic mean of the observed 'depth' over the 'ok' rows with t in 1191..1280",
+   "threshold": "Dm >= 70.0 or Dm <= 62.0",
+   "consequence": "Flag market_depth (in st1 and st2) for triage: refit its tax exponent with the tax-0.0125 point (E103L + this extension) and re-gate before any other market build; Dm >= 75.9 means the law is near-linear in tax (H3b)."
+  },
+  {
+   "metric": "Vm = arithmetic mean of the observed 'volume' over the 'ok' rows with t in 1191..1280",
+   "threshold": "Vm <= 1.88",
+   "consequence": "No interest trade excess at tax 0.0125: keep market_trade_stock unchanged; the R5-diag H3 channel's t_min is bracketed at <= 0.0125 and H3 stays unbuilt."
+  },
+  {
+   "metric": "Vm = arithmetic mean of the observed 'volume' over the 'ok' rows with t in 1191..1280",
+   "threshold": "Vm >= 1.95",
+   "consequence": "The interest trade excess persists for 90+ steps at tax 0.0125 (H4b): H3 becomes a Round-6 volume-layer build candidate (persistent channel, t_min > 0.0125) chained after market_trade_stock; its amplitude b is fitted on these rows plus E102A/B and it is gated like any other layer."
+  }
+ ],
+ "holdout_triage": {
+  "metric": "mean over the extension rows t = 1151..1280 and over the layer's own observables of the per-step score 1/(1 + |forecast - observed| / sigma_o), forecasts = the sealed open-loop rows in forecast.json",
+  "sigma": {
+   "price": 7.741620394111433,
+   "volume": 5.941953449524095,
+   "depth": 19.304775948685975
+  },
+  "sigma_source": "recipes.system_data('market', ...)['sigma'] via structure/boot.py sd_for('market') (Production pooled per-observable SD over all market runs)",
+  "flag_threshold": 0.02,
+  "comparisons": [
+   {
+    "layer": "market_trade_stock (st2's own layer, added on st1)",
+    "observables": [
+     "volume"
+    ],
+    "promoted": "st2_best_public",
+    "previous_public_verified": "st1_prev_public",
+    "flag_if": "score(st2_best_public) - score(st1_prev_public) < -0.02",
+    "consequence": "flag market_trade_stock for triage (late-horizon volume regression at a new operating point)"
+   },
+   {
+    "layer": "market_depth (st1's layer, kept in st2); supplementary",
+    "observables": [
+     "depth"
+    ],
+    "promoted": "st1_prev_public (identical depth to st2)",
+    "previous_public_verified": "l2v0_pre_depth",
+    "flag_if": "score(st1_prev_public) - score(l2v0_pre_depth) < -0.02",
+    "consequence": "flag market_depth for triage (together with the Dm rule)"
+   }
+  ],
+  "price_note": "st2, st1 and l2v0 share the same price root, so the price triage between public versions is identically 0. The Round-5 price candidates (r5A, r5B) are scored against st2 on price for information only: every model starts the extension 7-10 units below the observed t=1150 price (88.40 vs st2 78.71, lane A 79.66, lane B 81.35 at t=1150) because they miss the fast real recovery at t 1078-1131, so a price holdout gain for a raising layer is expected under H0 as well; the level rules above, not model-vs-model price scores, decide the layers.",
+  "models": {
+   "l2v0_pre_depth": {
+    "folder": "models/release/l2v0/market",
+    "folder_sha256": "169929f19e78909e2310d50bc22526ba43e31a6a4efcbb728a8fa64b646ddf73"
+   },
+   "r5A_price_desat_kinked": {
+    "folder": "reserve/wave1/market/candidates/r5A_price_desat_kinked",
+    "folder_sha256": "750c93dcc801562b0ef12201dcd006810ed8aef307a95f12cde07d45609098ba",
+    "base_folder": "models/release/best_public/market",
+    "base_folder_sha256": "0f60bbd1a83f092d526f53b2a94d1e4028d19b6752bd7248192df266c8222f2a",
+    "source_folder": "structure/r5/market/A",
+    "source_files_sha256": {
+     "deploy_params.json": "e0fb2bc26005ad498851a39e83ce020f53543bdc18a3a49fd3cc14ffc8d8ddaf",
+     "layer.py": "3a06269b5a75bacf158669e5ab7ca0191ce587044fbe0b731b20f343b673373a"
+    }
+   },
+   "r5B_price_desat_linear": {
+    "folder": "reserve/wave1/market/candidates/r5B_price_desat_linear",
+    "folder_sha256": "069fec6d49d084f74806bc60f668459c4597f3f85b106fa471946d680efe9244",
+    "base_folder": "models/release/best_public/market",
+    "base_folder_sha256": "0f60bbd1a83f092d526f53b2a94d1e4028d19b6752bd7248192df266c8222f2a",
+    "source_folder": "structure/r5/market/B",
+    "source_files_sha256": {
+     "deploy_params.json": "b2609c405adf1b52b512dc176684d9cef77546c05a4f0a7cdfa334ff1c933c89",
+     "layer.py": "91349f358edaa0a199f42b63560ab2550eceb7a7330172089effa8adf7ae2843"
+    }
+   },
+   "st1_prev_public": {
+    "folder": "models/release/st1/market",
+    "folder_sha256": "b4a2b69fcd9eaaa5f45a1ef28481080d1aefa8d5722d81d6dde81cd295d4a2ae"
+   },
+   "st2_best_public": {
+    "folder": "models/release/best_public/market",
+    "folder_sha256": "0f60bbd1a83f092d526f53b2a94d1e4028d19b6752bd7248192df266c8222f2a"
+   }
+  }
+ },
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "28ceec48942ecb1abcfb033b59b95e70f3868a11325e9027ee57cd8c60c2963b",
+ "fallback_fresh_reset": {
+  "use_only_if": "the 1-step extension probe at t = 1151 is refused (the gateway will not continue run egplHGfE15iAsTeOgDxQ6deuEa854OvP without a reset). Nothing of the extension design is spent then.",
+  "reset": {
+   "fresh_reset": true,
+   "reroll_target": {
+    "price": [
+     95.0,
+     3.3333333333333335
+    ]
+   },
+   "reroll_note": "optional; same {obs: [center, scale]} convention as systems/market/experiments/E103.json y0.target. Accept the first reset with |price0 - 95.0| / 3.333 <= 1 (volume and depth untargeted: the volume reading is non-physical and flushes in ~20 steps, depth's y0 memory is ~40 steps). Price y0 memory lasts ~55-60 steps (memo sec. 1.4 twin head); starting near the r level (P1 t60-99 94.78; E103L t41-100 ~95) keeps that transient small."
+  },
+  "schedule": "(interest_rate 0.025, transaction_tax 0.0125) x 170 from t = 1 (lambda 0.25 on the corridor)",
+  "actions": [
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   },
+   {
+    "interest_rate": 0.025,
+    "transaction_tax": 0.0125
+   }
+  ],
+  "actions_sha256": "c3032cc92dea6f8218e8c84845a06144a3c7e4e3831579e445e62684ac70fb53",
+  "credits": 170,
+  "cap": 174,
+  "question": "From a fresh reset (price rerolled near the r level), where does the sustained on-corridor market price settle under lambda = 0.25 (interest 0.025, tax 0.0125): at the incumbent's saturated-filter level (~84.5) or on the E103L-derived level law of the built market_price_desat layers (~88.9 kinked / ~90.3 linear)?",
+  "why_170": "the fall from the r level (~95) spans 6-10.5 units vs <= 4.5 in the extension; onset delay with tax is 15-20 steps and the after-onset approach time constant ~20-50 steps (memo sec. 2; d06), so the residual is <= ~1 unit only from ~step 130: read window t 131-170",
+  "decision_rule": [
+   {
+    "metric": "N_fb = number of 'ok' rows with t in 131..170",
+    "threshold": "N_fb < 30",
+    "consequence": "void: no market_price_desat decision from this wave"
+   },
+   {
+    "metric": "L_fb = arithmetic mean of the observed 'price' over the 'ok' rows of the fresh run with t in 131..170; S_fb = OLS slope of price on t over the same rows",
+    "threshold": "L_fb >= 88.0 and not (S_fb < -0.04)",
+    "consequence": "Low-load law holds early in a run: Round-6 kinked-law rebuild with s refit on (E103L 0.5, E103L 0.78, this run 0.25) exactly as the extension rule, flagged 'early-run level only'; wave-2 decides whether a late-run check is still needed."
+   },
+   {
+    "metric": "L_fb = arithmetic mean of the observed 'price' over the 'ok' rows of the fresh run with t in 131..170; S_fb = OLS slope of price on t over the same rows",
+    "threshold": "L_fb <= 85.5 and not (S_fb > +0.04)",
+    "consequence": "Incumbent right at low load: keep st2; restrict any market_price_desat variant to lambda >= 0.35; lane A's deployed params not shipped."
+   },
+   {
+    "metric": "L_fb = arithmetic mean of the observed 'price' over the 'ok' rows of the fresh run with t in 131..170; S_fb = OLS slope of price on t over the same rows",
+    "threshold": "otherwise (85.5 < L_fb < 88.0 or the slope guard fires)",
+    "consequence": "inconclusive: wave-2 continues this fresh run's lambda-0.25 hold by up to 60 steps"
+   },
+   {
+    "metric": "s_hat = (94.983 - L_fb)/0.25",
+    "threshold": "only if L_fb >= 88.0: s_hat >= 20.13 (L_fb <= 89.95) vs < 20.13 (the fallback approaches from above, so the expected H1/H2 window values are 88.9-89.6 vs 90.3-91.2; 89.95 is the midpoint of the gap between them)",
+    "consequence": "same as the extension: kinked shape kept vs piecewise-linear level law through four holds"
+   },
+   {
+    "metric": "Dm_fb = mean observed depth over t in 61..170",
+    "threshold": "|Dm_fb - 66.07| <= 2.0 -> keep market_depth; Dm_fb >= 70.0 or <= 62.0 -> flag",
+    "consequence": "keep market_depth / flag market_depth for triage (refit the tax exponent with tax 0.0125)"
+   },
+   {
+    "metric": "Vm_fb = mean observed volume over t in 61..170",
+    "threshold": "Vm_fb <= 1.88 -> no excess; Vm_fb >= 1.95 -> excess persists",
+    "consequence": "keep market_trade_stock, H3 unbuilt / H3 becomes a Round-6 build candidate (t_min > 0.0125)"
+   }
+  ],
+  "forecast": {
+   "computed_at": "execution time, from the reset's initial observation, before any fallback step is sent",
+   "script": "reserve/wave1/market/forecast.py",
+   "script_sha256": "a4e03b341a59b969f5333dec65ec6c573cf0ab536fcc584c5549a7dc785f48d6",
+   "command": "cd <shadow-lab> && bash shadow/run.sh reserve/wave1/market/forecast.py --fallback-initial '{\"price\": P0, \"volume\": V0, \"depth\": D0}'",
+   "output": "reserve/wave1/market/forecast_fallback.json",
+   "models": {
+    "l2v0_pre_depth": {
+     "folder": "models/release/l2v0/market",
+     "folder_sha256": "169929f19e78909e2310d50bc22526ba43e31a6a4efcbb728a8fa64b646ddf73"
+    },
+    "r5A_price_desat_kinked": {
+     "folder": "reserve/wave1/market/candidates/r5A_price_desat_kinked",
+     "folder_sha256": "750c93dcc801562b0ef12201dcd006810ed8aef307a95f12cde07d45609098ba",
+     "base_folder": "models/release/best_public/market",
+     "base_folder_sha256": "0f60bbd1a83f092d526f53b2a94d1e4028d19b6752bd7248192df266c8222f2a",
+     "source_folder": "structure/r5/market/A",
+     "source_files_sha256": {
+      "deploy_params.json": "e0fb2bc26005ad498851a39e83ce020f53543bdc18a3a49fd3cc14ffc8d8ddaf",
+      "layer.py": "3a06269b5a75bacf158669e5ab7ca0191ce587044fbe0b731b20f343b673373a"
+     }
+    },
+    "r5B_price_desat_linear": {
+     "folder": "reserve/wave1/market/candidates/r5B_price_desat_linear",
+     "folder_sha256": "069fec6d49d084f74806bc60f668459c4597f3f85b106fa471946d680efe9244",
+     "base_folder": "models/release/best_public/market",
+     "base_folder_sha256": "0f60bbd1a83f092d526f53b2a94d1e4028d19b6752bd7248192df266c8222f2a",
+     "source_folder": "structure/r5/market/B",
+     "source_files_sha256": {
+      "deploy_params.json": "b2609c405adf1b52b512dc176684d9cef77546c05a4f0a7cdfa334ff1c933c89",
+      "layer.py": "91349f358edaa0a199f42b63560ab2550eceb7a7330172089effa8adf7ae2843"
+     }
+    },
+    "st1_prev_public": {
+     "folder": "models/release/st1/market",
+     "folder_sha256": "b4a2b69fcd9eaaa5f45a1ef28481080d1aefa8d5722d81d6dde81cd295d4a2ae"
+    },
+    "st2_best_public": {
+     "folder": "models/release/best_public/market",
+     "folder_sha256": "0f60bbd1a83f092d526f53b2a94d1e4028d19b6752bd7248192df266c8222f2a"
+    }
+   },
+   "notes": "same five model folders (hashes above; forecast.py asserts the st2 hash against models/best_known.json and the sealed candidate copies against their source sha256s). The st2/st1/l2v0 root is y0-blind for price (starts ~106 whatever the reset), and lane B's clip gate stays closed at lambda 0.25 until step ~387 from a reset, so r5B == st2 on this schedule; decisions use the observed level, not model scores."
+  }
+ },
+ "evidence": [
+  "structure/r5/r5_records.json",
+  "structure/r5/market/diag/d15_deploy_shape_and_reserve.json",
+  "structure/r5/market/diag/d06_recovery_compare.json",
+  "structure/r5/market/diag/d99_key_numbers.json",
+  "structure/r5/market/A/deploy_params.json",
+  "structure/r5/market/A/layer.py",
+  "structure/r5/market/A/predeclare.json",
+  "structure/r5/market/B/deploy_params.json",
+  "structure/r5/market/B/layer.py",
+  "structure/r5/market/B/predeclare.json",
+  "structure/r5/market/B/s04_long.json",
+  "structure/r4/judge_input/market_scout.json",
+  "lanes/sys_market/SYSTEM_RESEARCH_MEMO.md",
+  "systems/market/notes.md",
+  "systems/market/experiments/E103.json",
+  "data/runs/market/egplHGfE15iAsTeOgDxQ6deuEa854OvP.jsonl",
+  "structure/r6/friday/sweep/l1post_regate_market.json",
+  "models/best_known.json",
+  "models/release/best_public/market/model.json",
+  "models/release/st1/market/model.json",
+  "models/release/l2v0/market/model.json",
+  "static/kit_meta.json",
+  "static/market/brief.json",
+  "static/market/documents.json",
+  "structure/boot.py",
+  "src/recipes.py"
+ ]
+}

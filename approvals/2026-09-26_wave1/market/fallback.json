@@ -1,0 +1,700 @@
+{
+ "design_id": "W1-market-FB",
+ "system": "market",
+ "actions": [
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  },
+  {
+   "interest_rate": 0.025,
+   "transaction_tax": 0.0125
+  }
+ ],
+ "actions_sha256": "c3032cc92dea6f8218e8c84845a06144a3c7e4e3831579e445e62684ac70fb53",
+ "credits": 170,
+ "reroll": {
+  "accept": {
+   "price": [
+    91.66666666666667,
+    98.33333333333333
+   ]
+  },
+  "max_tries": 200
+ },
+ "reroll_note": "sealed: first reset with |price0 - 95| / 3.333 <= 1 (a strict box); 200 tries = E103L precedent",
+ "use_only_if": "the 1-step extension probe at t = 1151 is refused (the gateway will not continue run egplHGfE15iAsTeOgDxQ6deuEa854OvP without a reset). Nothing of the extension design is spent then.",
+ "source": "reserve/wave1/market/design.json fallback_fresh_reset (Shadow 5337c5d90d8ada68e3ef798b3b9f643a3adb0dbb, tag wave1-designs-sealed-2026-09-26)"
+}

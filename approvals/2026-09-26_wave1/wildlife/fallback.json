@@ -1,0 +1,683 @@
+{
+ "design_id": "W1-wildlife-FB",
+ "system": "wildlife",
+ "actions": [
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  }
+ ],
+ "actions_sha256": "7c0374f30d311e8a26f8a51ce589895d0d89f0c494070a635dfd174b5909fad3",
+ "credits": 130,
+ "reroll": {
+  "target": {
+   "prey_north": [
+    85.69789662524738,
+    26.047611781770325
+   ],
+   "predator_north": [
+    11.38184259089187,
+    4.773623071160579
+   ],
+   "prey_south": [
+    84.00069553979145,
+    19.49684762042589
+   ],
+   "predator_south": [
+    11.49075017066961,
+    4.903592264469578
+   ]
+  },
+  "tol": 1.0,
+  "max_tries": 80
+ },
+ "reroll_note": "sealed: optional census-median target, scale robust_sd/0.5, 80 tries (E103L rule); gw first-accept",
+ "use_only_if": "the gateway refuses to continue E103L at t=1151. The first extension step doubles as the 1-step continuation probe: continuation is confirmed only if the t=1151 row is 'ok' and continuous with t=1150 (both predators in [1.5, 3.0]; a reset reads predators 8-15; and |prey - prey(t=1150)| <= 20 in both regions). Otherwise stop the extension and use this fallback.",
+ "source": "reserve/wave1/wildlife/design.json fallback_fresh_reset (Shadow 5337c5d90d8ada68e3ef798b3b9f643a3adb0dbb, tag wave1-designs-sealed-2026-09-26)"
+}

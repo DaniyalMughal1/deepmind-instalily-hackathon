@@ -1,0 +1,1589 @@
+{
+ "design_id": "W1-epidemic",
+ "system": "epidemic",
+ "parent_run_id": "KnF2Hv-k7IQUk7WPSllwZSvwJveUmQGm",
+ "parent_exp_id": "E103L",
+ "start_t": 1151,
+ "actions": [
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  },
+  {
+   "school_closure": 0.0,
+   "mask_mandate": 0.0,
+   "vaccination_rate": 0.0
+  }
+ ],
+ "actions_sha256": "a522e344e565a297f170b26bad7d2c2e5e85e0260f4fd71e0f33362b8988ddc3",
+ "credits": 130,
+ "cap": 130,
+ "question": "Released to the reference recovery action r at t=1151, after the longest closure-heavy restriction of any run (t=877..1150), does epidemic follow the promoted st3 SEIRS path (rebound to ~172 cases near t=1193, then an undershoot below the ~103-case r level with the trough near t=1270 and a turn up by t=1280), l1v0's overdamped approach to a ~101-113 r level, or the larger, earlier rebound of the postponed-gathering backlog variants?",
+ "hypotheses": [
+  {
+   "id": "H1_seirs_none",
+   "statement": "The promoted st3 epidemic_seirs layer (one-group SEIRS, waning ~110 steps, no mechanism terms) is right late in the run: releasing to r after 274 steps of closure-heavy holds gives a rebound set by the susceptibles rebuilt under restriction, then a damped undershoot below the r level (r equilibrium 102.8 cases / 76.0 beds) with the trough near t=1270 and cases turning up again by t=1280.",
+   "predicted_signature": "[st3_best_public; forecast.json models.st3_best_public] daily_cases: max over t=1151..1230 = 172.14 at t=1193; mean over t=1251..1280 = 84.18; OLS slope over t=1266..1280 = 0.115 cases/step. hospital_load: max over t=1181..1250 = 118.03 at t=1213; mean over t=1251..1280 = 72.25. H1 is supported if the peak is in 157..180 (DR1), the trough mean <= 94 and the slope >= +0.05 (DR2). Evidence: in-sample st3 tracked the two earlier post-restriction rebounds to within 0.6-1.8 cases at the peak (truth 152.5 near t=460 vs 151.9; truth 161.7 near t=670 vs 159.9; reserve/wave1/epidemic/work/x2_prev_rholds.py on data/runs/epidemic/KnF2Hv-k7IQUk7WPSllwZSvwJveUmQGm.jsonl), but it ran 6-8 beds high on the hospital rise of those rebounds; out-of-run r_anchor section 0.9445 and recovery_ladder 0.9541 (structure/r4/epidemic/A/screen.json); r-equilibrium 102.8 stable across folds 102.1-104.0 (structure/r4/epidemic/A/work/r2_more.json); damped SEIRS oscillation with ~150-step period, trough 44 at t~85 and second peak 127 at t~170 in P1 (lanes/sys_epidemic/SYSTEM_RESEARCH_MEMO.md section 1.6)."
+  },
+  {
+   "id": "H2_overdamped_L1",
+   "statement": "The r-hold after a restriction relaxes without an undershoot toward a higher r level (~101-113 cases, the L1 class: r-hold 112/83 in the memo), i.e. the SEIRS oscillation is over-stated late in a run; the previous public-verified l1v0 embodies this.",
+   "predicted_signature": "[l1v0_previous_public; forecast.json models.l1v0_previous_public] daily_cases: max over t=1151..1230 = 141.37 at t=1195; mean over t=1251..1280 = 104.43; OLS slope over t=1266..1280 = -0.156 cases/step. hospital_load: max over t=1181..1250 = 100.23 at t=1222; mean over t=1251..1280 = 85.57. Discriminating reads: trough mean > 94 and slope <= -0.05 (still falling toward the r level, no turn). Evidence: memo section 2 'The equilibrium level under r' (L1 112/83 vs physics reference 102/76; no post-wave r-hold longer than 100 steps was ever observed) (lanes/sys_epidemic/SYSTEM_RESEARCH_MEMO.md); r-hold weight 40% of sustained and 76% of recovery steps (lanes/sys_epidemic/SYSTEM_RESEARCH_MEMO.md section 2; structure/r4/epidemic/diag/d20_reserve.json public_weight_proxy). Against: l1v0 under-predicted both earlier rebound peaks by 19-25 cases in-sample (133.0 vs 152.5; 136.7 vs 161.7)."
+  },
+  {
+   "id": "H3_backlog_C",
+   "statement": "Postponed gatherings (brief mechanism C, backlog accumulated under closure and released after reopening) are active: the longest closure exposure in any run (t=877..1150, closure 0.50-0.88) releases extra transmission, so the rebound is larger and earlier than H1.",
+   "predicted_signature": "[seirs_mechC_lane; forecast.json models.seirs_mechC_lane] daily_cases: max over t=1151..1230 = 188.47 at t=1190; mean over t=1251..1280 = 82.39; OLS slope over t=1266..1280 = 0.274 cases/step. hospital_load: max over t=1181..1250 = 127.23 at t=1210; mean over t=1251..1280 = 69.49. [seirs_mechAC_lane; forecast.json models.seirs_mechAC_lane] daily_cases: max over t=1151..1230 = 191.01 at t=1191; mean over t=1251..1280 = 79.87; OLS slope over t=1266..1280 = 0.247 cases/step. hospital_load: max over t=1181..1250 = 128.77 at t=1211; mean over t=1251..1280 = 68.64. Discriminating read: peak >= 180 cases, 2-3 steps earlier than H1. Evidence: lane all-run fits kC 0.080 (release ~148 steps) and AC kC 0.085 (~113 steps), in-sample dBIC -173 (C) and -385 (AC) but no out-of-run gain (lanes/sys_epidemic/m2_mech_none_A_B_C_AB_AC_BC_ABC.json; lanes/sys_epidemic/m3_mech_hol.json; lanes/sys_epidemic/SYSTEM_RESEARCH_MEMO.md section 3); r4/A sensitivity variants mech_C / mech_AC FC1000 -0.004 / +0.0008 vs primary -0.0084 (structure/r4/epidemic/A/work/r1_robust.json); the memo saw no rebound burst after 15-30 step closures, which is why a 274-step exposure is the test."
+  }
+ ],
+ "decision_rule": [
+  {
+   "id": "DR0_probe_continuity",
+   "metric": "observed daily_cases at t=1151 (the first extension step, action r; cases respond to actions only from lag 2, so this reading is set by the t<=1150 state)",
+   "threshold": "continuation if 57.5 <= C_1151 <= 67.5 (linear extrapolation of t=1146..1150 gives 62.52; st3 forecast 62.21); any reset reading is >= 101.4 (census min). hospital_load at t=1151 reported (extrapolation 45.81), not used.",
+   "consequence": "inside: continue the 130-step schedule. Outside, or the gateway refuses the step: stop, the extension is treated as refused; run fallback_fresh_reset (129 steps, so probe + fallback <= 130 credits)."
+  },
+  {
+   "id": "DR1_rebound_peak",
+   "metric": "max observed daily_cases over t=1151..1230 (and its t); S_X = mean per-step score over t=1151..1280 for X in forecast.json (holdout_triage formula)",
+   "threshold": ">= 180 (midpoint of H1 172.14 and H3 188.47); 157..180 (H1 region); < 157 (midpoint of H1 and l1v0 141.37)",
+   "consequence": ">= 180 AND max(S_seirs_mechC_lane, S_seirs_mechAC_lane) - S_st3 >= 0.005: build the backlog variant in Round 6 (epidemic_seirs mech C or AC, the existing r4/A sensitivity variant, refit on all real rows incl. the extension, gated vs st3; the lane fits' score on this extension is their out-of-sample evidence). >= 180 without that score advantage: flag promoted layer epidemic_seirs for triage (rebound under-predicted, no existing variant explains it); Round 6 refit on all rows + extension and re-gate. 157..180: keep incumbent st3 (mechanism set none), no mechanism build; record C unsupported at the largest closure exposure. < 157: flag epidemic_seirs for triage (rebound after long closure+vaccination over-predicted: S rebuild under restriction too fast); Round 6 refit on all rows + extension and re-gate."
+  },
+  {
+   "id": "DR2_post_rebound_undershoot",
+   "metric": "trough = mean observed daily_cases over t=1251..1280; turn = OLS slope (cases/step) of observed daily_cases over t=1266..1280",
+   "threshold": "oscillatory if trough <= 94 AND turn >= +0.05; overdamped if trough > 94 AND turn <= -0.05; otherwise ambiguous (94 = midpoint of H1 84.18 and H2 104.43)",
+   "consequence": "oscillatory: keep st3 r-dynamics (no damping/r-level correction); wave-2 does NOT extend the r-hold, the remaining epidemic reserve goes to the next question. overdamped: flag promoted layer epidemic_seirs for triage (r-hold dynamics); wave-2 design = continue this r-hold with the remaining epidemic reserve (~70 steps, to t~1350) to read the settled level; Round 6: SEIRS refit with the extension rows, and the memo section 9.3 hybrid (SEIRS + small L1 residual) only if it beats st3 on this extension. ambiguous: wave-2 continues the r-hold ~70 steps."
+  },
+  {
+   "id": "DR3_r_level_refit",
+   "metric": "r_eq = mean daily_cases over t=3001..4000 of a 4000-step constant-r forecast from the census-median initial (165.85, 42.92) by structure/r4/epidemic/A/layer.fit (unchanged: mech none, log loss, 8 starts, seed 0) refitted on all 6 real runs with E103L extended to 1280 rows (header actions + the 130 extension actions, observed rows appended); only evaluated if DR2 is not 'overdamped'",
+   "threshold": "|r_eq - 102.8| >= 3.0 cases (fold spread of the current fit is 102.1-104.0)",
+   "consequence": ">= 3.0: Round 6 gate the refit as an st3-refit candidate (r level moved by real late data); < 3.0: r level stands at ~103 cases, keep st3 parameters, no build. Under H1 the predicted value is 102.8 +/- 1 (r2_more.json fold equilibria)."
+  },
+  {
+   "id": "DR4_bed_identity_late",
+   "metric": "RMSE (beds) of the one-step identity residual H_t - (1-invT) H_(t-1) - a C_(t-1-d) over t=1151..1280 with observed values and the deployed st3 identity a=0.0525, invT=0.0709, d=7 (lags into t<=1150 use the logged rows)",
+   "threshold": "<= 0.80 holds; > 1.00 broken (in-sample truth: 0.389 on E103L t>=121 uncapped; 0.451 / 0.522 on the two earlier post-restriction r-holds)",
+   "consequence": "<= 0.80: keep the derived-hospital structure (identity holds past t=1150). > 1.00: flag the epidemic_seirs hospital derivation for triage; Round 6 refit the identity with the extension rows and test the closure-augmented admissions form (lanes/sys_epidemic/s1_identity.json closure_aug) on folds. Between: report only."
+  },
+  {
+   "id": "DR5_late_horizon_calibration",
+   "metric": "S_st3 = mean per-step score of st3_best_public over t=1151..1280 (holdout_triage formula)",
+   "threshold": "< 0.92 degraded (below the worst out-of-run E103L section of the short-run SEIRS fit, aprbs 0.9367, structure/r4/epidemic/A/screen.json); >= 0.93 calibrated; 0.92..0.93 report only",
+   "consequence": "< 0.92: flag promoted layer epidemic_seirs for triage (late-horizon degradation beyond t=1150; slow state not captured) and require the Round-6 refit (DR1/DR3) to include the extension rows before any further epidemic upload. >= 0.93: keep, no action. Predicted: truth=st3_best_public: 1.0, truth=l1v0_previous_public: 0.835, truth=seirs_mechA_lane: 0.9716, truth=seirs_mechC_lane: 0.9229, truth=seirs_mechAC_lane: 0.9156."
+  }
+ ],
+ "holdout_triage": {
+  "metric": "mean over t=1151..1280 of the per-step score 0.5*(1/(1+|e_cases|/sigma_cases) + 1/(1+|e_beds|/sigma_beds)) on the layer's own observables (epidemic_seirs replaces both)",
+  "sigma": {
+   "daily_cases": 100.56426100233132,
+   "hospital_load": 40.29111857963267
+  },
+  "sigma_source": "boot.sd_for('epidemic')['sigma'] = recipes.system_data(...)['sigma'] (pooled SD of all real runs)",
+  "promoted": {
+   "label": "st3_best_public",
+   "folder": "models/release/best_public/epidemic",
+   "folder_sha256": "fd4ca71ed91cbb2142ba1fcd53d959456477d187d8a02f437b0a85582449bb8c",
+   "public": 0.7257
+  },
+  "previous_public_verified": {
+   "label": "l1v0_previous_public",
+   "folder": "models/release/l1v0/epidemic",
+   "folder_sha256": "4928589e8675dbbc9ce37f146bedff58db86a8957087d13a6ee87ea56da397f1",
+   "public": 0.5621
+  },
+  "flag_threshold": 0.02,
+  "rule": "flag epidemic_seirs (st3) for triage if S_st3 < S_l1v0 - 0.02",
+  "predicted_if_truth_is": {
+   "st3_best_public": {
+    "S_st3": 1.0,
+    "S_l1v0": 0.835
+   },
+   "l1v0_previous_public": {
+    "S_st3": 0.835,
+    "S_l1v0": 1.0
+   },
+   "seirs_mechA_lane": {
+    "S_st3": 0.9716,
+    "S_l1v0": 0.8281
+   },
+   "seirs_mechC_lane": {
+    "S_st3": 0.9229,
+    "S_l1v0": 0.793
+   },
+   "seirs_mechAC_lane": {
+    "S_st3": 0.9156,
+    "S_l1v0": 0.7849
+   }
+  },
+  "note": "the extension is a genuine holdout for every model: no model saw t>1150, and the lane mechanism fits and st3 were fitted on the same 1800 real rows; also report S for every forecast.json model"
+ },
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "b2fcd4430b5ee9b2002d443777d39e39171ef99a12e6dd3bdc7f975cadb34ff8",
+ "fallback_fresh_reset": {
+  "design_id": "W1-epidemic-FB",
+  "use_only_if": "DR0 fails (extension refused by the gateway, or the first step is not continuous with t=1150)",
+  "start": "fresh reset",
+  "reroll": {
+   "target": {
+    "daily_cases": [
+     165.85017880305693,
+     131.93574551931633
+    ],
+    "hospital_load": [
+     42.92045930555912,
+     26.72111950095056
+    ]
+   },
+   "target_rule": "src/schedules.reroll_target (census median, scale robust_sd/0.5), best of up to 16 resets (E103L precedent: 16 tries, distance 1.169)",
+   "optional": true
+  },
+  "actions": [
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 1.0,
+    "mask_mandate": 1.0,
+    "vaccination_rate": 0.003
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   },
+   {
+    "school_closure": 0.0,
+    "mask_mandate": 0.0,
+    "vaccination_rate": 0.0
+   }
+  ],
+  "actions_sha256": "99861f4db8b355f2af6d735d50fcbe5da6e3dc876d470cb8de6b212fb7c02c24",
+  "credits": 129,
+  "cap": 130,
+  "credits_note": "129 so that a spent probe step + the fallback stays <= 130",
+  "question": "From a fresh reset, if the first wave is held under the reference pulse p for 40 steps and then released to r (t=41..129), is the release rebound with barely-depleted susceptibles and the undershoot after it the st3 SEIRS path (peak ~210 near t=62, beds ~144 near t=79, cases falling below the ~103 r level by t~110), the smaller backlog-variant rebound (~198-200), or l1v0's no-rebound path (~148 at t=41, then ~100-110)? This is the extension's question (behaviour after combined restriction, then the r level) at the only horizon a fresh reset can reach in 129 steps.",
+  "hypotheses_at_census_median_ILLUSTRATIVE": {
+   "st3_best_public": {
+    "maxC_t1_40": 193.07,
+    "peakC_t41_100": 209.49,
+    "peakC_at_t": 62,
+    "peakH_t41_129": 144.02,
+    "peakH_at_t": 79,
+    "meanC_t101_129": 87.13,
+    "slopeC_t115_129": -0.613,
+    "S_st3_if_truth": 1.0,
+    "S_l1v0_if_truth": 0.615
+   },
+   "l1v0_previous_public": {
+    "maxC_t1_40": 379.75,
+    "peakC_t41_100": 148.38,
+    "peakC_at_t": 41,
+    "peakH_t41_129": 132.11,
+    "peakH_at_t": 41,
+    "meanC_t101_129": 97.94,
+    "slopeC_t115_129": 0.805,
+    "S_st3_if_truth": 0.615,
+    "S_l1v0_if_truth": 1.0
+   },
+   "seirs_mechA_lane": {
+    "maxC_t1_40": 194.34,
+    "peakC_t41_100": 207.11,
+    "peakC_at_t": 63,
+    "peakH_t41_129": 143.19,
+    "peakH_at_t": 81,
+    "meanC_t101_129": 89.85,
+    "slopeC_t115_129": -0.711,
+    "S_st3_if_truth": 0.9755,
+    "S_l1v0_if_truth": 0.6126
+   },
+   "seirs_mechC_lane": {
+    "maxC_t1_40": 198.26,
+    "peakC_t41_100": 200.01,
+    "peakC_at_t": 62,
+    "peakH_t41_129": 138.8,
+    "peakH_at_t": 79,
+    "meanC_t101_129": 88.59,
+    "slopeC_t115_129": -0.569,
+    "S_st3_if_truth": 0.956,
+    "S_l1v0_if_truth": 0.6279
+   },
+   "seirs_mechAC_lane": {
+    "maxC_t1_40": 199.32,
+    "peakC_t41_100": 198.28,
+    "peakC_at_t": 63,
+    "peakH_t41_129": 138.19,
+    "peakH_at_t": 80,
+    "meanC_t101_129": 91.36,
+    "slopeC_t115_129": -0.673,
+    "S_st3_if_truth": 0.9515,
+    "S_l1v0_if_truth": 0.6246
+   },
+   "st3_capqueue_r4B": {
+    "maxC_t1_40": 193.07,
+    "peakC_t41_100": 209.49,
+    "peakC_at_t": 62,
+    "peakH_t41_129": 144.02,
+    "peakH_at_t": 79,
+    "meanC_t101_129": 87.13,
+    "slopeC_t115_129": -0.613,
+    "S_st3_if_truth": 0.9977,
+    "S_l1v0_if_truth": 0.6168
+   }
+  },
+  "hypotheses_note": "illustrative values at the census-median reset (165.85, 42.92); the sealed fallback forecast is recomputed from the actual reset reading before the first fallback step, and the decision rules below are nearest-forecast rules so they do not depend on these numbers",
+  "decision_rule": [
+   {
+    "id": "FR1_release_rebound",
+    "metric": "max observed daily_cases over t=41..100 and its t",
+    "threshold": "nearest class by |obs peak - forecast peak| among {st3_best_public, seirs_mechA_lane}, {seirs_mechC_lane, seirs_mechAC_lane}, {l1v0_previous_public}, all forecast from the actual reset reading; decisive only if the nearest class member beats every member of the other classes by >= 3 cases (at the census median: 209.5/207.1 vs 200.0/198.3 vs 148.4)",
+    "consequence": "st3 or A nearest: keep st3, no mechanism build. C or AC nearest AND S_C or S_AC - S_st3 >= 0.005 over t=1..129: Round 6 build the backlog variant (as DR1). l1v0 nearest: flag promoted layer epidemic_seirs for triage (SEIRS susceptible hysteresis wrong)."
+   },
+   {
+    "id": "FR2_post_rebound_level",
+    "metric": "mean observed daily_cases over t=101..129 and OLS slope over t=115..129",
+    "threshold": "nearest of st3_best_public vs l1v0_previous_public by |mean error| (forecasts from the actual reset reading); decisive only if the distances differ by >= 5 cases",
+    "consequence": "st3 nearest: keep st3 r-dynamics. l1v0 nearest: flag epidemic_seirs for triage and wave-2 = the extension question again if the gateway later allows it, else an r-hold continuation of this fallback run."
+   },
+   {
+    "id": "FR3_triage",
+    "metric": "S_st3 and S_l1v0 over t=1..129 and over t=41..129 (holdout_triage formula)",
+    "threshold": "flag if S_st3 < S_l1v0 - 0.02 on either window",
+    "consequence": "flag promoted layer epidemic_seirs for triage before any further epidemic upload."
+   }
+  ],
+  "forecast": {
+   "computed": "at execution time from the reset's initial observation, before any fallback step is sent",
+   "script": "reserve/wave1/epidemic/forecast.py --fallback '<initial json>' --out reserve/wave1/epidemic/fallback_forecast_<run_id>.json (129 rows, t=1..129)",
+   "script_sha256": "24c5ebd6822c566d7fd9239ea7b38ba78c1378694b9ddb93ba87eaa1fe0a2b49",
+   "models": {
+    "st3_best_public": {
+     "folder": "models/release/best_public/epidemic",
+     "folder_sha256": "fd4ca71ed91cbb2142ba1fcd53d959456477d187d8a02f437b0a85582449bb8c"
+    },
+    "l1v0_previous_public": {
+     "folder": "models/release/l1v0/epidemic",
+     "folder_sha256": "4928589e8675dbbc9ce37f146bedff58db86a8957087d13a6ee87ea56da397f1"
+    },
+    "seirs_mechA_lane": {
+     "folder": "reserve/wave1/epidemic/candidates/seirs_mechA_lane",
+     "folder_sha256": "5b5407143327216c3a7dcf73187e03c2481ed3169a344f56d74cbae5c71d0d27"
+    },
+    "seirs_mechC_lane": {
+     "folder": "reserve/wave1/epidemic/candidates/seirs_mechC_lane",
+     "folder_sha256": "3344363753c187290fc46c3231953e21235a968fcf6bc3cd1dc3f8152a176bf7"
+    },
+    "seirs_mechAC_lane": {
+     "folder": "reserve/wave1/epidemic/candidates/seirs_mechAC_lane",
+     "folder_sha256": "514ed5d644eecb7efbc328cd64aefda7824516ae6a8d6d3046e53d193dd8bf5c"
+    },
+    "st3_capqueue_r4B": {
+     "folder": "models/release/best_public/epidemic + structure/r4/epidemic/B/layer.py",
+     "folder_sha256": "fd4ca71ed91cbb2142ba1fcd53d959456477d187d8a02f437b0a85582449bb8c",
+     "layer_sha256": "f4a4fed446c3fea2c9aff43dd53847e80a1bd390e91961f7c109f4773568acce",
+     "params_sha256": "0e5c3fe31e15ddb9c8a10748a27944c7bdbe4b1e9a0f0a684510e34892122016"
+    }
+   },
+   "illustrative_file": "reserve/wave1/epidemic/fallback_forecast_census_median_ILLUSTRATIVE.json (census-median initial; NOT the sealed fallback forecast)"
+  }
+ },
+ "evidence": [
+  "data/runs/epidemic/KnF2Hv-k7IQUk7WPSllwZSvwJveUmQGm.jsonl",
+  "lanes/sys_epidemic/SYSTEM_RESEARCH_MEMO.md",
+  "systems/epidemic/notes.md",
+  "structure/r4/epidemic/A/screen.json",
+  "structure/r4/epidemic/A/work/r2_more.json",
+  "structure/r4/epidemic/A/work/r1_robust.json",
+  "structure/r4/judge_input/epidemic_A.json",
+  "structure/r4/judge_input/epidemic_B.json",
+  "lanes/sys_epidemic/m2_mech_none_A_B_C_AB_AC_BC_ABC.json",
+  "lanes/sys_epidemic/m3_mech_hol.json",
+  "structure/r4/epidemic/diag/d20_reserve.json",
+  "lanes/sys_epidemic/s1_identity.json",
+  "structure/r6/friday/epidemic_capqueue/e02_folds.log",
+  "structure/r6/friday/epidemic_capqueue/e03_stress.log",
+  "structure/r6/friday/epidemic_capqueue/e01_gate.json",
+  "structure/r4/epidemic/A/layer.py",
+  "structure/r4/epidemic/B/layer.py",
+  "lanes/sys_epidemic/m2_mech.py",
+  "reserve/wave1/epidemic/work/x2_prev_rholds.py",
+  "reserve/wave1/epidemic/work/x6_checks.py",
+  "structure/r4/epidemic/A/predeclare.json",
+  "structure/r4/epidemic/B/deploy_layer_params.json",
+  "models/best_known.json",
+  "static/kit_meta.json",
+  "static/census_summary.json",
+  "static/epidemic/brief.json",
+  "static/epidemic/documents.json",
+  "reserve/wave1/epidemic/candidates_parity.json"
+ ]
+}

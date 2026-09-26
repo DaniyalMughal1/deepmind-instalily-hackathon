@@ -1,0 +1,1638 @@
+{
+ "design_id": "W1-wildlife",
+ "system": "wildlife",
+ "parent_run_id": "jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF",
+ "parent_exp_id": "E103L",
+ "start_t": 1151,
+ "actions": [
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 8.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 0.0,
+   "habitat_protection": 1.0,
+   "corridor_access": 0.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  },
+  {
+   "hunting_quota": 7.0,
+   "habitat_protection": 0.1,
+   "corridor_access": 1.0
+  }
+ ],
+ "actions_sha256": "7c0374f30d311e8a26f8a51ce589895d0d89f0c494070a635dfd174b5909fad3",
+ "credits": 130,
+ "cap": 130,
+ "question": "Continuing E103L from t=1151, after a 61-step harvest-dominated crash at (hunting_quota 8, habitat_protection 1, corridor_access 0) do prey settle at a protected refuge or collapse to the ~7.4-8 harvest floor, and after 62 exact-r steps is the system back at the history-free r equilibrium (prey within 3% of K and an exact-p response equal to the P1/E103L twin), as the promoted wildlife_rtail and wildlife_restart layers (H=62) assume?",
+ "hypotheses": [
+  {
+   "id": "HB1_refuge",
+   "statement": "Under full protection with the corridor closed, harvest becomes exposure-limited at low prey (harvest = min(q, e(h)X); memo sec. 3 and 8.3, R5 diag H3) and prey settle at an interior protected refuge above the harvest floor in both regions.",
+   "predicted_signature": "DR1 classifier (per region, with t = 1150 + crash step: m = mean prey over t=1202..1211 (steps 52-61); b = OLS slope of prey on t over t=1192..1211 (steps 42-61); exponential-approach fit y = a + c*exp(-s/tau) on t=1172..1211 (steps 22-61; grid a over linspace(0, min(y)-0.05, 400), OLS of log(y-a) on s, minimum SSE; the work/w01_refs.py fit); asymptote A = m if b >= -0.05 per step (settled or rising), else A = a if tau <= 80, else A undefined. Region classes: north REFUGE if 18 <= m <= 60 and 15 <= A <= 60; south REFUGE if 10 < m <= 50 and 10 <= A <= 50; FLOOR if m <= 12 (north) / m <= 10 (south); north NO_CRASH if m > 60 (evaluate.py dr1_classify)) returns REFUGE in both regions: north m about 30-40 with A about 25-35, south m about 13-20 with A about 12-18. Anchor: the same classifier on the real analog E103L t=877-983 at (6.92, 1, 0.75), at the same crash steps, gives m 33.5/14.5, A 27.5/14.0 (e-fold 28/13), REFUGE; the block ended 27.1/12.1 at step 107 with a full-block fit asymptote 25.3/12.0. Corridor 0 removes that block's corridor loss, so the level should be at or above the analog. Power (0.5% noise, <shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json): analog-fit truth -> REFUGE 1.00; slides to the floor with e-fold 60-200 -> REFUGE <= 0.015 (AMBIGUOUS otherwise). Evidence: <shadow-lab>/data/runs/wildlife/jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF.jsonl (t=877-983), <shadow-lab>/reserve/wave1/wildlife/work/w01_refs.json (analog_692_1_075), <shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json (dr1_*), <shadow-lab>/lanes/sys_wildlife/SYSTEM_RESEARCH_MEMO.md sec. 2, <shadow-lab>/structure/r5/r5_records.json (diag hypotheses H3)."
+  },
+  {
+   "id": "HB2_floor",
+   "statement": "Quota harvest keeps removing prey down to the same harvest floor seen under the pulse action p; protection gives no refuge.",
+   "predicted_signature": "prey_north mean t=1202-1211 <= 12 and prey_south mean t=1202-1211 <= 10 (DR1 FLOOR in both regions), flat at the floor seen under exact p (P1 t=241-260: 7.95/8.29) and under near-p (6.92, 0.12, 0.73) (E103L t=1017-1026: 7.76/7.75); all-run minimum 7.39; reached within about 40 steps as under p (the P1 crash shape classifies FLOOR 1.00). Evidence: <shadow-lab>/lanes/sys_wildlife/SYSTEM_RESEARCH_MEMO.md sec. 1.2, <shadow-lab>/data/runs/wildlife/z0AMkaZPGW7fsXoPbpvH7DumLCI4YK6l.jsonl (t=201-260), <shadow-lab>/data/runs/wildlife/jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF.jsonl (t=984-1026), <shadow-lab>/reserve/wave1/wildlife/work/w01_refs.json (p_floor), <shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json."
+  },
+  {
+   "id": "HB0_incumbent_plateau",
+   "statement": "Promoted chain view: the l2v0 root sees only the corridor coordinate, (8,1,0) maps to lambda = 0.381 (an interior point), so prey stay on a high plateau.",
+   "predicted_signature": "Sealed st4/st2 forecast: prey 114.6/93.4 (mean t=1151-1160) and 106.9/86.1 (mean t=1202-1211); R4 scout: incumbent (8,1,0) steady state 98.3/78.5. Falsified if prey_north mean t=1202-1211 < 60 (DR1 NO_CRASH otherwise). Evidence: <shadow-lab>/reserve/wave1/wildlife/forecast.json, <shadow-lab>/structure/r4/judge_input/wildlife_scout.json."
+  },
+  {
+   "id": "HB3_quota_onset",
+   "statement": "Harvest per region equals the quota while prey are abundant (memo identity 1, verified at q=7 only), now at q=8.",
+   "predicted_signature": "Crash onset from 101.3/82.3 at t=1150: mean prey over t=1151-1160 in [65, 90] (N) and [45, 70] (S) (per-control models l1v0 80.9/55.6, l2v1 80.2/57.5; the (7,1,0) oat analog E103L t=787-796 averaged 25/25.5 below its start). Differential mass balance (north, DR6, information only): dH = Hq8 - Hq7_ref, both with the same regrowth curve g from the extension rest, Hq7_ref on the sealed q=7 reference E101B t=32-55. Expected qualifying crash rows: about 8, t=1158-1165 at X about 74 down to 51 (crash forecasts l1v0/l2v1). X-matched expectation (<shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json dr6.reading_guide; review 2): the q=7 null at that X is -1.23 to -0.03 (E101B rows at X 50-75 against the whole reference, over the 10 real regrowth curves); the two real q=7 blocks differ by -1.63 to -1.27 at matched X 77-106 (late E103L oat minus E101B, which sits inside the start-up memory window, memo sec. 1.7); in-transit arrivals lower Hq8 by 0.28-0.5. A true harvest of 8 therefore reads -0.73 to +0.69 with an E101B-like state and -2.32 to -0.60 with a late-run (oat-like) state, the more likely one (assuming the gap measured at X 77-106 carries to X 51-74); a true 7 reads -3.32 to -1.60 (oat-like). The ranges overlap, so dH cannot separate 8 from 7 or detect exposure limitation; it is reported with its per-g spread and carries no consequence. Evidence: <shadow-lab>/lanes/sys_wildlife/SYSTEM_RESEARCH_MEMO.md sec. 1.3, 1.5, 1.7 and sec. 5 identity 1, <shadow-lab>/data/runs/wildlife/jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF.jsonl (t=787-801), <shadow-lab>/data/runs/wildlife/wmhIIForTqTS598Sj8y-B2nOQyCqUUiv.jsonl (t=31-55), <shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json (dr6), <shadow-lab>/reserve/wave1/wildlife/forecast.json, <shadow-lab>/reserve/wave1/wildlife/review/REVIEW2.md (X-matched DR6 analysis)."
+  },
+  {
+   "id": "HB4_below_floor",
+   "statement": "Per-control L1 / L2v1 prey channels: sustained heavy hunting drives south prey below the observed floor toward extinction.",
+   "predicted_signature": "prey_south mean t=1202-1211 < 7.0 (sealed l2v1_alt 0.00, l1v0_alt 3.18). Falsified by a mean >= 7.0. Evidence: <shadow-lab>/lanes/sys_wildlife/SYSTEM_RESEARCH_MEMO.md sec. 6 (L1 extinction, eq_p 0/0), <shadow-lab>/reserve/wave1/wildlife/forecast.json."
+  },
+  {
+   "id": "HA1_state_history_free",
+   "statement": "After a 62-step exact-r rest that follows a harvest crash just over 60 steps, the state is back at the history-free r equilibrium, as wildlife_rtail (prey = K for s >= 62) and wildlife_restart (l2v0 memory reset at s >= 62) assume. This tests the lower edge of the risk regime; the ~100-step crash regime of R4 (>= 100), diag H3 (115) and lane B (95/75) stays open.",
+   "predicted_signature": "prey_north(t=1273)/121.155 - 1 and prey_south(t=1273)/96.800 - 1 within +-0.03, and the same for the mean over t=1269-1273 (P1 after its 60-step p crash: +0.029/+0.022 at s=62; its linear trend over s=53-72 gives +0.045..+0.033 (N) at s=58-62, so P1-like physics sits on the band edge: P(d3 > 0.03) 0.79); predators mean t=1269-1273 = 2.35/2.34 +- 0.07 (memo corridor rule). Evidence: <shadow-lab>/data/runs/wildlife/z0AMkaZPGW7fsXoPbpvH7DumLCI4YK6l.jsonl (t=261-350), <shadow-lab>/models/release/best_public/wildlife/model.json (K, H), <shadow-lab>/structure/r5/r5_records.json (lane B risks 3, verifier falsification 6), <shadow-lab>/reserve/wave1/wildlife/work/w01_refs.json, <shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json (dr3_*)."
+  },
+  {
+   "id": "HA2_food_bank_persists",
+   "statement": "A post-crash food bank (memo mechanism A, gated by time below about 30 prey) is still charged at s=62, so prey remain outside the 3% band.",
+   "predicted_signature": "prey outside +-0.03 of K at t=1273 and on the t=1269-1273 mean, with an overshoot peak >= +0.30 K at s about 25-45 (t about 1236-1256) in each region with n30 >= 40 (P1: n30 57/59 -> peak +0.45/+0.50 at s=34-38, still +0.029/+0.022 at s=62). Evidence: <shadow-lab>/lanes/sys_wildlife/SYSTEM_RESEARCH_MEMO.md sec. 5 identity 5, <shadow-lab>/lanes/sys_wildlife/s08_mech.py (n30 definition), <shadow-lab>/structure/r5/r5_records.json (lane B downside)."
+  },
+  {
+   "id": "HA3_response_history_free",
+   "statement": "The exact-p response after the 62-step rest equals the P1/E103L exact-p twin (both taken after >= 100 exact-r steps): wildlife_restart's response premise holds at H=62 after a crash of about 60 steps (the lower edge of lane B's unverified regime; the ~100-step crash regime stays open).",
+   "predicted_signature": "probe prey t=1274-1280 within MAE <= 3.0 (N) / 2.5 (S) units of the twin mean N [105.3, 91.6, 80.0, 71.0, 61.6, 53.9, 47.6], S [83.2, 70.9, 60.8, 52.1, 45.0, 38.7, 33.2] (P1 t=201-207 and E103L t=601-607 differ by at most 1.17/0.63). Sealed forecasts: st4 (restart) probe MAE vs twin 4.8/4.3 units; st2 (no restart) 40.5/26.6; st4-st2 separation 25-41 (N) and 16-26 (S) units per probe step. Evidence: <shadow-lab>/reserve/wave1/wildlife/work/w01_refs.json (twin_*), <shadow-lab>/reserve/wave1/wildlife/forecast.json, <shadow-lab>/structure/r5/r5_records.json (diag residual_structure 3, lane B F1)."
+  },
+  {
+   "id": "HA4_response_memory",
+   "statement": "The crash leaves memory that the exact-p response still carries at s=62 (the unreset l2v0 slow-filter view, st2).",
+   "predicted_signature": "probe prey MAE vs the twin mean >= 8 units in either region, displaced toward st2's slower fall (st2 probe N 127.0 -> 96.9, S 96.3 -> 66.3). Evidence: <shadow-lab>/reserve/wave1/wildlife/forecast.json (st2_prev_public), <shadow-lab>/structure/r5/r5_records.json (lane B downside)."
+  },
+  {
+   "id": "HA5_threshold_food_bank",
+   "statement": "Post-rest overshoot is set by the number of steps with prey below about 30 (memo identity 5; R5 lane A threshold food bank), not by a smooth food stock charged at moderate prey.",
+   "predicted_signature": "For each region, n30 = count of t=1151-1273 with prey < 30 (memo s08 definition: crash plus rest). n30 >= 40 -> peak over t=1212-1273 of prey/K - 1 >= 0.30; n30 <= 5 -> peak <= 0.10. Memo table: n30 57/59 -> +0.45/+0.50; 21/22 -> +0.34/+0.37; 5/13 -> +0.02/+0.07; 0 -> +0.01/+0.02. The smooth food-stock law (R5 lane A wildlife_rrest) predicted a false +0.11/+0.17 overshoot after a moderate-prey hold with n30 = 0. Evidence: <shadow-lab>/lanes/sys_wildlife/SYSTEM_RESEARCH_MEMO.md sec. 5, <shadow-lab>/structure/r5/r5_records.json (lane A falsification (a))."
+  },
+  {
+   "id": "HP1_predators_corridor_only",
+   "statement": "Predators depend almost only on the corridor (memo sec. 1.6 rule, R2 0.89/0.94); hunting and a prey crash do not move them. Alternative (diag error_by_observable 7): starvation coupling when prey_S < 20.",
+   "predicted_signature": "Memo rule (coefficients in <shadow-lab>/lanes/sys_wildlife/tests_mechanisms.json): predators mean t=1192-1211 2.33/2.25 +- 0.10 (rule rmse 0.063/0.054 on E103L t>=150); t=1151-1160 2.11/2.03; probe t=1274-1280 2.15/2.10. Starvation alternative: predator_south <= rule - 0.10 over t=1192-1211 while prey_south < 20. Evidence: <shadow-lab>/lanes/sys_wildlife/SYSTEM_RESEARCH_MEMO.md sec. 1.6, <shadow-lab>/reserve/wave1/wildlife/work/w01_refs.json (pred_rule_ext), <shadow-lab>/structure/r5/r5_records.json (diag)."
+  }
+ ],
+ "decision_rule": [
+  {
+   "metric": "DR1: per region, with t = 1150 + crash step: m = mean prey over t=1202..1211 (steps 52-61); b = OLS slope of prey on t over t=1192..1211 (steps 42-61); exponential-approach fit y = a + c*exp(-s/tau) on t=1172..1211 (steps 22-61; grid a over linspace(0, min(y)-0.05, 400), OLS of log(y-a) on s, minimum SSE; the work/w01_refs.py fit); asymptote A = m if b >= -0.05 per step (settled or rising), else A = a if tau <= 80, else A undefined. Region classes: north REFUGE if 18 <= m <= 60 and 15 <= A <= 60; south REFUGE if 10 < m <= 50 and 10 <= A <= 50; FLOOR if m <= 12 (north) / m <= 10 (south); north NO_CRASH if m > 60 (evaluate.py dr1_classify). rows are the observed extension 'ok' rows; t is the long-run step index (extension step k = t - 1150)",
+   "threshold": "REFUGE: north REFUGE and south REFUGE",
+   "consequence": "Round 6: build the regime-restricted H3 refuge prey layer (holds with hunting_quota >= 5 and habitat_protection >= 0.9; X(t+1) = X + g(X) - min(q, e_h X)) with e_h and the refuge level fitted per region on these extension rows as a training run, E103L t=877-983 as its out-of-run check, incumbent chain everywhere else; pre-declare before any gate score. A REFUGE region with slope b < -0.15 per step over t=1192..1211 (evaluate.py level_provisional) gives only an upper bound A on the settled level (61 steps cannot tell 'settles' from 'keeps sliding'; on the real analog north b = -0.28 and the 61-step A 27.5 exceeds the 107-step fit 25.3): the build then fits the level with A as an upper bound, and the out-of-run check decides."
+  },
+  {
+   "metric": "DR1 region classes as above",
+   "threshold": "SPLIT: one region REFUGE and the other FLOOR",
+   "consequence": "Round 6: build the H3 layer per region: the refuge submodel (e_h fitted) in the REFUGE region and the collapse-to-floor identity in the FLOOR region (floor per DR2), same out-of-run check and the same level_provisional treatment as REFUGE."
+  },
+  {
+   "metric": "DR1 region classes as above",
+   "threshold": "FLOOR: north FLOOR (m <= 12) and south FLOOR (m <= 10)",
+   "consequence": "Round 6: build H3 as a collapse-to-floor identity for sustained high-quota protected holds (prey -> 7.4-8 floor with the observed time constant); no refuge submodel."
+  },
+  {
+   "metric": "DR1: north m as above",
+   "threshold": "NO_CRASH: north m > 60",
+   "consequence": "Keep the incumbent prey channel for protected hunting holds (no H3 build); flag memo identity 1 (quota harvest at h=1) for review, which first checks whether north is instead a refuge above 60 (A defined and b < -0.05) before questioning identity 1."
+  },
+  {
+   "metric": "DR1 region classes as above",
+   "threshold": "AMBIGUOUS: none of REFUGE, SPLIT, FLOOR, NO_CRASH (for example a slow slide: north m 12-18, or an asymptote below 15 / undefined)",
+   "consequence": "No Round 6 H3 build. Wave-2 candidate (<= 70 credits; wave 2 has 70 wildlife credits left (reserve 200 - 130); wave-2 candidates below compete in Sunday's design and are fundable within 70): if the gateway still allows continuation, continue this run with (8, 1, 0) for up to 70 steps from t=1281 (prey start near 48/33 after the probe; 70 steps is about 2 e-folds at tau 28-33) and apply the same classifier to its last 40 steps; if continuation is refused, no follow-up is funded and H3 stays unbuilt."
+  },
+  {
+   "metric": "DR2: mS = mean(prey_south, t=1202..1211)",
+   "threshold": "mS < 7.0 (below the all-run minimum 7.39) versus mS >= 7.0",
+   "consequence": "mS < 7.0: the 7.39 floor is not a bound at q=8; the per-control collapse channels (l1v0, l2v1) are directionally right and an H3 build must not floor south prey. mS >= 7.0: l1v0/l2v1's south collapse to 0-3 is falsified; any H3 build or per-control prey channel must be floored at 7.0 (memo sec. 8.1 clamp)."
+  },
+  {
+   "metric": "DR3: dmax = max(|prey_north(t=1273)/121.155 - 1|, |prey_south(t=1273)/96.800 - 1|) (the s=62 row; K = rtail_K of the deployed model); dbar = the same on mean(prey, t=1269..1273); d3 = min(dmax, dbar) (both the single row and the 5-row mean must exceed a band edge, so single-row noise alone cannot flag: flat truth +0.025 flags 0.019 vs 0.30 on dmax alone)",
+   "threshold": "d3 <= 0.03",
+   "consequence": "Keep H=62: wildlife_rtail and wildlife_restart confirmed after a ~60-step crash; no change. The 95-115-step crash regime (R4, diag H3, lane B) stays open."
+  },
+  {
+   "metric": "DR3: d3 as above",
+   "threshold": "0.03 < d3 <= 0.06",
+   "consequence": "Marginal: keep the deployed chain; flag wildlife_rtail and wildlife_restart for triage; Round 6 re-gates H in {62, 70, 100} in Shadow with this extension added as a training run (no credits)."
+  },
+  {
+   "metric": "DR3: d3 as above",
+   "threshold": "d3 > 0.06",
+   "consequence": "Premise fails after a ~60-step crash: flag wildlife_rtail and wildlife_restart for triage; Round 6 builds a crash-length condition (H=100 after non-r blocks longer than 60 steps; lane B: H=100 is identical on every real fold) and gates it against st4 (no credits)."
+  },
+  {
+   "metric": "DR4: eN = mean over k=1..7 of |prey_north(t=1273+k) - twinN(k)|, eS likewise, twin(k) = mean of P1 t=200+k and E103L t=600+k: twinN = [105.3, 91.6, 80.0, 71.0, 61.6, 53.9, 47.6], twinS = [83.2, 70.9, 60.8, 52.1, 45.0, 38.7, 33.2]",
+   "threshold": "eN <= 3.0 and eS <= 2.5",
+   "consequence": "wildlife_restart response premise confirmed at H=62 after a ~60-step crash; keep it (the ~100-step crash regime stays open)."
+  },
+  {
+   "metric": "DR4: eN, eS as above",
+   "threshold": "eN >= 8 or eS >= 8",
+   "consequence": "wildlife_restart response premise fails at s=62 after a ~60-step crash: flag wildlife_restart for triage; Round 6 Shadow candidate: restart at H=100 or a crash-length-conditioned H (no credits)."
+  },
+  {
+   "metric": "DR4: eN, eS as above",
+   "threshold": "otherwise (inconclusive)",
+   "consequence": "Keep wildlife_restart; no follow-up is funded (a clean repeat, exact p after a >= 100-step rest, needs >= 107 credits and wave 2 has 70); logged as open."
+  },
+  {
+   "metric": "DR5: per region n30 = count of t in 1151..1273 with prey < 30; peak = max over t=1212..1273 of prey/K - 1 (K = 121.155 / 96.800)",
+   "threshold": "consistent if every region with n30 >= 40 has peak >= 0.30 and every region with n30 <= 5 has peak <= 0.10; inconsistent if any such region violates it; not evaluable if both regions have 5 < n30 < 40",
+   "consequence": "Consistent: a Round 6 lane may build the threshold-food-bank exact-r rest law (R5 lane A's proposed fix) with this extension as its second long-crash training event, validated in physics mode first. Inconsistent: threshold rule falsified; no r-rest overshoot layer in Round 6. Not evaluable: no consequence."
+  },
+  {
+   "metric": "DR6 (information only on both sides): g = regrowth curve from rest rows t=1212.. up to and including the first t with prey_north(t) >= 121.155 (X = prey_north(t-1), dX = prey_north(t) - prey_north(t-1), sorted by X, np.interp); Hq8 = mean over crash rows t in 1158..1190 with prey_north(t-1) >= 50 of prey_north(t-1) - prey_north(t) + g(prey_north(t-1)); Hq7_ref = the same estimator with the same g on the sealed q=7 reference E101B t=32..55 (prey_north t=31..55 stored in <shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json dr6.reference_rows; rows with prey(t-1) >= 50); dH = Hq8 - Hq7_ref. Reported: Hq8, Hq7_ref, dH, n_rows_q8 (about 8 expected), n_rows_q7_ref, g_rows, the X range of the qualifying crash rows, and the per-g spread (dH recomputed with each of the 10 sealed real regrowth curves, dr6.g_library g_X/g_dX: min, median, max). South is computed the same way. 'not_evaluable' with fewer than 3 crash rows or fewer than 5 g rows",
+   "threshold": "none: no band and no outcome label beyond information_only / not_evaluable. Reading guide (north, X-matched, <shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json dr6.reading_guide, <shadow-lab>/reserve/wave1/wildlife/review/REVIEW2.md): at the expected qualifying X (about 51-74) a true harvest of 8 reads -0.73 to +0.69 with an E101B-like state and -2.32 to -0.60 with a late-run (E103L oat-like) state; a true 7 reads -3.32 to -1.60 (oat-like). The q=8 and q=7 ranges overlap, and the estimator bias rises steeply with X, so the number is not a test of identity 1 or of exposure limitation",
+   "consequence": "None on either side: no build, no flag, no mechanism claim. The values are recorded in the Round 6 notes next to n_rows_q8 and the per-g spread; the q=8 identity stays unverified and wildlife_mbenv (diag H2) keeps harvest = q only for q <= 7 as now. Harvest at q=8 enters Round 6 only through the DR1/DR2 levels (the H3 e_h fit)."
+  },
+  {
+   "metric": "DR7: rP_i = mean over t=1192..1211 of (predator_i - rule_i), rule_i = memo sec. 1.6 corridor rule (w01_refs.json pred_rule_ext, the exact coefficients of lanes/sys_wildlife/tests_mechanisms.json)",
+   "threshold": "|rP_N| <= 0.10 and |rP_S| <= 0.10 / rP_S <= -0.10 with prey_south < 20 over the window / otherwise",
+   "consequence": "Within 0.10: keep predators corridor-only; no predator build (the chain's predator channel is untouched). rP_S <= -0.10: starvation coupling identified; Round 6 predator-coupling candidate gated on E103L plus this extension. Otherwise: flag the memo predator rule; no build."
+  }
+ ],
+ "holdout_triage": {
+  "layer": "wildlife_restart",
+  "observables": [
+   "prey_north",
+   "prey_south"
+  ],
+  "promoted_chain": {
+   "label": "st4_best_public",
+   "folder": "models/release/best_public/wildlife",
+   "folder_sha256": "013c5f6e72b1d82e52e1cd309929ba36eefc671ff4bfb9661e873def8d08f52b",
+   "public_score": 0.6044
+  },
+  "previous_public_verified": {
+   "label": "st2_prev_public",
+   "folder": "models/release/st2/wildlife",
+   "folder_sha256": "43abac3d2df776ac35ea89a84b445542254c1e411aa5961e02d61fd3d9e95f43",
+   "public_score": 0.5978
+  },
+  "rows": "all n=130 observed extension rows t=1151..1280 (noisy research readings, 'ok' rows only)",
+  "metric": "S(model) = mean over the 130 rows and the 2 observables of 1/(1+|pred - y|/sigma_o), pred = forecast.json models[label].rows[o] (sealed), y = observed extension row",
+  "sigma": {
+   "prey_north": 43.35724838671062,
+   "prey_south": 37.59145250400023
+  },
+  "sigma_source": "recipes.system_data(...)['sigma'] via structure/boot.py sd_for('wildlife'): pooled SD over all 6 real wildlife runs (Production definition)",
+  "flag_rule": "flag wildlife_restart for triage if S(st2_prev_public) - S(st4_best_public) >= 0.02",
+  "flag_threshold": 0.02,
+  "consequence_if_flagged": "wildlife_restart flagged for triage: Round 6 re-gates st4 vs st2 with the extension as a held-out run and evaluates restart at H=100; st4 stays deployed until a replacement clears the +0.005 public bar.",
+  "consequence_if_not_flagged": "No triage; st4 remains best-known.",
+  "sealed_expectation": "st4 and st2 differ by <= 0.04 units on t=1151..1273; all separation is on the 7 probe rows (N 25-41, S 16-26 units). If the truth equals the exact-p twin, S(st4) - S(st2) is about +0.018; if it equals st2's probe, about -0.022 (flag).",
+  "supplementary": [
+   {
+    "name": "probe_window",
+    "rows": "t=1274..1280",
+    "metric": "same S on the 7 probe rows",
+    "flag_rule": "S(st2_prev_public) - S(st4_best_public) >= 0.02 on the probe rows -> flag wildlife_restart (same consequence)"
+   },
+   {
+    "name": "rtail",
+    "layer": "wildlife_rtail",
+    "promoted": "st2_prev_public",
+    "previous": "l2v0_public (public 0.5834, folder 658424f0ca696a72fdac50ead67e2b34daa29183e7d11546d1061ce238c95eae)",
+    "rows": "all 130",
+    "metric": "same S",
+    "flag_rule": "none: information only (reported as S(l2v0_public) - S(st2_prev_public))",
+    "note": "rtail differs from l2v0 only on the s=62 row t=1273 in this design, so the difference is at most 1/260 (about 0.004) and can never reach 0.02; reported for the record only"
+   }
+  ],
+  "evaluator": {
+   "script": "<shadow-lab>/reserve/wave1/wildlife/evaluate.py",
+   "script_sha256": "2cee925afdfa610390e742550589190fc31f44f9e464f59def4a616a54136bee",
+   "inputs": {
+    "<shadow-lab>/reserve/wave1/wildlife/work/w01_refs.json": "6c9241124102ce42fc6c68ad541c5ec79d4b3f8f31a213b28c2997cf94302ac0",
+    "<shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json": "74f8e334f594433e78ecd4162193f0533f5e1ff43c1364cbcb576627840b69f9"
+   },
+   "command": "cd <shadow-lab> && bash shadow/run.sh reserve/wave1/wildlife/evaluate.py <run.jsonl>",
+   "note": "implements every decision_rule entry and this triage exactly; fallback mode: evaluate.py <fallback_run.jsonl> fallback <forecast_fallback.json>; pre-stated data adapter if the gateway logs the continuation under its own numbering t=1..130 (same or new file): evaluate.py <run.jsonl> extension_reindexed (re-indexes t by +1150 after the continuation check on the first row; no rule changes, so no edit to the sealed file on Saturday)"
+  }
+ },
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "cbb793b36858fc3834fca7e9892cb4d040d2d3e461b94ccf2c03d97d012ea8b5",
+ "fallback_fresh_reset": {
+  "use_only_if": "the gateway refuses to continue E103L at t=1151. The first extension step doubles as the 1-step continuation probe: continuation is confirmed only if the t=1151 row is 'ok' and continuous with t=1150 (both predators in [1.5, 3.0]; a reset reads predators 8-15; and |prey - prey(t=1150)| <= 20 in both regions). Otherwise stop the extension and use this fallback.",
+  "credit_accounting": "cap 130 includes any charged continuation probe. Refused and not charged: run all 130 steps. Charged but a reset happened and the gateway reports that episode's initial observation: that step is fallback t=1 (same action (8,1,0)); continue t=2..130 (130 total). Charged and unusable: reset and run fallback t=1..129 (drop the last probe step, so the probe has 6 steps) so total spend <= 130.",
+  "reset": "fresh reset (new run); suggested exp_id W1F",
+  "reroll_target": {
+   "optional": true,
+   "rule": "src/schedules.reroll_target('wildlife', static/census_summary.json): census median on all 4 observables, scale robust_sd/0.5 (same rule as the E103L reset, 80 tries)",
+   "center": {
+    "prey_north": 85.69789662524738,
+    "predator_north": 11.38184259089187,
+    "prey_south": 84.00069553979145,
+    "predator_south": 11.49075017066961
+   },
+   "scale": {
+    "prey_north": 26.047611781770325,
+    "predator_north": 4.773623071160579,
+    "prey_south": 19.49684762042589,
+    "predator_south": 4.903592264469578
+   }
+  },
+  "start_t": 1,
+  "blocks": "t=1..61 (8,1,0); t=62..123 exact r (s=62 at t=123); t=124..130 exact p (7, 0.1, 1) (t=124..129 in the 129-step variant)",
+  "actions": [
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 8.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 0.0,
+    "habitat_protection": 1.0,
+    "corridor_access": 0.0
+   },
+   {
+    "hunting_quota": 7.0,
+    "habitat_protection": 0.1,
+    "corridor_access": 1.0
+   },
+   {
+    "hunting_quota": 7.0,
+    "habitat_protection": 0.1,
+    "corridor_access": 1.0
+   },
+   {
+    "hunting_quota": 7.0,
+    "habitat_protection": 0.1,
+    "corridor_access": 1.0
+   },
+   {
+    "hunting_quota": 7.0,
+    "habitat_protection": 0.1,
+    "corridor_access": 1.0
+   },
+   {
+    "hunting_quota": 7.0,
+    "habitat_protection": 0.1,
+    "corridor_access": 1.0
+   },
+   {
+    "hunting_quota": 7.0,
+    "habitat_protection": 0.1,
+    "corridor_access": 1.0
+   },
+   {
+    "hunting_quota": 7.0,
+    "habitat_protection": 0.1,
+    "corridor_access": 1.0
+   }
+  ],
+  "actions_sha256": "7c0374f30d311e8a26f8a51ce589895d0d89f0c494070a635dfd174b5909fad3",
+  "credits": 130,
+  "cap": 130,
+  "question": "From a fresh reset, after a 61-step harvest-dominated crash at (8, 1, 0) do prey settle at a protected refuge or collapse to the ~7.4-8 floor, and after 62 exact-r steps is the system back at the history-free r equilibrium (prey within 3% of K, exact-p response equal to the P1/E103L twin) as wildlife_rtail and wildlife_restart (H=62) assume?",
+  "decision_rule": [
+   {
+    "metric": "DR1 classifier of the extension shifted by -1150: per region m = mean prey over t=52..61, b = OLS slope over t=42..61, exponential-approach asymptote fitted on t=22..61 (same bands); predator excess = mean predator over t=52..61 above 3.0 in EITHER region",
+    "threshold": "REFUGE / SPLIT / FLOOR / NO_CRASH / AMBIGUOUS as in the extension; mS < 7.0 below-floor check",
+    "consequence": "Without predator excess: as the extension rules. With predator excess (expected in most resets: 4 of 6 real resets had a region above 3.0 at t=52-61, review/fb_pred.py), a REFUGE, SPLIT or FLOOR outcome becomes a wave-2 candidate confirmation hold (<= 70 credits: continue (8,1,0) from t=131 if continuation is allowed, else no build) instead of a direct Round 6 H3 build; NO_CRASH as in the extension; AMBIGUOUS as in the extension with the wave-2 continuation starting at t=131 instead of t=1281. The fallback's decisive value is DR3/DR4 (restart)."
+   },
+   {
+    "metric": "d3 = min(dmax, dbar) with dmax = max(|prey_north(t=123)/121.155 - 1|, |prey_south(t=123)/96.800 - 1|) and dbar the same on mean(prey, t=119..123)",
+    "threshold": "<= 0.03 / (0.03, 0.06] / > 0.06",
+    "consequence": "Same as the extension rules (keep H=62 / flag both layers and re-gate H in Shadow / crash-length condition), noting that the crash followed a reset (reference food never eaten by a start-up overshoot); a failure here is also public-relevant because every hidden episode starts from a reset."
+   },
+   {
+    "metric": "eN, eS = mean over k=1..n_probe of |prey(t=123+k) - twin(k)| against the same twin means (n_probe = 7, or 6 in the 129-step variant, using twin k=1..6)",
+    "threshold": "eN <= 3.0 and eS <= 2.5 / eN >= 8 or eS >= 8 / otherwise",
+    "consequence": "Same as the extension rules for wildlife_restart."
+   },
+   {
+    "metric": "holdout triage: S(st2) - S(st4) over all fallback rows (130, or 129) on prey, same sigma, forecast from forecast_fallback.json",
+    "threshold": ">= 0.02",
+    "consequence": "flag wildlife_restart for triage (same as the extension)."
+   }
+  ],
+  "not_applied": "DR5 (identity-5 overshoot: a reset starts with the unconsumed reference food), DR6 (information only in the extension; not computed in the fallback) and DR7 (memo predator rule holds only for t >= 150).",
+  "evaluator": {
+   "script": "<shadow-lab>/reserve/wave1/wildlife/evaluate.py",
+   "script_sha256": "2cee925afdfa610390e742550589190fc31f44f9e464f59def4a616a54136bee",
+   "command": "cd <shadow-lab> && bash shadow/run.sh reserve/wave1/wildlife/evaluate.py <fallback_run.jsonl> fallback reserve/wave1/wildlife/forecast_fallback.json"
+  },
+  "forecast": {
+   "script": "<shadow-lab>/reserve/wave1/wildlife/forecast.py",
+   "script_sha256": "65429e2f3cca86d4114030207b68e5d1283cecad1fa0bfc1fd62246190f5cb47",
+   "command": "cd <shadow-lab> && bash shadow/run.sh reserve/wave1/wildlife/forecast.py fallback '<reset initial observation JSON>' reserve/wave1/wildlife/forecast_fallback.json",
+   "when": "at execution time, from the reset's initial observation, before any fallback row is analysed; record the printed sha256 of forecast_fallback.json",
+   "models": {
+    "l1v0_alt": {
+     "folder": "models/release/l1v0/wildlife",
+     "folder_sha256": "a13430431dd9ad2eb02a2b387e1fdb3424db6d0b9f22fd86d03f7f9d776d34d0"
+    },
+    "l2v0_public": {
+     "folder": "models/release/l2v0/wildlife",
+     "folder_sha256": "658424f0ca696a72fdac50ead67e2b34daa29183e7d11546d1061ce238c95eae"
+    },
+    "l2v1_alt": {
+     "folder": "models/release/l2v1/wildlife",
+     "folder_sha256": "50570902021f1822900f77fc634240a8477adbb47149310ea147323fab941653"
+    },
+    "r5A_rrest_on_st2": {
+     "folder": "structure/r5/wildlife/A",
+     "folder_sha256": "1edd3d4bd49e946caaf7e595be55170866305ee5797f4d0d61afba44eb757a68"
+    },
+    "st2_prev_public": {
+     "folder": "models/release/st2/wildlife",
+     "folder_sha256": "43abac3d2df776ac35ea89a84b445542254c1e411aa5961e02d61fd3d9e95f43"
+    },
+    "st4_best_public": {
+     "folder": "models/release/best_public/wildlife",
+     "folder_sha256": "013c5f6e72b1d82e52e1cd309929ba36eefc671ff4bfb9661e873def8d08f52b"
+    }
+   },
+   "r5A_rrest_files_sha256": {
+    "deploy_params.json": "d5418626ab09380bfe6beb5c5cff3fb4e669c8d157584370528c513ab1c7d698",
+    "layer.py": "1cb08fbf8f358de55be87484d4e627355b06829905ca3d63c195e787f8cb8093"
+   }
+  },
+  "caveats": "At a reset the unobserved food stock starts at the fixed high reference and predators start at 8-15 (decay tau about 28, memo sec. 1.7), so the crash runs inside the start-up; memo sec. 7 advises starting a post-reset hold at t >= 35, which a 130-credit cap cannot afford here (disclosed deviation). The memo predator rule (t >= 150 only) and the q=8 mass-balance rule are not applied in the fallback."
+ },
+ "evidence": [
+  "<shadow-lab>/lanes/sys_wildlife/SYSTEM_RESEARCH_MEMO.md",
+  "<shadow-lab>/lanes/sys_wildlife/tests_mechanisms.json",
+  "<shadow-lab>/lanes/sys_wildlife/s08_mech.py",
+  "<shadow-lab>/systems/wildlife/notes.md",
+  "<shadow-lab>/systems/wildlife/experiments/E103.json",
+  "<shadow-lab>/structure/r5/r5_records.json",
+  "<shadow-lab>/structure/r4/judge_input/wildlife_scout.json",
+  "<shadow-lab>/structure/r6/friday/sweep/l1post_regate_wildlife.json",
+  "<shadow-lab>/data/runs/wildlife/jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF.jsonl",
+  "<shadow-lab>/data/runs/wildlife/z0AMkaZPGW7fsXoPbpvH7DumLCI4YK6l.jsonl",
+  "<shadow-lab>/data/runs/wildlife/wmhIIForTqTS598Sj8y-B2nOQyCqUUiv.jsonl",
+  "<shadow-lab>/data/runs/wildlife/ZMfgRCQNJ2IQ2chNpYubJCP_UFdmmis5.jsonl",
+  "<shadow-lab>/static/kit_meta.json",
+  "<shadow-lab>/static/wildlife/brief.json",
+  "<shadow-lab>/static/wildlife/documents.json",
+  "<shadow-lab>/static/census_summary.json",
+  "<shadow-lab>/kit/briefs.md",
+  "<shadow-lab>/kit/PROMPT.md",
+  "<shadow-lab>/models/best_known.json",
+  "<shadow-lab>/models/release/best_public/wildlife/model.json",
+  "<shadow-lab>/models/release/st2/wildlife/model.json",
+  "<shadow-lab>/structure/r5/wildlife/A/layer.py",
+  "<shadow-lab>/structure/r5/wildlife/A/deploy_params.json",
+  "<shadow-lab>/structure/r5/wildlife/B/port_preview/model.json",
+  "<shadow-lab>/structure/boot.py",
+  "<shadow-lab>/src/recipes.py",
+  "<shadow-lab>/src/schedules.py",
+  "<shadow-lab>/shadow/common.py",
+  "<shadow-lab>/reserve/wave1/wildlife/work/w01_refs.json",
+  "<shadow-lab>/reserve/wave1/wildlife/work/w01_dr_calib.json",
+  "<shadow-lab>/reserve/wave1/wildlife/forecast.json",
+  "<shadow-lab>/reserve/wave1/wildlife/evaluate.py",
+  "<shadow-lab>/reserve/wave1/wildlife/review/REVIEW.md",
+  "<shadow-lab>/reserve/wave1/wildlife/review/REVIEW2.md"
+ ]
+}

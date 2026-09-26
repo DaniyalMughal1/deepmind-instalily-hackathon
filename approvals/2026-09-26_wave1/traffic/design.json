@@ -1,0 +1,1924 @@
+{
+ "design_id": "W1-traffic",
+ "system": "traffic",
+ "parent_run_id": "hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC",
+ "parent_exp_id": "E103L",
+ "start_t": 1151,
+ "actions": [
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.3,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.1,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.5,
+   "lane_closure": 0.0,
+   "toll": 0.0,
+   "ramp_metering": 0.3,
+   "freight_priority": 0.5,
+   "clearance_effort": 1.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  },
+  {
+   "signal_timing": 0.15,
+   "lane_closure": 0.65,
+   "toll": 2.5,
+   "ramp_metering": 0.6,
+   "freight_priority": 1.0,
+   "clearance_effort": 0.0
+  }
+ ],
+ "actions_sha256": "edb7a6279beea84cc0cf013d655a7e4625677e0305cb9c025ca7d969db4dab8d",
+ "credits": 170,
+ "cap": 175,
+ "question": "On settled constant loaded holds continued from the drained E103L end state, does traffic pass the promoted traffic_demand_flow identity ramp x D(toll) at low ramp (0.1 vs 0.3 at toll 0, r service) and under p service inside the layer's guards (ramp 0.3, toll 2.5), and what do the two routes pass under p service when admitted demand (~25) exceeds the C_p = 20.16 cap guard?",
+ "hypotheses": [
+  {
+   "id": "H1_prop",
+   "statement": "Promoted-layer premise: settled unsaturated exits = ramp x D(toll) with D linear (D0 61.66, D5 23.42), proportional in ramp down to 0.1, split 0.5 (st4 traffic_demand_flow).",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "B k=66..75 (t=1216..1225); C k=101..110 (t=1251..1260)",
+    "prediction": "TOT(66,75) = 6.17 in [5.55, 6.78]; TOT(101,110) = 18.50 in [16.65, 20.35]; ratio TOT(101,110)/TOT(66,75) = 3.00 in [2.70, 3.30] (ramp^gamma, gamma 0.90-1.09); SHA in [0.45, 0.55] and CV <= 0.2 in both windows (real unsaturated holds: CV 0.00, share 0.481/0.493/0.51).",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/models/release/best_public/traffic/model.json",
+     "<shadow-lab>/structure/r5/r5_records.json",
+     "<shadow-lab>/lanes/sys_traffic/SYSTEM_RESEARCH_MEMO.md",
+     "<shadow-lab>/data/runs/traffic/hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC.jsonl",
+     "<shadow-lab>/data/runs/traffic/bOrc4ztI9G4K45Yaw_fCxYqFZJrH_MAX.jsonl"
+    ]
+   }
+  },
+  {
+   "id": "H2_superprop",
+   "statement": "Admission is concave in ramp (ramp^gamma, gamma ~0.8, the verifier's lower bound), so light holds admit more than proportional; this is the direction in which st2's ~10-14 total at ramp < 0.2 could be right.",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "B k=66..75 (t=1216..1225); C k=101..110 (t=1251..1260)",
+    "prediction": "gamma 0.8 normalised at ramp 0.5 (E103L holds): TOT(66,75) ~8.5 (>= 7.4) and TOT(101,110) ~20.5; ratio <= 2.6 (3^0.8 = 2.41).",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/structure/r5/r5_records.json",
+     "<shadow-lab>/data/runs/traffic/hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC.jsonl"
+    ]
+   }
+  },
+  {
+   "id": "H3_threshold",
+   "statement": "Admission is sub-proportional / thresholded below ramp 0.45 (lane B downside 'admission collapsing below ramp 0.45'), so the promoted layer over-predicts light holds.",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "B k=66..75 (t=1216..1225); C k=101..110 (t=1251..1260)",
+    "prediction": "TOT(66,75) <= 4.6 (<= 0.75 x identity) and ratio >= 3.6 (gamma 1.25 normalised at ramp 0.5: 4.1 and 16.3, ratio 3.95).",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/structure/r5/r5_records.json"
+    ]
+   }
+  },
+  {
+   "id": "H4a_linear_D",
+   "statement": "D(toll) is linear: the memo fit through E103L D(2.5) = 41.9 and E102B D(5) = 23.42 gives D(0) = 60.4, consistent with st4's D0 = 61.66 (conservation lower bound, E103L t936 cycle).",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "C k=101..110 (t=1251..1260)",
+    "prediction": "D0_hat = TOT(101,110)/0.3 in [57.4, 64.7], i.e. TOT(101,110) in [17.2, 19.4].",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/lanes/sys_traffic/SYSTEM_RESEARCH_MEMO.md",
+     "<shadow-lab>/models/release/best_public/traffic/model.json",
+     "<shadow-lab>/structure/r5/r5_records.json"
+    ]
+   }
+  },
+  {
+   "id": "H4b_convex_D",
+   "statement": "D(toll) is convex (steeper at low toll): exponential through D(2.5) = 41.9 and D(5) = 23.42 gives D(0) = 75.0; the t688 cycle's D(1.5) >= 54.5 against linear 50.2 points this way.",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "C k=101..110 (t=1251..1260)",
+    "prediction": "D0_hat >= 70, i.e. TOT(101,110) >= 21.0 (exp: 22.5), still smooth (r-service carries >= 23.4 unsaturated, E102B).",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/structure/r5/r5_records.json",
+     "<shadow-lab>/data/runs/traffic/bOrc4ztI9G4K45Yaw_fCxYqFZJrH_MAX.jsonl"
+    ]
+   }
+  },
+  {
+   "id": "H5_pguard_premise",
+   "statement": "Inside st4's guards (q <= C_p, q/2 <= kappa*min(signal, 1-signal)) p service does not saturate: the ramp 0.3 / toll 2.5 hold passes q with split 0.5 at signal 0.15.",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "A k=31..40 (t=1181..1190)",
+    "prediction": "FA and FB each in [5.7, 7.0] (q/2 = 6.38 st4, 6.28 with E103L D(2.5)); TOT(31,40) in [11.3, 14.0]; SHA(31,40) in [0.42, 0.58]; CV(31,40) <= 0.2.",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); SHA(a,b) = [mean over k=a..b of flow_a] / TOT(a,b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/models/release/best_public/traffic/model.json",
+     "<shadow-lab>/structure/r5/r5_records.json"
+    ]
+   }
+  },
+  {
+   "id": "H6_route_learning_split",
+   "statement": "Route learning (memo mechanism A, P 0.75-0.8) shifts the starved route's share below 0.5 at signal 0.15 even when unsaturated; the total is conserved.",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "A k=31..40 (t=1181..1190)",
+    "prediction": "TOT(31,40) in [11.3, 14.0] with SHA(31,40) < 0.42 (P1 saturated share 0.383; E103L post-backlog share 0.43 at signal 0.33).",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); SHA(a,b) = [mean over k=a..b of flow_a] / TOT(a,b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/lanes/sys_traffic/SYSTEM_RESEARCH_MEMO.md",
+     "<shadow-lab>/data/runs/traffic/TCKahAV1ZGzpFV00IIfrSaI-maDTEwCD.jsonl",
+     "<shadow-lab>/data/runs/traffic/hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC.jsonl"
+    ]
+   }
+  },
+  {
+   "id": "H7_pservice_saturates_in_guard",
+   "statement": "p service (lane 0.65, clearance 0, signal 0.15) cannot pass q ~12.7 without queueing: the guard premise fails ('capacity could be below q', lane A/B downside).",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "A k=31..40 (t=1181..1190)",
+    "prediction": "TOT(31,40) < 11.3 or CV(31,40) >= 0.4 (bursty, as every saturated/p-like real hold: CV 0.4-2.0).",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/structure/r5/r5_records.json",
+     "<shadow-lab>/data/runs/traffic/TCKahAV1ZGzpFV00IIfrSaI-maDTEwCD.jsonl"
+    ]
+   }
+  },
+  {
+   "id": "H8_Cp_is_capacity",
+   "statement": "C_p = 20.16 (P1 late p pulse) is the p-service throughput whenever admitted demand exceeds it.",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b",
+     "speed_a"
+    ],
+    "window": "D k=141..170 (t=1291..1320) (ages 31-60, the C_p window of P1)",
+    "prediction": "demand 25.5 (st4 D) / 25.1 (E103L D(2.5)); TOT(141,170) in [18.5, 21.8]; SHA(141,170) in [0.30, 0.45] (P1 0.383); CV(141,170) >= 0.4 (P1 0.66/0.85); SA(141,170) <= 15 (P1 ages 31-60: 10.3).",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); SHA(a,b) = [mean over k=a..b of flow_a] / TOT(a,b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/data/runs/traffic/TCKahAV1ZGzpFV00IIfrSaI-maDTEwCD.jsonl",
+     "<shadow-lab>/models/release/best_public/traffic/model.json",
+     "<shadow-lab>/structure/r5/r5_records.json"
+    ]
+   }
+  },
+  {
+   "id": "H9_unsaturated_to_q",
+   "statement": "C_p was an overload artifact (P1 demand ~60, full buffers); at demand ~25 p service passes it.",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "D k=141..170 (t=1291..1320)",
+    "prediction": "TOT(141,170) >= 23.5 (>= 0.93 x 25.1), SHA in [0.45, 0.55], CV <= 0.2.",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/data/runs/traffic/bOrc4ztI9G4K45Yaw_fCxYqFZJrH_MAX.jsonl",
+     "<shadow-lab>/data/runs/traffic/hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC.jsonl",
+     "<shadow-lab>/structure/r5/r5_records.json"
+    ]
+   }
+  },
+  {
+   "id": "H10_route_a_starved_diversion",
+   "statement": "Route a is capped by its 0.15 green share (P1 7.73 = kappa x 0.15) and waiting approach drivers divert the excess to route b (brief).",
+   "predicted_signature": {
+    "observables": [
+     "flow_a",
+     "flow_b"
+    ],
+    "window": "D k=141..170 (t=1291..1320)",
+    "prediction": "FA(141,170) in [6.5, 8.5], FB(141,170) >= 14.5, TOT(141,170) >= 21.8.",
+    "definitions": "TOT(a,b) = mean over k=a..b of (flow_a + flow_b); FA(a,b) = mean over k=a..b of flow_a; FB(a,b) = mean over k=a..b of flow_b; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+    "evidence": [
+     "<shadow-lab>/data/runs/traffic/TCKahAV1ZGzpFV00IIfrSaI-maDTEwCD.jsonl",
+     "<shadow-lab>/static/traffic/brief.json",
+     "<shadow-lab>/structure/r5/r5_records.json"
+    ]
+   }
+  }
+ ],
+ "decision_rule": [
+  {
+   "metric": "DR0a start state: TOT(1,6) (probe opening; from an empty network the first exits come at +10..+12 in the E103L t997 aprbs opening, transit 11-16 in 18/18 openings) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "TOT(1,6) > 1.0",
+   "consequence": "The start state was not the empty network assumed by the forecast: record it, exclude k=1..40 from holdout_triage, and evaluate DR3 on k=31..40 only if CV(31,40) <= 0.2; all other rules are unaffected (their windows follow >= 25-step holds)."
+  },
+  {
+   "metric": "DR0b ladder steadiness: CV(66,75) and CV(101,110) | where CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "CV(66,75) > 0.2 or CV(101,110) > 0.2",
+   "consequence": "DR1 and DR2 are not evaluated. Wave-2 design repeats blocks B and C as 50-step holds after 30 steps of r (ramp 0) from an empty network."
+  },
+  {
+   "metric": "DR1a proportionality: ratio = TOT(101,110) / TOT(66,75) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "2.70 <= ratio <= 3.30",
+   "consequence": "Keep st4 traffic_demand_flow proportional admission below ramp 0.45; no build."
+  },
+  {
+   "metric": "DR1b proportionality: ratio = TOT(101,110) / TOT(66,75) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "ratio < 2.70",
+   "consequence": "Flag promoted layer traffic_demand_flow for triage (under-predicts light holds). Round 6: build traffic_demand_flow v2 with q = 0.5 x D(toll) x (ramp/0.5)^gamma, gamma = ln(ratio)/ln(3) (keeps the E103L holds at ramp .45-.5), refit on the 7 runs, re-gate against st4."
+  },
+  {
+   "metric": "DR1c proportionality: ratio = TOT(101,110) / TOT(66,75) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "ratio > 3.30",
+   "consequence": "Flag promoted layer traffic_demand_flow for triage (over-predicts ramp < 0.3 holds). Round 6: restrict the layer to ramp >= 0.3 (st2 output below), re-gate. Wave-2 design: ramp 0.15 and 0.2 holds at toll 2.5, r service, to locate the threshold."
+  },
+  {
+   "metric": "DR2a D(0): D0_hat = TOT(101,110) / 0.3 (evaluated only if DR1a holds) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "58.6 <= D0_hat <= 64.7 (61.66 +/- 5%)",
+   "consequence": "Keep D0 = 61.66 and the linear toll form; no refit."
+  },
+  {
+   "metric": "DR2b D(0): D0_hat = TOT(101,110) / 0.3 (evaluated only if DR1a holds) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "D0_hat > 64.7",
+   "consequence": "Round 6: refit traffic_demand_flow D0 := D0_hat (a point value replaces the t936 conservation lower bound); if D0_hat >= 70 switch form 'linear' -> 'exp' only if it reproduces E103L D(2.5) = 41.9 and D(4.4) = 27.3 within 5%; re-gate."
+  },
+  {
+   "metric": "DR2c D(0): D0_hat = TOT(101,110) / 0.3 (evaluated only if DR1a holds) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "D0_hat < 58.6",
+   "consequence": "Flag promoted layer traffic_demand_flow for triage (contradicts the t936 conservation bound 61.66 under proportionality). Round 6: refit D0 := D0_hat; no new layer."
+  },
+  {
+   "metric": "DR3a p-service guard premise: TOT(31,40), SHA(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); SHA(a,b) = [mean over k=a..b of flow_a] / TOT(a,b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "11.3 <= TOT(31,40) <= 14.0 and 0.42 <= SHA(31,40) <= 0.58 and CV(31,40) <= 0.2",
+   "consequence": "Keep st4's cap guard and route guard unchanged; no build."
+  },
+  {
+   "metric": "DR3b starved-route split: TOT(31,40), SHA(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); SHA(a,b) = [mean over k=a..b of flow_a] / TOT(a,b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "11.3 <= TOT(31,40) <= 14.0 and CV(31,40) <= 0.2 and (SHA(31,40) < 0.42 or SHA(31,40) > 0.58)",
+   "consequence": "Flag promoted layer traffic_demand_flow for triage on holds with min(signal, 1-signal) <= 0.2. Round 6: build a split variant (share_a = measured SHA(31,40) mirrored by signal on settled holds with min(signal, 1-signal) <= 0.2, 0.5 otherwise), re-gate."
+  },
+  {
+   "metric": "DR3c p-service saturation inside the guards: TOT(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "TOT(31,40) < 11.3 or CV(31,40) >= 0.4",
+   "consequence": "Flag promoted layer traffic_demand_flow for triage. Round 6: exclude p-like service (lane_closure >= 0.5 and clearance_effort <= 0.2) from the layer domain, re-gate. Wave-2 design: the same hold with clearance 1 to separate lane from crew effects."
+  },
+  {
+   "metric": "DR3d mid-toll demand above the linear chord: TOT(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "TOT(31,40) > 14.0 and CV(31,40) <= 0.2",
+   "consequence": "Round 6: refit D(toll) as piecewise-linear through D(0) (DR2), D(2.5) = TOT(31,40)/0.3 and D5 = 23.42; re-gate."
+  },
+  {
+   "metric": "DR3e ambiguous steadiness: TOT(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "0.2 < CV(31,40) < 0.4 and TOT(31,40) >= 11.3",
+   "consequence": "No build or triage from block A. Wave-2 design repeats block A as a 60-step hold from an empty network."
+  },
+  {
+   "metric": "DR4a above-cap p service: TOT(141,170), CV(141,170) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "TOT(141,170) >= 23.5 and CV(141,170) <= 0.2",
+   "consequence": "Round 6 build: raise traffic_demand_flow's cap guard from C_p = 20.16 to TOT(141,170) (unlocks q in (20.16, 23.5] holds, including the E103L interior lambda-0.5 type and the E102B ramp-only type that the deployed guard excludes); re-gate."
+  },
+  {
+   "metric": "DR4b C_p is the p-service capacity: TOT(141,170) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "18.5 <= TOT(141,170) <= 21.8",
+   "consequence": "Keep the cap guard. Round 6 build: a capacity floor on settled (>= 25-step) holds with q > C_p: flow_a + flow_b >= C_p with P1 route shares 0.383/0.617 (every sealed model forecasts 14.15 total in this window); re-gate."
+  },
+  {
+   "metric": "DR4c partial saturation: TOT(141,170), CV(141,170) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "21.8 < TOT(141,170) < 23.5, or TOT(141,170) >= 23.5 with CV(141,170) > 0.2",
+   "consequence": "No build. Wave-2 design: p-service holds at ramp 0.45 and 0.8, toll 2.5, 60 steps each, to bracket the capacity."
+  },
+  {
+   "metric": "DR4d capacity below C_p: TOT(141,170) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "TOT(141,170) < 18.5",
+   "consequence": "Flag promoted layer traffic_demand_flow for triage (C_p = 20.16 is not a safe cap at moderate overload). Round 6: lower the cap guard to TOT(141,170); re-gate."
+  },
+  {
+   "metric": "DR4e per-route shape above the cap: FA(141,170), FB(141,170) | where FA(a,b) = mean over k=a..b of flow_a; FB(a,b) = mean over k=a..b of flow_b; k = t - 1150 (extension row index 1..170, 'ok' rows of the continued run)",
+   "threshold": "6.5 <= FA(141,170) <= 8.5 and FB(141,170) >= 14.5",
+   "consequence": "The Round-6 capacity rule from DR4a or DR4b uses per-route caps (route a = kappa x min(signal, 1-signal), excess on route b) instead of fixed shares."
+  }
+ ],
+ "holdout_triage": {
+  "metric": "S(m) = mean over k=1..170 and o in {flow_a, flow_b} of 1/(1 + |m_o(k) - y_o(k)| / sigma_o), where m_o(k) are the sealed rows of forecast.json and y_o(k) the observed extension rows; delta = S(st4_best_public) - S(st2_prev_public).",
+  "layer": "traffic_demand_flow (st4 = st2 + traffic_demand_flow; models/release/best_public/traffic/model.json structure[1]); its own observables are flow_a and flow_b",
+  "observables": [
+   "flow_a",
+   "flow_b"
+  ],
+  "window": "k=1..170 (t=1151..1320), every extension row",
+  "sigma": {
+   "flow_a": 9.118435750315895,
+   "flow_b": 8.063016459568594
+  },
+  "sigma_source": "recipes.system_data('traffic', META, CENSUS)['sigma'] via structure/boot.py sd_for, run through shadow/run.sh",
+  "promoted": {
+   "label": "st4_best_public",
+   "folder": "<shadow-lab>/models/release/best_public/traffic",
+   "folder_sha256": "f5cd9115cd7495952d1b7b892afc1d64874d15b289749d3225924abac86dd536"
+  },
+  "previous": {
+   "label": "st2_prev_public",
+   "folder": "<shadow-lab>/models/release/st2/traffic",
+   "folder_sha256": "4311e83b510a794c579920e28bde23e081406730814e23b56b08df7e00b248db"
+  },
+  "threshold": 0.02,
+  "rule": "delta < -0.02: flag traffic_demand_flow for triage in Round 6 (the promoted layer loses the late-horizon holdout to the previous public version). -0.02 <= delta < 0.02: no action. delta >= 0.02: promotion confirmed on the late-horizon holdout; no action.",
+  "secondary_reported_not_trigger": "The same score on the 35 steps where st4 and st2 differ (k=26..40, 66..75, 101..110), and S(r5B_holdflow_floor) - S(st4_best_public) (floor vs replacement)."
+ },
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "05af58643771c9dd7053ed617dcffe55fbfefda69ea02534303c720aad88d33f",
+ "fallback_fresh_reset": {
+  "trigger": "Use ONLY if the 1-step probe (the first action of this design sent as t=1151 of run hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC without a reset) is refused.",
+  "reset": "one fresh reset",
+  "reroll_target": null,
+  "reroll_reason": "traffic is a FIXED_STATE system (src/schedules.py): reset randomizes only the four observables and every hidden state starts empty (brief); y0 only drives the ~20-step speed reporting filter (memo 1.5), which ends before every decision window (first window starts at step 31).",
+  "schedule_blocks": [
+   {
+    "block": "A_pguard",
+    "k": [
+     1,
+     40
+    ],
+    "t": [
+     1151,
+     1190
+    ],
+    "steps": 40,
+    "action": {
+     "signal_timing": 0.15,
+     "lane_closure": 0.65,
+     "toll": 2.5,
+     "ramp_metering": 0.3,
+     "freight_priority": 1.0,
+     "clearance_effort": 0.0
+    }
+   },
+   {
+    "block": "B_rlow",
+    "k": [
+     41,
+     75
+    ],
+    "t": [
+     1191,
+     1225
+    ],
+    "steps": 35,
+    "action": {
+     "signal_timing": 0.5,
+     "lane_closure": 0.0,
+     "toll": 0.0,
+     "ramp_metering": 0.1,
+     "freight_priority": 0.5,
+     "clearance_effort": 1.0
+    }
+   },
+   {
+    "block": "C_rmid",
+    "k": [
+     76,
+     110
+    ],
+    "t": [
+     1226,
+     1260
+    ],
+    "steps": 35,
+    "action": {
+     "signal_timing": 0.5,
+     "lane_closure": 0.0,
+     "toll": 0.0,
+     "ramp_metering": 0.3,
+     "freight_priority": 0.5,
+     "clearance_effort": 1.0
+    }
+   },
+   {
+    "block": "D_psat",
+    "k": [
+     111,
+     170
+    ],
+    "t": [
+     1261,
+     1320
+    ],
+    "steps": 60,
+    "action": {
+     "signal_timing": 0.15,
+     "lane_closure": 0.65,
+     "toll": 2.5,
+     "ramp_metering": 0.6,
+     "freight_priority": 1.0,
+     "clearance_effort": 0.0
+    }
+   }
+  ],
+  "actions_sha256": "edb7a6279beea84cc0cf013d655a7e4625677e0305cb9c025ca7d969db4dab8d",
+  "note_actions": "identical to design.actions (same actions_sha256), sent as steps 1..170 after the reset; k = step since reset in every metric",
+  "credits": 170,
+  "cap": 175,
+  "question": "On settled constant loaded holds from a fresh reset (empty network), does traffic pass the promoted traffic_demand_flow identity ramp x D(toll) at low ramp (0.1 vs 0.3 at toll 0, r service) and under p service inside the layer's guards (ramp 0.3, toll 2.5), and what do the two routes pass under p service when admitted demand (~25) exceeds the C_p = 20.16 cap guard?",
+  "decision_rule": [
+   {
+    "metric": "DR0a start state: TOT(1,6) (probe opening; from an empty network the first exits come at +10..+12 in the E103L t997 aprbs opening, transit 11-16 in 18/18 openings) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "TOT(1,6) > 1.0",
+    "consequence": "The start state was not the empty network assumed by the forecast: record it, exclude k=1..40 from holdout_triage, and evaluate DR3 on k=31..40 only if CV(31,40) <= 0.2; all other rules are unaffected (their windows follow >= 25-step holds)."
+   },
+   {
+    "metric": "DR0b ladder steadiness: CV(66,75) and CV(101,110) | where CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "CV(66,75) > 0.2 or CV(101,110) > 0.2",
+    "consequence": "DR1 and DR2 are not evaluated. Wave-2 design repeats blocks B and C as 50-step holds after 30 steps of r (ramp 0) from an empty network."
+   },
+   {
+    "metric": "DR1a proportionality: ratio = TOT(101,110) / TOT(66,75) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "2.70 <= ratio <= 3.30",
+    "consequence": "Keep st4 traffic_demand_flow proportional admission below ramp 0.45; no build."
+   },
+   {
+    "metric": "DR1b proportionality: ratio = TOT(101,110) / TOT(66,75) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "ratio < 2.70",
+    "consequence": "Flag promoted layer traffic_demand_flow for triage (under-predicts light holds). Round 6: build traffic_demand_flow v2 with q = 0.5 x D(toll) x (ramp/0.5)^gamma, gamma = ln(ratio)/ln(3) (keeps the E103L holds at ramp .45-.5), refit on the 7 runs, re-gate against st4."
+   },
+   {
+    "metric": "DR1c proportionality: ratio = TOT(101,110) / TOT(66,75) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "ratio > 3.30",
+    "consequence": "Flag promoted layer traffic_demand_flow for triage (over-predicts ramp < 0.3 holds). Round 6: restrict the layer to ramp >= 0.3 (st2 output below), re-gate. Wave-2 design: ramp 0.15 and 0.2 holds at toll 2.5, r service, to locate the threshold."
+   },
+   {
+    "metric": "DR2a D(0): D0_hat = TOT(101,110) / 0.3 (evaluated only if DR1a holds) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "58.6 <= D0_hat <= 64.7 (61.66 +/- 5%)",
+    "consequence": "Keep D0 = 61.66 and the linear toll form; no refit."
+   },
+   {
+    "metric": "DR2b D(0): D0_hat = TOT(101,110) / 0.3 (evaluated only if DR1a holds) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "D0_hat > 64.7",
+    "consequence": "Round 6: refit traffic_demand_flow D0 := D0_hat (a point value replaces the t936 conservation lower bound); if D0_hat >= 70 switch form 'linear' -> 'exp' only if it reproduces E103L D(2.5) = 41.9 and D(4.4) = 27.3 within 5%; re-gate."
+   },
+   {
+    "metric": "DR2c D(0): D0_hat = TOT(101,110) / 0.3 (evaluated only if DR1a holds) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "D0_hat < 58.6",
+    "consequence": "Flag promoted layer traffic_demand_flow for triage (contradicts the t936 conservation bound 61.66 under proportionality). Round 6: refit D0 := D0_hat; no new layer."
+   },
+   {
+    "metric": "DR3a p-service guard premise: TOT(31,40), SHA(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); SHA(a,b) = [mean over k=a..b of flow_a] / TOT(a,b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "11.3 <= TOT(31,40) <= 14.0 and 0.42 <= SHA(31,40) <= 0.58 and CV(31,40) <= 0.2",
+    "consequence": "Keep st4's cap guard and route guard unchanged; no build."
+   },
+   {
+    "metric": "DR3b starved-route split: TOT(31,40), SHA(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); SHA(a,b) = [mean over k=a..b of flow_a] / TOT(a,b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "11.3 <= TOT(31,40) <= 14.0 and CV(31,40) <= 0.2 and (SHA(31,40) < 0.42 or SHA(31,40) > 0.58)",
+    "consequence": "Flag promoted layer traffic_demand_flow for triage on holds with min(signal, 1-signal) <= 0.2. Round 6: build a split variant (share_a = measured SHA(31,40) mirrored by signal on settled holds with min(signal, 1-signal) <= 0.2, 0.5 otherwise), re-gate."
+   },
+   {
+    "metric": "DR3c p-service saturation inside the guards: TOT(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "TOT(31,40) < 11.3 or CV(31,40) >= 0.4",
+    "consequence": "Flag promoted layer traffic_demand_flow for triage. Round 6: exclude p-like service (lane_closure >= 0.5 and clearance_effort <= 0.2) from the layer domain, re-gate. Wave-2 design: the same hold with clearance 1 to separate lane from crew effects."
+   },
+   {
+    "metric": "DR3d mid-toll demand above the linear chord: TOT(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "TOT(31,40) > 14.0 and CV(31,40) <= 0.2",
+    "consequence": "Round 6: refit D(toll) as piecewise-linear through D(0) (DR2), D(2.5) = TOT(31,40)/0.3 and D5 = 23.42; re-gate."
+   },
+   {
+    "metric": "DR3e ambiguous steadiness: TOT(31,40), CV(31,40) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "0.2 < CV(31,40) < 0.4 and TOT(31,40) >= 11.3",
+    "consequence": "No build or triage from block A. Wave-2 design repeats block A as a 60-step hold from an empty network."
+   },
+   {
+    "metric": "DR4a above-cap p service: TOT(141,170), CV(141,170) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "TOT(141,170) >= 23.5 and CV(141,170) <= 0.2",
+    "consequence": "Round 6 build: raise traffic_demand_flow's cap guard from C_p = 20.16 to TOT(141,170) (unlocks q in (20.16, 23.5] holds, including the E103L interior lambda-0.5 type and the E102B ramp-only type that the deployed guard excludes); re-gate."
+   },
+   {
+    "metric": "DR4b C_p is the p-service capacity: TOT(141,170) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "18.5 <= TOT(141,170) <= 21.8",
+    "consequence": "Keep the cap guard. Round 6 build: a capacity floor on settled (>= 25-step) holds with q > C_p: flow_a + flow_b >= C_p with P1 route shares 0.383/0.617 (every sealed model forecasts 14.15 total in this window); re-gate."
+   },
+   {
+    "metric": "DR4c partial saturation: TOT(141,170), CV(141,170) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); CV(a,b) = max over the two routes of (population SD / mean) of that route's flow over k=a..b, a route with mean <= 0.05 counting as 0; k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "21.8 < TOT(141,170) < 23.5, or TOT(141,170) >= 23.5 with CV(141,170) > 0.2",
+    "consequence": "No build. Wave-2 design: p-service holds at ramp 0.45 and 0.8, toll 2.5, 60 steps each, to bracket the capacity."
+   },
+   {
+    "metric": "DR4d capacity below C_p: TOT(141,170) | where TOT(a,b) = mean over k=a..b of (flow_a + flow_b); k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "TOT(141,170) < 18.5",
+    "consequence": "Flag promoted layer traffic_demand_flow for triage (C_p = 20.16 is not a safe cap at moderate overload). Round 6: lower the cap guard to TOT(141,170); re-gate."
+   },
+   {
+    "metric": "DR4e per-route shape above the cap: FA(141,170), FB(141,170) | where FA(a,b) = mean over k=a..b of flow_a; FB(a,b) = mean over k=a..b of flow_b; k = step index since the fresh reset (1..170, 'ok' rows of the fallback run)",
+    "threshold": "6.5 <= FA(141,170) <= 8.5 and FB(141,170) >= 14.5",
+    "consequence": "The Round-6 capacity rule from DR4a or DR4b uses per-route caps (route a = kappa x min(signal, 1-signal), excess on route b) instead of fixed shares."
+   }
+  ],
+  "holdout_triage_note": "computed as in holdout_triage on the fallback forecast; it is then an in-distribution holdout (no late horizon), reported with that caveat.",
+  "forecast": {
+   "script": "<shadow-lab>/reserve/wave1/traffic/forecast.py",
+   "command": "cd <shadow-lab> && bash shadow/run.sh reserve/wave1/traffic/forecast.py --fallback-initial '<reset initial observation JSON>'",
+   "output_file": "<shadow-lab>/reserve/wave1/traffic/forecast_fallback.json",
+   "when": "at execution time, from the reset's initial observation, BEFORE step 2 is sent",
+   "models": [
+    {
+     "label": "r5B_holdflow_floor",
+     "folder": "<shadow-lab>/structure/r5/traffic/B/release/traffic",
+     "folder_sha256": "203b0818c82942259f958429c0040198b04c82725b0be17c55cb0bdabbc41bdb"
+    },
+    {
+     "label": "st2_prev_public",
+     "folder": "<shadow-lab>/models/release/st2/traffic",
+     "folder_sha256": "4311e83b510a794c579920e28bde23e081406730814e23b56b08df7e00b248db"
+    },
+    {
+     "label": "st4_best_public",
+     "folder": "<shadow-lab>/models/release/best_public/traffic",
+     "folder_sha256": "f5cd9115cd7495952d1b7b892afc1d64874d15b289749d3225924abac86dd536"
+    }
+   ]
+  }
+ },
+ "evidence": [
+  "<shadow-lab>/data/runs/traffic/CMh_3DVFYQh62b8PV536HBrNSO1QCZak.jsonl",
+  "<shadow-lab>/data/runs/traffic/TCKahAV1ZGzpFV00IIfrSaI-maDTEwCD.jsonl",
+  "<shadow-lab>/data/runs/traffic/bOrc4ztI9G4K45Yaw_fCxYqFZJrH_MAX.jsonl",
+  "<shadow-lab>/data/runs/traffic/hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC.jsonl",
+  "<shadow-lab>/lanes/sys_traffic/SYSTEM_RESEARCH_MEMO.md",
+  "<shadow-lab>/models/best_known.json",
+  "<shadow-lab>/models/release/best_public/traffic/model.json",
+  "<shadow-lab>/models/release/st2/traffic/model.json",
+  "<shadow-lab>/shadow/common.py",
+  "<shadow-lab>/src/schedules.py",
+  "<shadow-lab>/static/kit_meta.json",
+  "<shadow-lab>/static/traffic/brief.json",
+  "<shadow-lab>/static/traffic/documents.json",
+  "<shadow-lab>/structure/boot.py",
+  "<shadow-lab>/structure/r4/judge_input/traffic_scout.json",
+  "<shadow-lab>/structure/r5/r5_records.json",
+  "<shadow-lab>/structure/r5/traffic/B/release/traffic/model.json",
+  "<shadow-lab>/structure/r6/friday/traffic_holdflow_floor/f01_out.json",
+  "<shadow-lab>/structure/r6/friday/traffic_holdflow_floor/f02_out.json",
+  "<shadow-lab>/structure/r6/friday/traffic_holdflow_floor/f03_out.json",
+  "<shadow-lab>/subs/ledger.jsonl",
+  "<shadow-lab>/systems/traffic/notes.md"
+ ]
+}
