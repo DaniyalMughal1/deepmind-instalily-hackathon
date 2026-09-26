@@ -1,0 +1,1032 @@
+{
+ "actions": [
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 0.8709294777363539,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 0.08113495446741581,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  },
+  {
+   "lead_time_buy": 1.0,
+   "maintenance": 0.256053882651031,
+   "order_quantity": 61.20672918856144,
+   "product_mix": 0.24501261953264475,
+   "production_effort": 1.5,
+   "receiving_effort": 0.8102028211578727
+  }
+ ],
+ "actions_sha256": "eb6a36f9a548eb1914a204bd8fcb794264fc59b235ea55f514269e6b3953e7ae",
+ "cap": 105,
+ "credits": 105,
+ "credits_remaining_after": 0,
+ "decision_rules": [
+  {
+   "consequence": "PROCEED: send k2..k105. STOP: send nothing more (not the drained W1 end state: silent reset or foreign run); no rule acts.",
+   "id": "R0_probe",
+   "metric": "k1 row (t1316)",
+   "threshold": "shipments < 3.0, 270.0 <= supplier <= 335.0, retail < 20.0",
+   "verdict": "PROCEED / STOP"
+  },
+  {
+   "consequence": "no rule acts, no build, no record",
+   "id": "R1_validity",
+   "metric": "header / actions sha / contiguity / finiteness / 105 ok rows / continuity",
+   "threshold": "any failure",
+   "verdict": "INVALID"
+  },
+  {
+   "consequence": "NO candidate: the onset replicate did not reach a bottom and restart by k45, so block B's supplier metrics are not interpretable; throughput values recorded only",
+   "id": "R2_reload",
+   "metric": "k_bot = argmin supplier k1-45; S_k45",
+   "threshold": "k_bot <= 42 and S_k45 >= S_bot + 30 (twin: k36, 24.2 -> 120.1)",
+   "verdict": "else V0_RELOAD_DEVIATES"
+  },
+  {
+   "consequence": "feeds R5",
+   "id": "R3_B_class",
+   "metric": "T_B = mean ship k61-75; slope_B = OLS supplier on k over k54-75 rows with 5 < S < 320 (>= 6 rows; else fallback k50-75 with >= 4 rows); ship_SB / ship_SB_med = mean / median ship on the slope rows; P_hat_B = slope_B + ship_SB; ramp_B = median ship k69-75 - median ship k61-67; dT_B = T_B - T_A (T_A = mean ship k16-35); k320_B",
+   "threshold": "in order: B_MIN: T_B >= 33 and slope_B <= -1.5 | B_INFLOW: T_B >= 33 and ((slope_B >= +1.5 and P_hat_B >= 40.71) or (no slope window and k320_B <= 60)) | B_UNSETTLED: ramp_B > 1.5 | B_BALSLOW: T_B >= 33 and slope_B > -1.5 and |P_hat_B - 35.71| <= 5 | B_NULL: |dT_B| < 2.5 | B_LOWER: dT_B <= -2.5 | B_SAT: T_B < 33 and (slope_B > -1.5 or no window) | else B_AMBIG",
+   "verdict": "B class"
+  },
+  {
+   "consequence": "V1 requires balance_B true and balance_C not false",
+   "id": "R4_balance",
+   "metric": "P_hat_B = slope_B + mean ship on the slope rows; P_hat_C likewise over k84-105 (C_DECL only)",
+   "threshold": "|P_hat - 35.71| <= 5.0",
+   "verdict": "balance holds / fails"
+  },
+  {
+   "consequence": "C_LEADCAP adds the lead cap term to the V1 layer",
+   "id": "R4b_C_class",
+   "metric": "T_C = mean ship k91-105; S_C_min = min supplier k91-105; slope_C (k84-105)",
+   "threshold": "after B_MIN: C_PCAP S_C_min < 5 and |T_C - 35.71| <= 3.5 | C_LEADCAP T_C <= 32.21 and slope_C >= 1.5 | C_DECL slope_C <= -1.5 and |T_C - T_B| < 2.5 | else C_OTHER. Otherwise: C_LEADNULL |T_C - T_B| < 2.5, C_LEADDOWN <= -2.5, C_LEADUP >= +2.5 (recorded only)",
+   "verdict": "C class"
+  },
+  {
+   "consequence": {
+    "V0_RELOAD_DEVIATES": "NO candidate: the onset replicate did not reach a bottom and restart by k45, so block B's supplier metrics are not interpretable; throughput values recorded only",
+    "V1_BALANCE_PRODCAP": "BUILD supply_chain_loadbalance (Round 7): late-loaded-hold layer on best_public st2 (>= 40 steps after the last action change); shipments := min(T_hat, P0 when the supplier is empty), T_hat = min(CR*recv, CP*prod); supplier := balance path S' = P0 - T_hat, clipped to [0, root plateau], i.e. pinned at 0 where T_hat >= P0. Domain D2 (sealed): production >= 0.85, receiving >= 0.35, order >= 40, maintenance <= 0.5 (validated span; E102 at maint 1.0 contradicts L_min), lead <= 1.0 if C_PCAP or C_DECL cleared lead 1.0, else (C_LEADCAP) lead <= 0.6 and no lead term. Byte-identical to st2 outside D2. Constants refitted with W1/W2 rows in the deployment fit only (G1)",
+    "V1x_PIN_MAGNITUDE_FALSIFIED": "NO candidate: production 1.5 drives T above P0 (supplier declines, balance holds) but the unpinned throughput ship_SB_med < 37.5 falsifies the L_min magnitude (41.2); the deployed T_hat would be a law W2 just contradicted; record ship_SB",
+    "V2_PROD_SATURATES": "NO candidate: production-limited throughput saturates below P0; the interior hold's high T is not production-explained; record T_B",
+    "V2b_BALANCE_SAT_AT_P0": "NO candidate: balance confirmed (P_hat ~ P0), production raises T to about P0 and saturates there, so the interior's slow recovery is reproduced out of run (slow recovery = T just under a fixed inflow); no pinned regime at production 1.5; record T_B, slope_B",
+    "V3_PROD_NOT_DRIVER": "NO candidate: balance recorded, production is not the throughput driver here (L_min falsified out of run); record the lead result",
+    "V4_INFLOW_CONTROL": "NO candidate: production raises the supplier inflow itself (single point; no law buildable before the freeze); record",
+    "V5_AMBIGUOUS": "NO candidate: signatures do not match a sealed class"
+   },
+   "id": "R5_verdict",
+   "metric": "A_ok, B class, balance, C class",
+   "threshold": "V0: not A_ok | V1: B_MIN & balance_B & ship_SB_med >= 37.5 & C in {C_PCAP, C_LEADCAP, C_DECL} & balance_C not false | V1x: B_MIN & balance_B & settled (ramp_B <= 1.5) & ship_SB_med < 37.5 | V2: B_SAT | V2b: B_BALSLOW | V3: B_NULL or B_LOWER | V4: B_INFLOW | else V5 (incl. B_UNSETTLED, B_AMBIG)",
+   "verdict": "V0..V5"
+  }
+ ],
+ "design_id": "W2-supply_chain",
+ "evaluator": "evaluate_w2.py",
+ "evaluator_sha256": "b1b7c79ecd7ce6b91adbfbe88a9d6344ca00068934d0fa61180c70c6adc54aae",
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "4ca83ca7b3c0e65248d95ca71036652b3d3a450a36d2ae35bcf7e7e355ffe308",
+ "hypotheses": [
+  {
+   "id": "H_min_leadnull",
+   "predicted_signature": "B: T_B 40.45 [34.8, 42.49] (L_min point 41.2), supplier turns from +12/step to slope_B -5.66 [-14.23, -2.86], P_hat_B 35.76 [31.96, 38.96]; C: supplier pinned (S_C_min 0.0 [0.0, 78.23]) with T_C 35.73 [33.04, 40.6] (= P0 when pinned) or still declining (slope_C -4.3 [-8.53, -2.22]); ship_SB_med 41.35 [39.68, 45.3] (>= 37.5). Verdict V1 (C_PCAP or C_DECL).",
+   "statement": "Slow loaded recovery is a supplier balance: dS/dt = P - T with a fixed inflow ceiling P0 = 35.71 (independent of production and lead), and loaded throughput T = min(55.95*receiving, 27.45*production) (fits 8 CHOSEN operating points within 0.7; t531 (resid -2.9) and E102 (resid -11.5) contradict it). The interior hold recovered slowly because production 1.25 put its mean T (34.8 = base 30.7 plus a +17 spike every 4th step) just under P0. Lead has no effect."
+  },
+  {
+   "id": "H_min_leadcap",
+   "predicted_signature": "B as H_min_leadnull (T_B 40.48 [34.87, 42.49], slope_B -5.62 [-14.54, -2.59]); C: T_C 29.55 [28.26, 30.78], the supplier recovers at slope_C 5.94 [3.34, 8.64]. Verdict V1 (C_LEADCAP).",
+   "statement": "As H_min_leadnull in B, but lead_time_buy 1.0 caps throughput near 28-31 (the E102 prod-1.5 runs, all at lead 1.0, delivered only 29.5)."
+  },
+  {
+   "id": "H_pin_weak",
+   "predicted_signature": "B: T_B 36.6 [36.03, 37.23], ship_SB_med 36.62 [36.05, 37.26] (< 37.5), slope_B -0.91 [-3.8, 1.77], P_hat_B 35.94 [33.35, 38.74]. Verdict V1x or V2b (both no build).",
+   "statement": "Production 1.5 pushes T above P0 but well below the L_min value (T ~36-37.3): the supplier declines slowly or pins late; the L_min magnitude is falsified (t531 pattern: T_hat 37.1, observed 34.1)."
+  },
+  {
+   "id": "H_satP0",
+   "predicted_signature": "B: T_B 34.13 [33.09, 35.33], slope_B 1.41 [-1.4, 4.4], P_hat_B 36.12 [33.15, 39.18]. Verdict V2b.",
+   "statement": "Production lifts T to about P0 and saturates there (T ~33-35.5): the balance holds and the recovery is slow, reproducing the interior hold's slow recovery out of run; no pinned regime at production 1.5."
+  },
+  {
+   "id": "H_sat",
+   "predicted_signature": "B: T_B 30.02 [28.26, 31.74], supplier keeps rising at slope_B 5.24 [2.14, 8.92], P_hat_B 36.17 [33.55, 39.44]. Verdict V2.",
+   "statement": "Production-limited throughput saturates below the inflow (E102-like ~28-32), so production 1.5 cannot push T above P0: slow recovery, never a pinned hold, and the interior's T 34.8 is not explained by production."
+  },
+  {
+   "id": "H_pnull",
+   "predicted_signature": "B: T_B 23.99 [22.43, 25.4] (|T_B - T_A| < 2.5), supplier recovers at slope_B 10.78 [7.03, 14.09] to the ~346 plateau by k~62. Verdict V3.",
+   "statement": "Production does not set loaded throughput at this operating point; the interior hold's high T came from another control (maintenance, order, mix or lead)."
+  },
+  {
+   "id": "H_inflow",
+   "predicted_signature": "B: T_B 41.29 [39.71, 42.69] but the supplier rises fast, slope_B 13.29 [4.65, 26.25], P_hat_B 53.84 [47.4, 61.09] (>= 40.71). Verdict V4.",
+   "statement": "Production raises the supplier inflow itself (P scales with production), so the recovery speed is set by production directly, not by the balance with a fixed P0."
+  }
+ ],
+ "incumbent_forecast_of_W2_metrics": {
+  "S_C_min": 353.5261745644908,
+  "S_bot": 300.53996502526235,
+  "S_k45": 353.220720720671,
+  "T_A": 9.934597090928735,
+  "T_B": 16.936534893620788,
+  "T_C": 20.75942090830678,
+  "k_bot": 1
+ },
+ "mode": "EXTENSION",
+ "parent_exp_id": "E103L",
+ "parent_run_id": "arnKyHiK6Tgn-sVPLBtO6slYoXmaRVYc",
+ "probe": {
+  "evaluator_cmd": "evaluate_w2.py --probe --log <segment log>",
+  "note": "send k1 only, run the probe, then send k2..k105 only on PROCEED",
+  "rule": "R0_probe"
+ },
+ "question": "What controls the slow loaded supplier recovery? Specifically: is the recovery rate the balance P0 - T between a fixed supplier inflow (~35.7) and a loaded throughput T set by production (T = min(55.95*recv, 27.45*prod)), so that production 1.5 at the APRBS action (T_hat 41.2 > P0) turns the post-bottom recovery into a decline toward a pinned supplier; or does production saturate, not act on T, or act on the inflow? And does lead_time_buy 1.0 cap throughput?",
+ "reconciliation_w1": "W1 rule 9 (D3.H_notrecv, PR09/P5 wave2 rank 2) ordered one-factor production_effort 0.87 -> 1.5 and lead_time_buy 0.08 -> 1.0 steps on a loaded baseline; rule 4 (D2.steady) excluded the maintenance-vs-idle pause. This design runs exactly those two steps, same levels, each one-factor vs the preceding block, after re-establishing the loaded baseline with a replicate of the recorded t998 onset (the run sits at r after a finished drain).",
+ "revision": "v2 after adversarial review (review/): B_INFLOW needs raised P_hat; B_BALSLOW/V2b; B_UNSETTLED; slope window k54-75; V1 magnitude check (ship_SB_med >= 37.5) else V1x; domain D2 with maintenance <= 0.5 and a lead limit; sent row required for every ok row. Schedule unchanged.",
+ "segments": [
+  {
+   "action": {
+    "lead_time_buy": 0.08113495446741581,
+    "maintenance": 0.256053882651031,
+    "order_quantity": 61.20672918856144,
+    "product_mix": 0.24501261953264475,
+    "production_effort": 0.8709294777363539,
+    "receiving_effort": 0.8102028211578727
+   },
+   "block": "A_onset",
+   "k_first": 1,
+   "k_last": 45,
+   "steps": 45,
+   "t_first": 1316,
+   "t_last": 1360
+  },
+  {
+   "action": {
+    "lead_time_buy": 0.08113495446741581,
+    "maintenance": 0.256053882651031,
+    "order_quantity": 61.20672918856144,
+    "product_mix": 0.24501261953264475,
+    "production_effort": 1.5,
+    "receiving_effort": 0.8102028211578727
+   },
+   "block": "B_prod15",
+   "k_first": 46,
+   "k_last": 75,
+   "steps": 30,
+   "t_first": 1361,
+   "t_last": 1390
+  },
+  {
+   "action": {
+    "lead_time_buy": 1.0,
+    "maintenance": 0.256053882651031,
+    "order_quantity": 61.20672918856144,
+    "product_mix": 0.24501261953264475,
+    "production_effort": 1.5,
+    "receiving_effort": 0.8102028211578727
+   },
+   "block": "C_lead10",
+   "k_first": 76,
+   "k_last": 105,
+   "steps": 30,
+   "t_first": 1391,
+   "t_last": 1420
+  }
+ ],
+ "simulator_sha256": "1b47a668bcb0fa13ad425a42fe12f21583bf48db51b7db52f7ccd307ced93963",
+ "start_t": 1316,
+ "system": "supply_chain",
+ "v1_domain_D2": {
+  "hold_age": ">= 40 steps after the last action change",
+  "lead_time_buy": "<= 1.0 if C_PCAP or C_DECL (lead 1.0 cleared), else <= 0.6 (C_LEADCAP)",
+  "maintenance": "<= 0.5",
+  "order_quantity": ">= 40",
+  "outside": "byte-identical to best_public st2",
+  "production_effort": ">= 0.85",
+  "receiving_effort": ">= 0.35"
+ }
+}

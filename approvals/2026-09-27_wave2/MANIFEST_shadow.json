@@ -1,0 +1,315 @@
+{
+ "sealed_by": "main session, Sat 2026-09-26 evening (0 credits spent)",
+ "protocol_sha256": "e4652f3e084ddc96e3211421e597e8d45d591c63e0d1be0435d90cb6a128c9ba",
+ "shadow_base": "5764dbe (sync of Production c2ca0d3)",
+ "systems": {
+  "ad_auction": {
+   "recommendation": "RUN",
+   "remaining_before": 110,
+   "files_sha256": {
+    "README.md": "b0d0bc7f4cb999f1e366e711889b14d30f31d27556e8ee442cff8f007b2a2bfd",
+    "design.json": "d0a7a27709643f3f8baba8f365c7ef96aa9690068c25838d37fe72f95f109315",
+    "evaluate_w2.py": "988f82ca5918581f8d8164d660ae7d102e556a48771b4d1dad266c80fcbdba2f",
+    "forecast.json": "54e4af3e2e5a9a175b6a7cc5e6bc39210a9adc070ec0abcf74a7d27e59dc1ae5"
+   },
+   "credits": 60,
+   "remaining_after": 50,
+   "mode": "extension t1311",
+   "deviation_from_W1_order": "throttle ahead of PR07 order if DR_BUILD",
+   "probe": "DR0: conversions >= 1.5 at first ok row k<=3 (read by evaluate_w2 on the partial log)",
+   "designs": [
+    {
+     "file": "design.json",
+     "design_id": "W2-ad_auction",
+     "n": 60,
+     "actions_sha256": "7e655560acd407cf706a97768f0a191e112c262b3f91a1ad1a9b60502b061db4",
+     "parent_run_id": "-6j6lXrAQeVHJgFdyTpJSz2KnIqepoOb",
+     "start_t": 1311
+    }
+   ]
+  },
+  "epidemic": {
+   "recommendation": "SKIP",
+   "remaining_before": 70,
+   "files_sha256": {
+    "README.md": "2ed7a6c0851012713f28370bd0e738153dd1d2b079a02b59bd07c3ad7c5a056a",
+    "SKIP.json": "d0670b6ac77ba3f30e0711477a1060359144ba8d685d3bda39f7138b98a4907b"
+   },
+   "credits": 0,
+   "remaining_after": 70
+  },
+  "hospital_queue": {
+   "recommendation": "RUN",
+   "remaining_before": 120,
+   "files_sha256": {
+    "README.md": "9b3e58515bd85684f65d37c8888012cde824a4b738093e45389d59acc0f83105",
+    "design.json": "17d8bcb92d8b88064a91f8a98eb8a22954a3d75d04a3b89fac164d15db2af05b",
+    "evaluate_w2.py": "0a1c353721aca4dc4191f6f96628567e545d0a40a521227cfb912f590a4d335b",
+    "forecast.json": "ba25b8d143e059911ea0918071c1b52bd70fdcb1b2242e254ef0aba1f85ca637"
+   },
+   "credits": 120,
+   "remaining_after": 0,
+   "mode": "extension t1301",
+   "deviation_from_W1_order": "replaces W1 rule-8 staffing-2.5 hold",
+   "probe": "evaluate_w2 --probe: P0 |dQ|<=40, |dW|<=20 vs t1300",
+   "designs": [
+    {
+     "file": "design.json",
+     "design_id": "W2-hospital_queue",
+     "n": 120,
+     "actions_sha256": "13ec151c8d0cb01117f243e4af0a453f52fd526beb37f04d85e054c0c60b3916",
+     "parent_run_id": "EY7Rg8zAuWKuEVcS3g0KSG-97l3l9eVC",
+     "start_t": 1301
+    }
+   ]
+  },
+  "market": {
+   "recommendation": "SKIP",
+   "remaining_before": 138,
+   "files_sha256": {
+    "README.md": "71d207fbed0d064b4fa3ef0bc0ef9a8c9d4b73962ee3d9a5459339bc66ba04c9",
+    "SKIP.json": "e5c723029bb5f5154f59182d88054895720dedca5e8dfd7adfd80bd3759fc6ef"
+   },
+   "credits": 0,
+   "remaining_after": 138
+  },
+  "power_grid": {
+   "recommendation": "RUN",
+   "remaining_before": 95,
+   "files_sha256": {
+    "README.md": "81973b72c14be1fc86e2848ea66c36448fca9d4a85769df7276df6c6fb8d199e",
+    "design.json": "d33f9cf688d80bae69346fe96449a607e1fda3ffb3f2cb9b0e8daa21b5d63174",
+    "evaluate_w2.py": "04cfa652954ec505e3a820c1983ddb8e0e344f8f2adbe0779647b4dde56796c7",
+    "forecast.json": "247600efef3210d552ec27ba632c4c8c9b1f797d4f2336757beea4619b98fdfc",
+    "selftest.json": "e9ad34bdd18d37c552fba77b01b6579bdedaf63dc3d4ddf6ae00d3b7ea45b566"
+   },
+   "credits": 95,
+   "remaining_after": 0,
+   "mode": "extension t1326",
+   "deviation_from_W1_order": "none",
+   "probe": "evaluate_w2 --probe: load(1326) in [90,104]",
+   "designs": [
+    {
+     "file": "design.json",
+     "design_id": "W2-power_grid",
+     "n": 95,
+     "actions_sha256": "fb0fa5585a6eee7e5d7f550026d56f7730a18bf2609bd33d087a5e13ed9aebbd",
+     "parent_run_id": "DA8rDoCANIcav3JhTFMGanMrXxyE7HNr",
+     "start_t": 1326
+    }
+   ]
+  },
+  "reservoir": {
+   "recommendation": "SKIP",
+   "remaining_before": 70,
+   "files_sha256": {
+    "README.md": "d4538337e5d434010cf0c15d507cf0a5996ebae8216097b658d51a00157fc727",
+    "SKIP.json": "edfa07ef176b3097258cf9361ec9fccfd95d6d8a0d7175f806b0f07b26337023"
+   },
+   "credits": 0,
+   "remaining_after": 70
+  },
+  "social_contagion": {
+   "recommendation": "RUN",
+   "remaining_before": 80,
+   "files_sha256": {
+    "README.md": "22459c5c6e79a804c52172a9b0cc5b34591ccea7e37e1590fa8ca8387044afb9",
+    "design.json": "b6156decb23fce102f1a6c36ad850c0af1eb39643bd5224e90e33fb83cadb664",
+    "evaluate_w2.py": "8f5828c08a790bc02fa8a1f8611e2fb94ac4ce29f2a5bd7fe6a9d54b7a514bb5",
+    "forecast.json": "99d9ebeb1e56401046e6bdbeb601fe9120136a7e17504a50556d7577c1a12aa5",
+    "selftest_out.json": "fd9cd645d144faf25ca141f7bdb21d7d39e9f3df05926a44dd2e97f35de158cc"
+   },
+   "credits": 80,
+   "remaining_after": 0,
+   "mode": "fresh_reset (release-long-run; reroll to E102 box)",
+   "deviation_from_W1_order": "replaces W1 W2-dose; bridge-0.8 dose question abandoned",
+   "probe": "none (fresh reset)",
+   "designs": [
+    {
+     "file": "design.json",
+     "design_id": "W2-social_contagion",
+     "n": 80,
+     "actions_sha256": "4ec91f71912c8011d85f0b7d7ce3d3030e50b2071966af38dcb243a7caaa9a3c",
+     "reroll": {
+      "max_tries": 60,
+      "target": {
+       "adopters_a": [
+        44.0,
+        4.0
+       ],
+       "adopters_b": [
+        38.5,
+        5.5
+       ]
+      },
+      "tol": 1.0
+     }
+    }
+   ]
+  },
+  "supply_chain": {
+   "recommendation": "RUN",
+   "remaining_before": 105,
+   "files_sha256": {
+    "README.md": "c76eaa67cbfa88783246f3ed6f409423f5d6a4360945936186ed4da4b9a7e9f0",
+    "design.json": "43895154718c275f148a8728f03fe40cf8f229f7081b53de2131ab040151aa8f",
+    "evaluate_w2.py": "b1b7c79ecd7ce6b91adbfbe88a9d6344ca00068934d0fa61180c70c6adc54aae",
+    "forecast.json": "4ca83ca7b3c0e65248d95ca71036652b3d3a450a36d2ae35bcf7e7e355ffe308",
+    "selftest.json": "06dbbcd0a94fa448e0005ead57e3fd2ae63be70a2082de7431677130f7cfc253"
+   },
+   "credits": 105,
+   "remaining_after": 0,
+   "mode": "extension t1316",
+   "deviation_from_W1_order": "none (runs W1 rule-9 steps after a reload)",
+   "probe": "evaluate_w2 --probe: ship<3, S in [270,335], R<20 at k1",
+   "designs": [
+    {
+     "file": "design.json",
+     "design_id": "W2-supply_chain",
+     "n": 105,
+     "actions_sha256": "eb6a36f9a548eb1914a204bd8fcb794264fc59b235ea55f514269e6b3953e7ae",
+     "parent_run_id": "arnKyHiK6Tgn-sVPLBtO6slYoXmaRVYc",
+     "start_t": 1316
+    }
+   ]
+  },
+  "traffic": {
+   "recommendation": "RUN",
+   "remaining_before": 100,
+   "files_sha256": {
+    "README.md": "588fb79a1d386faafce69eb6fd871362e8a5a40a6fa5e45299b909d20d56d2ba",
+    "design.json": "72cfed9d9c49a8d986d060780b39937b273320fae53e78b3542c52370921f90b",
+    "design_C.json": "bdf10342fb45be1f2bdf6aaa3e03da60d7c2e30d42d0edb39d51a7746ab37e60",
+    "design_L.json": "c030d48dd3fa1edad54e65c73ea148f863d5931f24769501ca5ba6d1285358d5",
+    "design_P.json": "cd30f382c1074da7f88a1b4b64cd9737a88475a610012ed1f8744d2b44bef52e",
+    "evaluate_w2.py": "0a588c1a7b479f92c39d962fa895952df1a76634d5458bd49e53c94c89514f9e",
+    "forecast.json": "2b85a784a1f999f09e96c57e9060e094f6e21a7f36f2905f0f387a7b900ce463",
+    "selftest_w2.json": "97b1588239f62399f0e67809996ec4fed697df857ada233622be722606cf64dc"
+   },
+   "credits": 100,
+   "remaining_after": 0,
+   "mode": "fresh_reset x3 (release-long-run)",
+   "deviation_from_W1_order": "replaces W1 pick W2_lane075",
+   "probe": "none (fresh resets)",
+   "designs": [
+    {
+     "file": "design_L.json",
+     "design_id": "W2-traffic-L",
+     "n": 33,
+     "actions_sha256": "fcfcae2420cd865aabab104fbca7f649322c082871b1df75d1b26c5e17bc6e9f",
+     "reroll": null
+    },
+    {
+     "file": "design_C.json",
+     "design_id": "W2-traffic-C",
+     "n": 33,
+     "actions_sha256": "bf81b67c59c10f03bbb424a5f5b1ab4fd9a61d7ce812cae2208a34d03a5a72f3",
+     "reroll": null
+    },
+    {
+     "file": "design_P.json",
+     "design_id": "W2-traffic-P",
+     "n": 34,
+     "actions_sha256": "c058674ce1dd050b084da728570aa1d7de7b6a00c9545a3b92762964cc11c2f3",
+     "reroll": null
+    }
+   ]
+  },
+  "wildlife": {
+   "recommendation": "RUN",
+   "remaining_before": 70,
+   "files_sha256": {
+    "README.md": "ee057c262ff699360df41cbbb747afb366cd89b280528fcbea5f6967edc76780",
+    "design.json": "fc9ae8faac2681b2381b9ddb6fd54609d0e99172853f3ba9b3b08115d6cb942f",
+    "evaluate_w2.py": "6c31d928268672ac9f3c21d985671ce9241596493d0502f8dceb4ef0bd017ae8",
+    "forecast.json": "623349717ac864a7e2094920fa5262f43432e459d1516a65b211c9ce02a0a478",
+    "selftest.json": "ed52cfa0255b74f856e27f248d042fdc8ecb359431c95c284eee98bc8aa17639"
+   },
+   "credits": 70,
+   "remaining_after": 0,
+   "mode": "extension t1281",
+   "deviation_from_W1_order": "none",
+   "probe": "evaluator continuity check on first row (predators in [1.5,3.0], |prey-prey(1280)|<=25)",
+   "designs": [
+    {
+     "file": "design.json",
+     "design_id": "W2-wildlife",
+     "n": 70,
+     "actions_sha256": "84aae3f9cbbda4b4b59ebfdb63d06a5a80e38a956ce13211ed53c5d20796b83a",
+     "parent_run_id": "jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF",
+     "start_t": 1281
+    }
+   ]
+  }
+ },
+ "ranking": [
+  {
+   "rank": 1,
+   "system": "traffic",
+   "V": 0.013,
+   "P_resolve": 0.84,
+   "P_exploit": 0.65,
+   "score": 0.0071,
+   "note": "every verdict yields a candidate; most value is the zero-credit V0 (cap guard off); W2-marginal EVSI +0.001..+0.003 plus P(loss) ~3% -> ~0.5%"
+  },
+  {
+   "rank": 2,
+   "system": "ad_auction",
+   "V": 0.006,
+   "P_resolve": 0.82,
+   "P_exploit": 0.5,
+   "score": 0.00246,
+   "note": "P(DR_BUILD) ~0.51 (throttle), else PR07 r-rest correction"
+  },
+  {
+   "rank": 3,
+   "system": "power_grid",
+   "V": 0.003,
+   "P_resolve": 0.8,
+   "P_exploit": 0.49,
+   "score": 0.00118,
+   "note": "P(build verdict) ~0.65 x P(gated) ~0.75; central below +0.005 bar; P(clear|upload) ~0.2"
+  },
+  {
+   "rank": 4,
+   "system": "hospital_queue",
+   "V": 0.0035,
+   "P_resolve": 0.65,
+   "P_exploit": 0.5,
+   "score": 0.00114,
+   "note": "reviewer central (designer +0.0055); build only on H_cap/H_diag/H_bal"
+  },
+  {
+   "rank": 5,
+   "system": "wildlife",
+   "V": 0.0028,
+   "P_resolve": 0.6,
+   "P_exploit": 0.45,
+   "score": 0.00076,
+   "note": "value mostly V_CRASH/V_SPLIT; integrated W2 increment ~+0.0005"
+  },
+  {
+   "rank": 6,
+   "system": "social_contagion",
+   "V": 0.003,
+   "P_resolve": 0.6,
+   "P_exploit": 0.27,
+   "score": 0.00049,
+   "note": "build only on HB_ACC (P ~0.23 unconditional); thr 0.6 extrapolation"
+  },
+  {
+   "rank": 7,
+   "system": "supply_chain",
+   "V": 0.0025,
+   "P_resolve": 0.6,
+   "P_exploit": 0.09,
+   "score": 0.00014,
+   "note": "build only on V1 (P ~0.2) and P(gated|V1) ~0.4; mechanism resolution, not a candidate source"
+  }
+ ],
+ "allocation": {
+  "run_credits": 630,
+  "unspent": 328,
+  "total_before": 958
+ }
+}

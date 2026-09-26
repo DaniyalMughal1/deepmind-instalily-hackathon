@@ -1,0 +1,655 @@
+{
+ "actions": [
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 0.0
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  },
+  {
+   "corridor_access": 0.0,
+   "habitat_protection": 1.0,
+   "hunting_quota": 5.5
+  }
+ ],
+ "actions_sha256": "84aae3f9cbbda4b4b59ebfdb63d06a5a80e38a956ce13211ed53c5d20796b83a",
+ "cap": 70,
+ "continuity_check": "first W2 row (t=1281): both predators in [1.5, 3.0] and |prey - prey(1280)| <= 25 in both regions (prey(1280) = 49.18 / 35.06); otherwise stop and do not release the guard",
+ "credits": 70,
+ "decision_rule": [
+  {
+   "id": "DR1_fate",
+   "metric": "per region, hold step s = t - 1295 (entry x0 = observation at t=1295): m = mean prey s=46..55 (t=1341..1350); b = OLS slope s=36..55; exponential-approach fit on s=16..55 (grid over a, OLS of log|y-a| on s, min SSE); A = m if |b| <= 0.05, else fit a if tau <= 80, else undefined; m_SP = mean s=46..55 of the sealed SP law simulated from the observed x0 at q=5.5; d_SP = m - m_SP. Classes (evaluate_w2.region_metrics): NO_RESPONSE if m >= NR (N 103.043, S 82.285); else CRASH if m <= CR (N 35.0, S 20.0) or A <= CR; else PLATEAU if m >= LO (N 45.0, S 30.0) and (|b| <= 0.12 or A >= LO); else SLIDE. SP_consistent: PLATEAU and |d_SP| <= W (N 7.0, S 8.0; the 5-95% SP bootstrap spread plus 1.0).",
+   "outcomes": [
+    {
+     "consequence": "Round 7 builds wildlife_sphold: SP surplus-production prey layer per region, regime hunting_quota >= 5 and habitat_protection >= 0.9; X' = max(7, X + r X (1-(X/K)^theta) - min(q, eX) - k_c c X) with the corridor loss k_c fitted on data/runs E103L 877-983 (G0, gate-visible; the R6 P5 onset gap); r, theta FROZEN at the sealed pre-W2 values (forecast.json sp.params, fitted on W1 t=1158-1211 + E103L 787-801; W2 rows are NOT fitted, so W2 stays the out-of-run evidence for q < 6.9); coverage per region: every q >= 5 except the knife-edge band |q - gmax_sealed| < 0.2 (N 5.80-6.20, S 5.50-5.90), which stays the incumbent; i.e. the SP plateau branch below the band and the SP crash dynamics above it, including q in [gmax + 0.2, 6.9) (review fix (a)).",
+     "verdict": "V_SP",
+     "when": "both regions PLATEAU and SP_consistent"
+    },
+    {
+     "consequence": "same layer, but r, theta refitted with the W2 hold rows (disclosed in-sample for q < 6.9; verifier discount); same coverage rule with the refit law's own gmax (incumbent kept where |q - gmax_refit| < 0.2), so a ghost truth (H4) that lowers the refit gmax moves the band down with it.",
+     "verdict": "V_PLATEAU_OFF",
+     "when": "both PLATEAU, not both SP_consistent"
+    },
+    {
+     "consequence": "Round 7 builds the q-independent refuge crash law for q >= 5 (the R6 crash branch, no quota branch; per-region onset time constant interpolated in q between the W1 q=8 fit and the W2 q=5.5 fit; corridor loss as above). No SP layer.",
+     "verdict": "V_CRASH",
+     "when": "both CRASH"
+    },
+    {
+     "consequence": "one layer with per-region branches: in the PLATEAU region the V_SP layer (frozen sealed r, theta; knife-edge band |q - gmax_sealed| < 0.2 kept as incumbent), in the CRASH region the refuge crash law for every q >= 5.",
+     "verdict": "V_SPLIT",
+     "when": "one region PLATEAU, the other CRASH"
+    },
+    {
+     "consequence": "SP law falsified at q=5.5; no q < 6.9 build. Round 7 at most a q >= 6.9 crash-branch layer if its pre-gate central gain is >= +0.003, else keep st4.",
+     "verdict": "V_WEAK_RESPONSE",
+     "when": "a NO_RESPONSE region and the other NO_RESPONSE or PLATEAU"
+    },
+    {
+     "consequence": "no q < 6.9 build; same restricted option as V_WEAK_RESPONSE. No wildlife credits remain.",
+     "verdict": "V_AMBIGUOUS",
+     "when": "anything else (any SLIDE; NO_RESPONSE with CRASH)"
+    },
+    {
+     "consequence": "none",
+     "verdict": "INVALID",
+     "when": "missing/duplicate/non-finite rows, header actions not matching actions_sha256, or a t=1.. log failing the continuity test"
+    }
+   ]
+  },
+  {
+   "id": "DR2_information_only",
+   "metric": "early error vs SP (s=1..20), MAE vs SP and vs the R6 law, first s below 0.75 K, rest-block entry vs the analog prediction band, predator hold means",
+   "outcomes": [
+    {
+     "consequence": "onset calibration input for the Round-7 fit; no threshold, no build, no flag",
+     "verdict": "information_only"
+    }
+   ]
+  }
+ ],
+ "decision_rules": [
+  {
+   "id": "DR1_fate",
+   "metric": "per region, hold step s = t - 1295 (entry x0 = observation at t=1295): m = mean prey s=46..55 (t=1341..1350); b = OLS slope s=36..55; exponential-approach fit on s=16..55 (grid over a, OLS of log|y-a| on s, min SSE); A = m if |b| <= 0.05, else fit a if tau <= 80, else undefined; m_SP = mean s=46..55 of the sealed SP law simulated from the observed x0 at q=5.5; d_SP = m - m_SP. Classes (evaluate_w2.region_metrics): NO_RESPONSE if m >= NR (N 103.043, S 82.285); else CRASH if m <= CR (N 35.0, S 20.0) or A <= CR; else PLATEAU if m >= LO (N 45.0, S 30.0) and (|b| <= 0.12 or A >= LO); else SLIDE. SP_consistent: PLATEAU and |d_SP| <= W (N 7.0, S 8.0; the 5-95% SP bootstrap spread plus 1.0).",
+   "outcomes": [
+    {
+     "consequence": "Round 7 builds wildlife_sphold: SP surplus-production prey layer per region, regime hunting_quota >= 5 and habitat_protection >= 0.9; X' = max(7, X + r X (1-(X/K)^theta) - min(q, eX) - k_c c X) with the corridor loss k_c fitted on data/runs E103L 877-983 (G0, gate-visible; the R6 P5 onset gap); r, theta FROZEN at the sealed pre-W2 values (forecast.json sp.params, fitted on W1 t=1158-1211 + E103L 787-801; W2 rows are NOT fitted, so W2 stays the out-of-run evidence for q < 6.9); coverage per region: every q >= 5 except the knife-edge band |q - gmax_sealed| < 0.2 (N 5.80-6.20, S 5.50-5.90), which stays the incumbent; i.e. the SP plateau branch below the band and the SP crash dynamics above it, including q in [gmax + 0.2, 6.9) (review fix (a)).",
+     "verdict": "V_SP",
+     "when": "both regions PLATEAU and SP_consistent"
+    },
+    {
+     "consequence": "same layer, but r, theta refitted with the W2 hold rows (disclosed in-sample for q < 6.9; verifier discount); same coverage rule with the refit law's own gmax (incumbent kept where |q - gmax_refit| < 0.2), so a ghost truth (H4) that lowers the refit gmax moves the band down with it.",
+     "verdict": "V_PLATEAU_OFF",
+     "when": "both PLATEAU, not both SP_consistent"
+    },
+    {
+     "consequence": "Round 7 builds the q-independent refuge crash law for q >= 5 (the R6 crash branch, no quota branch; per-region onset time constant interpolated in q between the W1 q=8 fit and the W2 q=5.5 fit; corridor loss as above). No SP layer.",
+     "verdict": "V_CRASH",
+     "when": "both CRASH"
+    },
+    {
+     "consequence": "one layer with per-region branches: in the PLATEAU region the V_SP layer (frozen sealed r, theta; knife-edge band |q - gmax_sealed| < 0.2 kept as incumbent), in the CRASH region the refuge crash law for every q >= 5.",
+     "verdict": "V_SPLIT",
+     "when": "one region PLATEAU, the other CRASH"
+    },
+    {
+     "consequence": "SP law falsified at q=5.5; no q < 6.9 build. Round 7 at most a q >= 6.9 crash-branch layer if its pre-gate central gain is >= +0.003, else keep st4.",
+     "verdict": "V_WEAK_RESPONSE",
+     "when": "a NO_RESPONSE region and the other NO_RESPONSE or PLATEAU"
+    },
+    {
+     "consequence": "no q < 6.9 build; same restricted option as V_WEAK_RESPONSE. No wildlife credits remain.",
+     "verdict": "V_AMBIGUOUS",
+     "when": "anything else (any SLIDE; NO_RESPONSE with CRASH)"
+    },
+    {
+     "consequence": "none",
+     "verdict": "INVALID",
+     "when": "missing/duplicate/non-finite rows, header actions not matching actions_sha256, or a t=1.. log failing the continuity test"
+    }
+   ]
+  },
+  {
+   "id": "DR2_information_only",
+   "metric": "early error vs SP (s=1..20), MAE vs SP and vs the R6 law, first s below 0.75 K, rest-block entry vs the analog prediction band, predator hold means",
+   "outcomes": [
+    {
+     "consequence": "onset calibration input for the Round-7 fit; no threshold, no build, no flag",
+     "verdict": "information_only"
+    }
+   ]
+  }
+ ],
+ "decision_rules_note": "decision_rules duplicates decision_rule (the W1 gateway field name) verbatim",
+ "design_id": "W2-wildlife",
+ "evaluator": {
+  "command": "bash shadow/run.sh reserve/wave2/wildlife/evaluate_w2.py --log data/reserve/wildlife/jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF.W2-wildlife.jsonl --out reserve/wave2/wildlife/RESULT_W2.json",
+  "file": "evaluate_w2.py",
+  "sha256": "6c31d928268672ac9f3c21d985671ce9241596493d0502f8dceb4ef0bd017ae8"
+ },
+ "evidence": [
+  "reserve/wave1/wildlife/RESULT_W1.json",
+  "reserve/wave1/wildlife/analysis/analysis.json",
+  "structure/r6/sat/wildlife/RESULT.json",
+  "structure/r6/sat/wildlife/ADDENDUM.json",
+  "structure/r6/sat/wildlife/s02_fit.json",
+  "structure/r6/sat/wildlife/s03_exposure.json",
+  "reserve/wave2/wildlife/work/e03_surplus.py",
+  "reserve/wave2/wildlife/work/e04_sp_fit.py",
+  "reserve/wave2/wildlife/work/e05_noise.py",
+  "reserve/wave2/wildlife/work/e07_curv.py",
+  "reserve/wave2/wildlife/work/e08_exposure.json",
+  "reserve/wave2/wildlife/work/e09_coverage.json",
+  "reserve/wave2/wildlife/work/e10_value.json"
+ ],
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "623349717ac864a7e2094920fa5262f43432e459d1516a65b211c9ce02a0a478",
+ "fresh_reset": "not used: the question needs the matched late-run state (predators about 2.1, as in W1) and a known entry; a reset reads predators 8-15. If the gateway refuses the extension, send nothing (no fallback).",
+ "hypotheses": [
+  {
+   "id": "H1_SP_plateau",
+   "predicted_signature": "PLATEAU in both regions with |d_SP| <= W. From the predicted entry, m = N 81.0 [77.1, 86.1], S 53.7 [47.5, 60.1] (bootstrap 5-50-95), b about -0.08 (N) / -0.11 (S) per step; settled plateau 80.0 / 52.4. Verdict V_SP.",
+   "statement": "The sealed SP law is right at q=5.5: a stable upper equilibrium where g(X) = 5.5 (regrowth maximum N 5.99 at X 63, S 5.72 at X 42, both above 5.5)."
+  },
+  {
+   "id": "H2_other_plateau",
+   "predicted_signature": "PLATEAU in both regions, |d_SP| > W in at least one (m in [LO, NR) outside m_SP +- W). Examples: incumbent st4's own hold forecast m = 92.9 / 75.6 (d_SP 12.2 / 21.7); a plateau at 0.55 K gives N 67.5 (off), S 54 (on). Verdict V_PLATEAU_OFF.",
+   "statement": "A stable plateau exists at q=5.5 but the SP law misplaces it (upper-branch regrowth mis-estimated)."
+  },
+  {
+   "id": "H3_crash",
+   "predicted_signature": "CRASH in both regions: m <= CR (N 35.0, S 20.0) or fitted A <= CR; refuge A about N 14-28, S 7-14; b <= -0.3 at s=36..55 unless already settled. Verdict V_CRASH.",
+   "statement": "No stable upper equilibrium at q=5.5 (sustained-hold regrowth maximum well below 5.5, or a q-independent refuge law): prey crash toward the protected refuge (W1: N 16-22, S 7-9)."
+  },
+  {
+   "id": "H4_ghost_slide",
+   "predicted_signature": "Indistinguishable from a plateau inside 55 steps: m about N 67-72, S 44-50, b -0.2 to -0.35, fitted A 58-69 / 36-47; d_SP -9 to -14 (N) / -4 to -10 (S). Selftest: V_PLATEAU_OFF 250/250 at 0.5% noise. Acceptable verdicts V_PLATEAU_OFF / V_AMBIGUOUS / V_CRASH; V_SP would be a false confirmation (0/250).",
+   "statement": "Knife-edge: the regrowth maximum is within 0.05-0.3 of 5.5 below it, so prey pass a slow bottleneck near X_gmax and crash only after 100+ steps."
+  },
+  {
+   "id": "H5_no_response",
+   "predicted_signature": "NO_RESPONSE: m >= 0.85 K (N >= 103.043, S >= 82.285). Verdict V_WEAK_RESPONSE.",
+   "statement": "Quota 5.5 barely lowers prey under full protection (the harvest identity fails at q=5.5)."
+  },
+  {
+   "id": "H6_split",
+   "predicted_signature": "north PLATEAU (SP-consistent), south CRASH. Verdict V_SPLIT.",
+   "statement": "Per-region split: north plateau (regrowth maximum clearly above 5.5), south crash (south maximum 5.72 is within 0.22 of 5.5; bootstrap P(south gmax < 5.5) = 0.15)."
+  }
+ ],
+ "mode": "EXTENSION",
+ "parent_exp_id": "E103L",
+ "parent_run_id": "jW04nJW8AuvTDmWbWRZeZXB_Z_VBDiAF",
+ "question": "Below the crash quotas seen so far (8, 7, 6.92), does a protected, corridor-closed harvest hold at hunting_quota 5.5 entered from near K settle on a stable plateau, and at the level the sealed surplus-production law (harvest = min(q, eX), regrowth fitted on the q=8 and q=7 crashes) predicts, or does it crash to the protected refuge, slide at a knife-edge, or barely respond (the incumbent's view)?",
+ "review_fixes": [
+  "fix 2: r, theta frozen at the sealed pre-W2 values under V_SP (W2 stays out-of-sample)",
+  "fix 1 option (a): V_SP coverage extended to q in [gmax + 0.2, 6.9) with SP crash dynamics; upside restated from e09/e10",
+  "minor: header without 'actions' -> INVALID in extension mode; continuity test also on t=1281-indexed logs; per-bin exposure counts and schedule bootstrap reported; risks disclosed in README"
+ ],
+ "round7_coverage_rule": "V_SP / V_PLATEAU_OFF / plateau region of V_SPLIT: all q >= 5 (h >= 0.9) except |q - gmax| < 0.2 (sealed gmax under V_SP: N 6.00, S 5.70); crash regions: all q >= 5",
+ "schedule_segments": [
+  {
+   "action": {
+    "corridor_access": 0.0,
+    "habitat_protection": 1.0,
+    "hunting_quota": 0.0
+   },
+   "role": "exact-r refill after the W1 p probe",
+   "steps": 15,
+   "t": [
+    1281,
+    1295
+   ]
+  },
+  {
+   "action": {
+    "corridor_access": 0.0,
+    "habitat_protection": 1.0,
+    "hunting_quota": 5.5
+   },
+   "role": "sub-crash quota hold q=5.5",
+   "steps": 55,
+   "t": [
+    1296,
+    1350
+   ]
+  }
+ ],
+ "selftest": {
+  "P_correct_primary": {
+   "H1_SP_plateau": 1.0,
+   "H2_other_plateau": 0.992,
+   "H3_crash": 0.948,
+   "H4_ghost_slide": 1.0,
+   "H5_no_response": 1.0,
+   "H6_split": 1.0
+  },
+  "P_correct_stress": {
+   "H1_SP_plateau": 0.996,
+   "H2_other_plateau": 0.972,
+   "H3_crash": 0.94,
+   "H4_ghost_slide": 0.996,
+   "H5_no_response": 1.0,
+   "H6_split": 0.992
+  },
+  "alt_q6.0_prior_weighted_fate_match": 0.176,
+  "file": "selftest.py",
+  "output": "selftest.json",
+  "prior_weighted_fate_match_q5.5": 0.86,
+  "sha256": "ed52cfa0255b74f856e27f248d042fdc8ecb359431c95c284eee98bc8aa17639"
+ },
+ "start_t": 1281,
+ "system": "wildlife",
+ "upside_if_resolved": {
+  "E_W2_increment_public": 0.00111,
+  "E_W2_increment_public_x_P_exploit_0.45": 0.0005,
+  "P_paired_public_gain_ge_0.005_given_build": 0.18,
+  "S1_W2_increment_over_q69_layer_by_verdict": {
+   "V_CRASH": 0.00335,
+   "V_PLATEAU_OFF": 0.00081,
+   "V_SP": 0.00163,
+   "V_SPLIT": 0.00238,
+   "V_WEAK_OR_AMBIGUOUS": 0.0
+  },
+  "S1_candidate_by_verdict": {
+   "V_CRASH": 0.00546,
+   "V_PLATEAU_OFF": 0.00177,
+   "V_SP": 0.00354,
+   "V_SPLIT": 0.00436,
+   "V_WEAK_OR_AMBIGUOUS": 0.0
+  },
+  "boot_5_50_95_schedule_resampling": {
+   "V_CRASH": {
+    "W2_increment": [
+     0.00158,
+     0.00324,
+     0.00549
+    ],
+    "candidate": [
+     0.0032,
+     0.0054,
+     0.00808
+    ]
+   },
+   "V_SP": {
+    "W2_increment": [
+     0.00048,
+     0.00151,
+     0.00321
+    ],
+    "candidate": [
+     0.00167,
+     0.00341,
+     0.00569
+    ]
+   },
+   "V_SPLIT": {
+    "W2_increment": [
+     0.00101,
+     0.00225,
+     0.00405
+    ],
+    "candidate": [
+     0.00227,
+     0.00424,
+     0.00662
+    ]
+   }
+  },
+  "candidate_public_central_given_build": 0.0028,
+  "pre_review_sealed_guard_increment_under_SP": 9e-05,
+  "range_judgment": [
+   -0.004,
+   0.008
+  ],
+  "source": "work/e09_coverage.py (+ .json), work/e10_value.py (+ .json); category_mimic seeds 11-13, 120 x 4000 steps, st4 runtime, candidate prey score 0.84 on covered regime rows",
+  "verdict_priors_judgment": {
+   "V_CRASH": 0.1,
+   "V_PLATEAU_OFF": 0.2,
+   "V_SP": 0.4,
+   "V_SPLIT": 0.1,
+   "V_WEAK_OR_AMBIGUOUS": 0.2
+  }
+ }
+}

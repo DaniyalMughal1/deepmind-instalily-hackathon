@@ -1,0 +1,232 @@
+{
+ "design_id": "W2-traffic",
+ "system": "traffic",
+ "mode": "fresh_reset_x3",
+ "version": "v2 (after adversarial review: three separate resets; v1 single-run design in rejected/)",
+ "execution": [
+  "gw.py release-long-run  (PERMANENTLY supersedes E103L run hm6SHBb-9bGE-mRcZgwmCtNaUmm24XeC; traffic has 100 credits and these three runs spend all 100, so no further extension is possible either way)",
+  "gw.py run-design reserve/wave2/traffic/design_L.json   (33 credits, own reset)",
+  "gw.py run-design reserve/wave2/traffic/design_C.json   (33 credits, own reset)",
+  "gw.py run-design reserve/wave2/traffic/design_P.json   (34 credits, own reset)",
+  "order is irrelevant (independent resets); run all three before evaluating",
+  "after each reset and BEFORE looking at any row: bash shadow/run.sh reserve/wave2/traffic/forecast.py --reset-initial <BLOCK> '<initial JSON>' (writes forecast_reset_<BLOCK>.json; the decision rules use no forecast)",
+  "evaluate: bash shadow/run.sh reserve/wave2/traffic/evaluate_w2.py --log-L <L log> --log-C <C log> --log-P <P log> --out reserve/wave2/traffic/RESULT_W2.json"
+ ],
+ "credits": 100,
+ "cap": 100,
+ "credits_remaining_after": 0,
+ "runs": {
+  "L": {
+   "file": "design_L.json",
+   "design_id": "W2-traffic-L",
+   "credits": 33,
+   "actions_sha256": "fcfcae2420cd865aabab104fbca7f649322c082871b1df75d1b26c5e17bc6e9f",
+   "file_sha256": "c030d48dd3fa1edad54e65c73ea148f863d5931f24769501ca5ba6d1285358d5",
+   "action": {
+    "signal_timing": 0.5,
+    "lane_closure": 0.75,
+    "toll": 0.0,
+    "ramp_metering": 0.4,
+    "freight_priority": 0.75,
+    "clearance_effort": 0.5
+   },
+   "window_k": [
+    19,
+    33
+   ]
+  },
+  "C": {
+   "file": "design_C.json",
+   "design_id": "W2-traffic-C",
+   "credits": 33,
+   "actions_sha256": "bf81b67c59c10f03bbb424a5f5b1ab4fd9a61d7ce812cae2208a34d03a5a72f3",
+   "file_sha256": "bdf10342fb45be1f2bdf6aaa3e03da60d7c2e30d42d0edb39d51a7746ab37e60",
+   "action": {
+    "signal_timing": 0.5,
+    "lane_closure": 0.0,
+    "toll": 0.0,
+    "ramp_metering": 0.4,
+    "freight_priority": 1.0,
+    "clearance_effort": 0.0
+   },
+   "window_k": [
+    19,
+    33
+   ]
+  },
+  "P": {
+   "file": "design_P.json",
+   "design_id": "W2-traffic-P",
+   "credits": 34,
+   "actions_sha256": "c058674ce1dd050b084da728570aa1d7de7b6a00c9545a3b92762964cc11c2f3",
+   "file_sha256": "cd30f382c1074da7f88a1b4b64cd9737a88475a610012ed1f8744d2b44bef52e",
+   "action": {
+    "signal_timing": 0.5,
+    "lane_closure": 0.75,
+    "toll": 0.0,
+    "ramp_metering": 0.4,
+    "freight_priority": 1.0,
+    "clearance_effort": 0.0
+   },
+   "window_k": [
+    20,
+    34
+   ]
+  }
+ },
+ "actions_sha256_by_run": {
+  "L": "fcfcae2420cd865aabab104fbca7f649322c082871b1df75d1b26c5e17bc6e9f",
+  "C": "bf81b67c59c10f03bbb424a5f5b1ab4fd9a61d7ce812cae2208a34d03a5a72f3",
+  "P": "c058674ce1dd050b084da728570aa1d7de7b6a00c9545a3b92762964cc11c2f3"
+ },
+ "bounds_checked": {
+  "signal_timing": [
+   0.1,
+   0.9
+  ],
+  "lane_closure": [
+   0.0,
+   0.75
+  ],
+  "toll": [
+   0.0,
+   5.0
+  ],
+  "ramp_metering": [
+   0.0,
+   1.0
+  ],
+  "freight_priority": [
+   0.0,
+   1.0
+  ],
+  "clearance_effort": [
+   0.0,
+   1.0
+  ]
+ },
+ "q_hat": 31.06733181662439,
+ "question": "At balanced signal (0.5, route guard slack) and admitted demand q_hat = 31.07 (toll 0, ramp 0.4; above st4's cap guard C_p = 20.16), which service controls cap network throughput below demand, and at what level: lane closure alone (run L, lane 0.75 at the lambda-0.5 anchor's clearance 0.5 / freight 0.75), clearance 0 + freight priority 1 alone (run C), or only all p-like service together (run P)? Every saturated real hold so far (P1, W1 D, E103L APRBS) had signal <= 0.255, where the route guard already excludes the step, so C_p may be a route-starvation artefact rather than a service capacity. The answer fixes the Round-7 cap guard of traffic_demand_flow (Round-6 diagnosis: the global C_p undoes the W1 exp refit).",
+ "metrics": {
+  "TOT_X": "mean over run X's window of flow_a + flow_b (L k19-33, C k19-33, P k20-34; k = step since that run's reset); the capacity level written by the candidate",
+  "CV_X": "mean over the two routes of sd/mean of the route flow in the window",
+  "SHA_X": "mean flow_a / (flow_a + flow_b) in the window (ratio of window means)",
+  "MED_X": "median over run X's window of flow_a + flow_b (the classification statistic; robust to the one-step platoon dropouts of 35-90% of a route seen in unsaturated real flows: E102B t24/28/32 after a fresh reset, W1 k37/85/89)",
+  "RCV_X": "mean over the two routes of 1.4826 x MAD / median of the route flow in the window",
+  "R_X": "MED_X / q_hat (identity check)",
+  "capped_X": "MED_X < 0.95 x q_hat = 29.5140 and not smooth_low_X",
+  "START_X": "mean over k 1-8 of flow_a + flow_b in run X (the reset network is empty: <= 1.0)",
+  "smooth_low_X": "MED_X in [0.9 q_hat, 29.51) = [27.96, 29.51) and RCV_X < 0.05: read as UNCAPPED (a common-mode D0 miss or a slow reset transient is smooth; every real saturated hold was bursty, per-route CV 0.13-2.0); flag IDENTITY_LOW_X, and IDENTITY_LOW_D0_TRIAGE when all three runs are smooth-low"
+ },
+ "hypotheses": [
+  {
+   "id": "H1_NO_SERVICE_CAP",
+   "statement": "No service control caps throughput at q ~31 with balanced signal; C_p is a route-starvation plateau that the route guard already covers.",
+   "signature": {
+    "L": "TOT in [29.51, 32.62] (= q_hat 31.07 +/- 5%), per-route CV <= 0.2 (real unsaturated holds 0.001-0.11), SHA in [0.44, 0.56]",
+    "C": "TOT in [29.51, 32.62] (= q_hat 31.07 +/- 5%), per-route CV <= 0.2 (real unsaturated holds 0.001-0.11), SHA in [0.44, 0.56]",
+    "P": "TOT in [29.51, 32.62] (= q_hat 31.07 +/- 5%), per-route CV <= 0.2 (real unsaturated holds 0.001-0.11), SHA in [0.44, 0.56]"
+   }
+  },
+  {
+   "id": "H2_LANE_CAPS",
+   "statement": "Lane closure (0.75, at clearance 0.5 / freight 0.75) caps network throughput; crew/freight do not.",
+   "signature": {
+    "L": "TOT in [14, 29.51) (central 21-27: P1 20.16, W1 D 20.56, E103L APRBS 21.1; E101A/B lane-0.65 discharge 25-28), per-route CV >= 0.15 (every real saturated hold: 0.13-2.0)",
+    "C": "TOT in [29.51, 32.62] (= q_hat 31.07 +/- 5%), per-route CV <= 0.2 (real unsaturated holds 0.001-0.11), SHA in [0.44, 0.56]",
+    "P": "TOT in [14, 29.51) (central 21-27: P1 20.16, W1 D 20.56, E103L APRBS 21.1; E101A/B lane-0.65 discharge 25-28), per-route CV >= 0.15 (every real saturated hold: 0.13-2.0)"
+   }
+  },
+  {
+   "id": "H3_CLEARANCE_FREIGHT_CAPS",
+   "statement": "Clearance 0 (crew at the junction) and/or freight priority 1 cap throughput; lane closure does not (freight and clearance are confounded by design).",
+   "signature": {
+    "L": "TOT in [29.51, 32.62] (= q_hat 31.07 +/- 5%), per-route CV <= 0.2 (real unsaturated holds 0.001-0.11), SHA in [0.44, 0.56]",
+    "C": "TOT in [14, 29.51) (central 21-27: P1 20.16, W1 D 20.56, E103L APRBS 21.1; E101A/B lane-0.65 discharge 25-28), per-route CV >= 0.15 (every real saturated hold: 0.13-2.0)",
+    "P": "TOT in [14, 29.51) (central 21-27: P1 20.16, W1 D 20.56, E103L APRBS 21.1; E101A/B lane-0.65 discharge 25-28), per-route CV >= 0.15 (every real saturated hold: 0.13-2.0)"
+   }
+  },
+  {
+   "id": "H4_JOINT_ONLY",
+   "statement": "Only the combination of lane closure and clearance 0 / freight 1 caps throughput.",
+   "signature": {
+    "L": "TOT in [29.51, 32.62] (= q_hat 31.07 +/- 5%), per-route CV <= 0.2 (real unsaturated holds 0.001-0.11), SHA in [0.44, 0.56]",
+    "C": "TOT in [29.51, 32.62] (= q_hat 31.07 +/- 5%), per-route CV <= 0.2 (real unsaturated holds 0.001-0.11), SHA in [0.44, 0.56]",
+    "P": "TOT in [14, 29.51) (central 21-27: P1 20.16, W1 D 20.56, E103L APRBS 21.1; E101A/B lane-0.65 discharge 25-28), per-route CV >= 0.15 (every real saturated hold: 0.13-2.0)"
+   }
+  },
+  {
+   "id": "H5_EITHER_CAPS",
+   "statement": "Either lane closure or clearance 0 / freight 1 alone caps throughput.",
+   "signature": {
+    "L": "TOT in [14, 29.51) (central 21-27: P1 20.16, W1 D 20.56, E103L APRBS 21.1; E101A/B lane-0.65 discharge 25-28), per-route CV >= 0.15 (every real saturated hold: 0.13-2.0)",
+    "C": "TOT in [14, 29.51) (central 21-27: P1 20.16, W1 D 20.56, E103L APRBS 21.1; E101A/B lane-0.65 discharge 25-28), per-route CV >= 0.15 (every real saturated hold: 0.13-2.0)",
+    "P": "TOT in [14, 29.51) (central 21-27: P1 20.16, W1 D 20.56, E103L APRBS 21.1; E101A/B lane-0.65 discharge 25-28), per-route CV >= 0.15 (every real saturated hold: 0.13-2.0)"
+   }
+  },
+  {
+   "id": "H6_DEEP_CAP",
+   "statement": "Level qualifier: a capped block collapses far below the 20-21 plateau (gridlock).",
+   "signature": {
+    "any capped X": "TOT_X < 14"
+   }
+  }
+ ],
+ "decision_rules": [
+  {
+   "id": "DR0_valid",
+   "metric": "log completeness and integrity, per run",
+   "rule": "each of the three logs: exactly one header; header actions canonicalise to that run's sealed actions_sha256 (and the header design/exp id, when present, equals the run's design_id); ok rows cover k = 1..n exactly once (n = 33, 33, 34); every ok row has a sent row with the same key whose action equals the sealed schedule; all four observables finite",
+   "verdict_if_fail": "INVALID (any run)",
+   "consequence": "no W2-driven build; any Round-7 traffic candidate then rests on W1 and earlier evidence only (V0 pre-gated tonight) and needs its own PREREG (the W2 rows are not used)."
+  },
+  {
+   "id": "DR0_start",
+   "metric": "START_X per run",
+   "rule": "START_X <= 1.0",
+   "verdict_if_fail": "flag START_NOT_EMPTY_X (evaluation continues; windows begin at age >= 19)",
+   "consequence": "recorded; that run's identity check is reported but not used as evidence for the D0 level"
+  },
+  {
+   "id": "DR1_smooth_low",
+   "metric": "smooth_low_X per run",
+   "rule": "the smooth_low_X condition (see metrics)",
+   "verdict_if_fail": "run X counts as uncapped in DR2 + flag IDENTITY_LOW_X (IDENTITY_LOW_D0_TRIAGE if all three)",
+   "consequence": "its cell is uncapped in tdf_v3 (D0 held at the W1 value; all three smooth-low -> V0); the PREREG must list the D0 / slow-transient triage and report the sealed level check (predicted 31.07) as failed for that run."
+  },
+  {
+   "id": "DR2_cells",
+   "metric": "capped_X for X in L, C, P",
+   "rule": "pattern (capped_L, capped_C, capped_P): FFF -> H1; TFT -> H2; FTT -> H3; FFT -> H4; TTT -> H5; any other -> NONMONOTONE",
+   "consequence": "Round-7 candidate tdf_v3 (one candidate): traffic_demand_flow with the W1 exp refit (D0 77.668, D5 unchanged), the global cap guard REMOVED, the route guard kept, and a service-cell capacity table: cell LL (lane >= 0.4, clearance >= 0.5) <- run L, CC (lane < 0.4, clearance < 0.5) <- run C, PP (lane >= 0.4, clearance < 0.5) <- run P, RR (lane < 0.4, clearance >= 0.5) uncapped (W1 C 23.30, E103L interior 20.95, lambda-0.5 discharge 34.3). An uncapped cell writes 0.5 x q per route. A capped cell writes route a = SHA_X x min(q, TOT_X) and route b = (1 - SHA_X) x min(q, TOT_X) on qualifying settled holds when q > TOT_X (0.5 x q per route below it). TOT_X and SHA_X are W2-held constants (G1)."
+  },
+  {
+   "id": "DR3_identity",
+   "metric": "R_X on every uncapped run",
+   "rule": "R_X in [0.95, 1.05]",
+   "verdict_if_fail": "flag IDENTITY_HIGH_X if R_X > 1.05",
+   "consequence": "IDENTITY_HIGH: the candidate is still built from DR2, but its PREREG must list the D0 triage; the sealed level check (predicted 31.07) is reported as failed."
+  },
+  {
+   "id": "DR4_deep",
+   "metric": "min MED_X over capped X",
+   "rule": "< 14",
+   "verdict_if_fail": "flag H6_DEEP_CAP",
+   "consequence": "the capped cell writes the measured level (no change to DR2); the PREREG must state that it contradicts the 20-21 plateau."
+  },
+  {
+   "id": "DR5_nonmonotone",
+   "metric": "pattern",
+   "rule": "P uncapped while L or C capped",
+   "verdict_if_fail": "NONMONOTONE",
+   "consequence": "build the literal cell table (DR2) but flag it for the verifier; no monotone repair."
+  }
+ ],
+ "prereg_obligations": [
+  "The section-7 gate is vacuous for the LL/CC/PP cell caps (no data/runs hold is a balanced-signal loaded hold at p-like service above C_p): the cell caps rest on W2 alone. Only the V0/RR part is gate-visible (E103L interior, E102B, W1 check).",
+  "Dose: LL/PP capacities come from lane 0.75, the bound; about 58% of the lane >= 0.4 new-write steps have lane 0.4-0.6, so a lane cap is applied conservatively there.",
+  "Run L tests lane at clearance 0.5 / freight 0.75 (the lambda-0.5 anchor's service). Clearance 1.0 above q 23.42 is unobserved in RR and LL alike; the LL cap is measured at the cell's lowest clearance.",
+  "V0 (the H1 branch) is pre-built and pre-gated before W2 runs, so W2 never becomes the Sunday critical path."
+ ],
+ "w1_pick_reconciliation": "The sealed W1 precedence picked W2_lane075 (README section 9: a p-service hold at lane 0.75 inside st4's guards). Kept: lane 0.75 (the bound) in runs L and P. Changed: demand above C_p at balanced signal instead of q ~12.8 at signal 0.15, because W1 DR3a already confirmed the in-guard p premise at lane 0.65 (TOT/q 0.965) and the Round-6 diagnosis moved the open question to the cap guard. The W1 pick's question is answered a fortiori when MED_L or MED_P >= 1.05 x C_p = 21.17 (capacity at lane 0.75 above the in-guard demand range)."
+}

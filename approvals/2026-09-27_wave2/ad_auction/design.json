@@ -1,0 +1,879 @@
+{
+ "design_id": "W2-ad_auction",
+ "system": "ad_auction",
+ "mode": "extension",
+ "parent_run_id": "-6j6lXrAQeVHJgFdyTpJSz2KnIqepoOb",
+ "parent_exp_id": "E103L",
+ "start_t": 1311,
+ "actions": [
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  },
+  {
+   "bid": 4.0,
+   "budget_cap": 30.0,
+   "targeting_breadth": 0.775
+  }
+ ],
+ "actions_sha256": "7e655560acd407cf706a97768f0a191e112c262b3f91a1ad1a9b60502b061db4",
+ "credits": 60,
+ "cap": 61,
+ "schedule_segments": [
+  {
+   "block": "T_bid4_cap30_br0775",
+   "k": [
+    1,
+    60
+   ],
+   "t": [
+    1311,
+    1370
+   ],
+   "action": {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   "steps": 60
+  }
+ ],
+ "question": "When the budget binds for a long hold at late horizon, is the win rate the reach-coupled pacing throttle win = cap / (p(bid) Opp_t) (so it depends on the audience/reach state and drifts as the audience depletes), a static throttled level, or the unthrottled chain level? Does the Round-7 candidate st3 + auction_throttle beat st3 over the whole 60-step hold and its late part?",
+ "why_this_action": "bid 4.0 x cap 30 x breadth 0.775 (reference-pulse breadth, low budget): binds robustly (fit-mode identity 0.21-0.32 vs unthrottled near-p win ~0.49 and st3 chain 0.37-0.43), no data/runs binding hold at breadth >= 0.75 is longer than 24 steps, and the identity drift (+0.074 from k6..15 to k41..60) is well above noise and above the typical slow win drift at a constant non-binding action (+0.026..+0.064 over whole pulses, memo sec. 3).",
+ "probe": {
+  "rule": "DR0_probe",
+  "k": "first ok row with k <= 3",
+  "metric": "conversions(k_probe)",
+  "continue_if": ">= 1.5",
+  "why": "t=1310 purchase queue 4.58 draining (tau ~8) -> ~3.5-4.6 at k=1..3; every data/runs reset reads 0.0 / 0.0 / 0.16-0.17 at k=1 / 2 / 3"
+ },
+ "runbook": [
+  "1. gw.py extend design.json (60 steps from t=1311).",
+  "2. If the k=1 call errors (HTTP/network, no ok row): retry the same step (up to 3 times). Do NOT release the guard on an errored call.",
+  "3. If the gateway explicitly refuses start_t=1311, or DR0_probe fails with <= 1 credit consumed: release the guard (gw.py release-long-run) and run fallback_fresh_reset (60 credits; worst case 61 in total).",
+  "4. If DR0_probe fails after > 1 credit was consumed: NO fallback (60 more would exceed the remaining credits and the cap of 61). Result INVALID; Round 7 follows the PR07 fallback order.",
+  "5. Run evaluate_w2.py on the segment log; the verdict is mechanical."
+ ],
+ "hypotheses": {
+  "H1_coupled": {
+   "statement": "Reach-coupled throttle identity holds for a long binding hold: win = cap/(p Opp_t) with Opp_t from the frozen reach law (state carried by the observed win), rising as the p-breadth audience depletes.",
+   "predicted": {
+    "M_pin": 30.0,
+    "W_early": 0.2259,
+    "W_late": 0.2996,
+    "D": 0.0737,
+    "W_mid": 0.2674,
+    "level_diff_late": 0.0,
+    "G_all": 0.3113,
+    "G_late": 0.2595
+   },
+   "bands": {
+    "pinned": "M_pin >= 29.0 and >= 90% of k6..60 spend >= 29.5",
+    "W_mid": "< 0.33",
+    "D": ">= 0.035 (sealed +0.0737)",
+    "level_diff_late": "in [-0.03, 0.06] (identity bias at bid 4.2-4.7 on data/runs: obs - thr = +0.02..+0.037)"
+   }
+  },
+  "H2_static": {
+   "statement": "Budget binds but the throttled win is a static level (no reach coupling over the hold).",
+   "predicted": {
+    "M_pin": 30.0,
+    "W_early": 0.2259,
+    "W_late": 0.2259,
+    "D": 0.0,
+    "W_mid": 0.2259,
+    "level_diff_late": -0.0737,
+    "G_all": 0.4061,
+    "G_late": 0.366
+   },
+   "bands": {
+    "pinned": "yes",
+    "W_mid": "< 0.33",
+    "D": "|D| < 0.01"
+   }
+  },
+  "H3_no_throttle": {
+   "statement": "The budget binds but the win stays at the unthrottled chain level (identity fails).",
+   "predicted": {
+    "M_pin": 30.0,
+    "W_early": 0.4108,
+    "W_late": 0.4288,
+    "D": 0.018,
+    "W_mid": 0.426,
+    "level_diff_late": 0.1291,
+    "G_all": -0.5385,
+    "G_late": -0.4977
+   },
+   "bands": {
+    "pinned": "yes",
+    "W_mid": ">= 0.33",
+    "W_early": ">= 0.33 (review fix r1; sealed H3 W_early 0.4108)"
+   }
+  },
+  "H1_strong": {
+   "statement": "Coupled identity drift, but depletion faster than the law (drift scale >~2 and/or a positive level offset): starts throttled, rises past 0.33. Mechanism = H1; the sealed candidate under-predicts late, so it is not a build label.",
+   "predicted": null,
+   "bands": {
+    "pinned": "yes",
+    "W_early": "< 0.33",
+    "W_mid": ">= 0.33",
+    "D": ">= 0.035"
+   }
+  },
+  "H4_unbound": {
+   "statement": "The reach demand falls below the cap during the hold (the law overstates Opp), so the throttle regime is not held; win returns towards the unthrottled map (~0.49, judgment).",
+   "predicted": {
+    "M_pin": 24.0,
+    "W_early": 0.49,
+    "W_late": 0.49,
+    "D": 0.0,
+    "W_mid": 0.49,
+    "level_diff_late": 0.1904,
+    "G_all": -0.3242,
+    "G_late": -0.3069
+   },
+   "bands": {
+    "pinned": "no (M_pin < 29.0 or pin fraction < 0.9)"
+   }
+  },
+  "H5_falling": {
+   "statement": "Budget binds, win below the chain level, but it falls (reach recovery under binding, i.e. the law's state is wrong in sign).",
+   "predicted": {
+    "M_pin": 30.0,
+    "W_early": 0.2259,
+    "W_late": 0.1522,
+    "D": -0.0737,
+    "W_mid": 0.1844,
+    "level_diff_late": -0.1474,
+    "G_all": 0.3326,
+    "G_late": 0.226
+   },
+   "bands": {
+    "pinned": "yes",
+    "W_mid": "< 0.33",
+    "D": "<= -0.01"
+   }
+  },
+  "H12_ambiguous": {
+   "statement": "Unresolved: 0.010 <= D < 0.035 (right sign, too small to separate the identity from a static level plus a slow rival drift).",
+   "predicted": null,
+   "bands": {
+    "D": "[0.01, 0.035)"
+   }
+  }
+ },
+ "metric_windows_k": {
+  "W_PIN": [
+   6,
+   60
+  ],
+  "W_EARLY": [
+   6,
+   15
+  ],
+  "W_LATE": [
+   41,
+   60
+  ],
+  "W_MID": [
+   6,
+   60
+  ],
+  "W_ALL": [
+   1,
+   60
+  ]
+ },
+ "metric_definitions": {
+  "M_pin": "mean spend over k=6..60; pin_frac = share of k=6..60 steps with spend >= 29.5",
+  "W_early / W_late / W_mid": "mean observed win over k=6..15 / 41..60 / 6..60",
+  "D": "W_late - W_early",
+  "level_diff_late": "W_late - mean sealed fit-mode identity win over k=41..60",
+  "G_all / G_late": "mean over k=1..60 / 41..60 of s(candidate win) - s(st3 win), s = 1/(1+|e|/0.16591), both sealed open-loop rows of forecast.json (candidate_st3_throttle, models.st3_best_public)"
+ },
+ "decision_rules": [
+  {
+   "id": "DR0_probe",
+   "metric": "conversions at the first ok row with k <= 3",
+   "rule": ">= 1.5 -> continue; else INVALID. Fallback (release the guard, fresh reset, same 60 actions) ONLY if the extension consumed <= 1 credit; an errored k=1 call is retried, never a reason to release the guard",
+   "consequence": "validity"
+  },
+  {
+   "id": "DR0_completeness",
+   "rule": "> 6 missing rows, or any window < 80% ok rows -> INVALID (no build, no label)"
+  },
+  {
+   "id": "DR_LABEL",
+   "rule": "not pinned -> H4_unbound; else (W_mid >= 0.33 AND W_early >= 0.33) -> H3_no_throttle; else D <= -0.010 -> H5_falling; else |D| < 0.010 -> H2_static; else D < 0.035 -> H12_ambiguous; else W_mid >= 0.33 -> H1_strong; else level_diff_late in [-0.03, 0.06] -> H1_coupled, otherwise H1_level_off",
+   "consequence": "mechanism label (report + candidate spec)"
+  },
+  {
+   "id": "DR_BUILD",
+   "rule": "pinned AND label in {H1_coupled, H1_level_off, H12_ambiguous, H2_static} AND G_all >= +0.05 AND G_late >= +0.03",
+   "consequence": "BUILD auction_throttle in Round 7 as the ONE ad_auction candidate (0 fitted parameters; W1/W2 rows as late-horizon checks only). Every build label requires the 300-step binding-hold stress before upload. H1_strong is not a build label.",
+   "else": "NO_THROTTLE: no throttle build. Round-7 ad_auction candidate falls back to the deferred r-rest level correction (W1 PR07 order: reach r-level fix, then the conversion-queue layer), zero credits, or none."
+  }
+ ],
+ "credits_after": {
+  "extension": 50,
+  "worst_case_probe_plus_fallback": 49
+ },
+ "fallback_fresh_reset": {
+  "trigger": "gateway refuses t=1311, or DR0_probe fails",
+  "gateway": "gw.py release-long-run; gw.py run-design",
+  "design_id": "W2-ad_auction-fallback",
+  "system": "ad_auction",
+  "actions": [
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   },
+   {
+    "bid": 4.0,
+    "budget_cap": 30.0,
+    "targeting_breadth": 0.775
+   }
+  ],
+  "actions_sha256": "7e655560acd407cf706a97768f0a191e112c262b3f91a1ad1a9b60502b061db4",
+  "reroll": null,
+  "credits": 60,
+  "why_no_reroll": "st3 and the throttle are y0-invariant (asserted in forecast.py); the reset audience is the known fresh state (A = 1)",
+  "predicted": {
+   "H1": {
+    "D": 0.0597,
+    "G_all": 0.6164,
+    "G_late": 0.6068,
+    "W_early": 0.1125,
+    "W_late": 0.1721
+   },
+   "H2": {
+    "D": 0.0,
+    "G_all": 0.4919,
+    "G_late": 0.3926,
+    "W_early": 0.1125,
+    "W_late": 0.1125
+   },
+   "H3": {
+    "D": 0.0523,
+    "G_all": -0.6164,
+    "G_late": -0.6068,
+    "W_early": 0.3762,
+    "W_late": 0.4285
+   },
+   "H4": {
+    "D": 0.0,
+    "G_all": -0.3642,
+    "G_late": -0.3867,
+    "W_early": 0.49,
+    "W_late": 0.49
+   },
+   "H5": {
+    "D": -0.0597,
+    "G_all": 0.4132,
+    "G_late": 0.278,
+    "W_early": 0.1125,
+    "W_late": 0.0528
+   }
+  },
+  "evaluate": "evaluate_w2.py --log <run-design log> (mode fresh_reset detected from the header: no start_t)"
+ },
+ "forecast_sha256": "54e4af3e2e5a9a175b6a7cc5e6bc39210a9adc070ec0abcf74a7d27e59dc1ae5",
+ "evaluator_sha256": "988f82ca5918581f8d8164d660ae7d102e556a48771b4d1dad266c80fcbdba2f",
+ "w2common_sha256": "de761203bb4f5958f93c8cec47b5aa694f741fb73c5f8d83abe3d81b01661048",
+ "sigma": {
+  "win_rate": 0.16591,
+  "spend": 19.1134,
+  "conversions": 1.53725
+ },
+ "prior_evidence": "The coupled drift is already seen on short real binding holds in both directions (E103L 1127-1150 obs slope -0.0028/step vs identity -0.0029; 817-831 +0.0020 vs +0.0014; 1089-1095 +0.0048 vs +0.0043). The identity MAE 0.013 on 151 binding rows is in-sample for the reach law. W2 adds a 60-step depletion-direction hold at breadth 0.775 (longest prior binding hold at breadth >= 0.75: 24 steps) and an out-of-sample level check.",
+ "history": "Round 1 structure/ad_auction/candidate_pace (proportional pacing throttle) was gated but never uploaded; it worsened 34 of 91 fired E103L steps. The Round-6 winmap used max(chain, min(m, cap/(p Opp))), which can only raise the win. auction_throttle LOWERS the win to cap/(p Opp_t) via the reach-law Opp on binding steps: a different mechanism, not a retuned retry.",
+ "review_fixes_r1": [
+  "H3 label requires W_early >= 0.33; new non-build label H1_strong",
+  "perturbed selftest drift scale U[0.5, 2.5], level offset U[-0.02, +0.06]",
+  "probe reads the first ok row with k <= 3; fallback only if <= 1 credit consumed; errored k=1 call is retried",
+  "300-step binding-hold stress for every build label"
+ ],
+ "blinding": "no public score, ledger, leaderboard or receipt was opened; the action, length and thresholds were set from data/runs, W1 rows, the frozen reach law and synthetic banks only"
+}

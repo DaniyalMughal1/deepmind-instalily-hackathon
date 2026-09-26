@@ -1,0 +1,658 @@
+{
+ "actions": [
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 1.0,
+   "incentive": 0.0,
+   "seeding": 9.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  },
+  {
+   "bridge_outreach": 0.0,
+   "incentive": 0.0,
+   "seeding": 0.0
+  }
+ ],
+ "actions_sha256": "4ec91f71912c8011d85f0b7d7ce3d3030e50b2071966af38dcb243a7caaa9a3c",
+ "cap": 80,
+ "credits": 80,
+ "decision_rule_order": "R0 first; then exactly one of R1..R5 by the thresholds (mutually exclusive, exhaustive)",
+ "decision_rules": [
+  {
+   "consequence": "nothing is applied; no Round-7 build; an incomplete log is re-evaluated once complete (no re-send, no modified schedule)",
+   "id": "R0",
+   "metric": "validity: one header; header actions sha256 == actions_sha256; reset reading present and finite; 80 ok rows t=1..80 with finite observations; sent actions == sealed; |a(t1)-a0| <= 15 and |b(t1)-b0| <= 10",
+   "threshold": "any failure",
+   "verdict": "INVALID"
+  },
+  {
+   "consequence": "H_N: keep st3; no Round-7 social_contagion candidate; bridge/tie question closed for this wave; record that the W1 hump is history-specific (triage note, no build)",
+   "id": "R1",
+   "metric": "M3",
+   "threshold": "<= 20",
+   "verdict": "NULL"
+  },
+  {
+   "consequence": "H_W: no build (a linear a-tie refit would be gated on data/runs and repeats the Round-6 failure pattern); keep st3",
+   "id": "R2",
+   "metric": "M3",
+   "threshold": "20 < M3 < 28",
+   "verdict": "WEAK"
+  },
+  {
+   "consequence": "H_ACC: BUILD the single Round-7 candidate st4-hb = st3 + high-bridge tie stock (acc), inert at bridge <= 0.6 (bit-identical on data/runs, G0 vacuous gate declared), ta2/tb2/tau2 deploy-fitted on W1 + W2 rows with the pre-registered tau2 rule and hold bound (README section 6); this RESULT is its sealed out-of-run evidence",
+   "id": "R3",
+   "metric": "M3, M1, OOS_gain_ACC60_minus_st3",
+   "threshold": "M3 >= 28 and M1 >= 10 and OOS >= 0.02",
+   "verdict": "HB_ACC"
+  },
+  {
+   "consequence": "no build (the W1-only predictor does not transfer out of run); keep st3",
+   "id": "R4",
+   "metric": "M3, M1, OOS",
+   "threshold": "M3 >= 28 and M1 >= 10 and OOS < 0.02",
+   "verdict": "HB_ACC_UNCONFIRMED"
+  },
+  {
+   "consequence": "H_REL: no build (release-layer test-like exposure +0.0004 if true, work/x10_out.json); keep st3; record",
+   "id": "R5",
+   "metric": "M3, M1",
+   "threshold": "M3 >= 28 and M1 < 10",
+   "verdict": "HB_REL"
+  }
+ ],
+ "design_id": "W2-social_contagion",
+ "evaluator": "evaluate_w2.py",
+ "evaluator_sha256": "8f5828c08a790bc02fa8a1f8611e2fb94ac4ce29f2a5bd7fe6a9d54b7a514bb5",
+ "evidence": [
+  "reserve/wave1/social_contagion/RESULT_W1.json",
+  "reserve/wave1/social_contagion/analysis/analysis.json",
+  "structure/r6/sat/social_contagion/RESULT.json",
+  "work/x02_rstretch.py (historical r regrowth +0.1..+0.3/step at ages 50-100 vs W1 +0.8..+1.0)",
+  "work/x03_fitvariants.py, work/x04_history_variants.py (history mechanisms consistent with data/runs cannot make the hump)",
+  "work/x09_acc_rel.py (W1 cannot separate acc/rel or tau2)",
+  "work/x10_exposure_hb.py",
+  "work/x11_null_analogs.py",
+  "work/x12_alternatives.py"
+ ],
+ "execution": [
+  "gw.py release-long-run  (PERMANENTLY supersedes E103L yPghUeZYuJgS2Aaipp-tXKj5aTh0tHiS; its extension would end anyway: these 80 are the last social_contagion credits)",
+  "gw.py run-design design.json",
+  "after the reset and BEFORE step 1: bash shadow/run.sh reserve/wave2/social_contagion/forecast.py --initial <a0> <b0> (writes execution_forecast.json; the evaluator recomputes the same st3 path)"
+ ],
+ "exposure_if_true": {
+  "ACC": 0.057565553267713176,
+  "ACC_tau150": 0.014435881516885365,
+  "ACC_tau30": 0.004197524149155825,
+  "ACC_tau60": 0.0067566591621810775,
+  "REL": 0.0004474780783296121
+ },
+ "forecast_file": "forecast.json",
+ "forecast_sha256": "99d9ebeb1e56401046e6bdbeb601fe9120136a7e17504a50556d7577c1a12aa5",
+ "hypotheses": [
+  {
+   "id": "H_N",
+   "predicted_signature": {
+    "B3": "refits [-11.8, 2.7]; real E102B in-sample tie under-carry +16.1 (information only)",
+    "M1": "refits [-0.6, 5.9]; selftest [-16.6, 0.4, 19.0]",
+    "M3": "st3-family refits [-4.8, 18.3]; st3 real residual drift on fresh-start segments E102A +3.8, E102B +6.1, E101A +3.0, E101B +6.4, P1 head -2.2, E103L head -0.4; selftest p05/med/p95 [-8.4, -1.2, 15.5] -> expected <= 20",
+    "OOS_gain_ACC60_minus_st3": "selftest [-0.207, -0.168, -0.068] (< 0)"
+   },
+   "statement": "No bridge-caused a carry-over from a fresh state: the W1 post-bridge joint a/b hump (a +38.8, b +39.2 over t 1226-1270 vs st3 +8.6 / +16.7) was specific to the E103L history (long incentive exposure t 1006-1150 and its step-down); from an E102-box reset st3 (effort split local = s*(1-bridge); b-only tie stock) is right up to its usual misspecification."
+  },
+  {
+   "id": "H_W",
+   "predicted_signature": {
+    "M1": "variants [1.5, 9.4]",
+    "M3": "variants [4.4, 27.0]; selftest [2.1, 17.0, 29.2]"
+   },
+   "statement": "Weak / linear bridge carry-over: an a-side tie term acting at every bridge level, constrained by data/runs (fits TA|runs, TA|runs+W1, TA+REk|runs+W1 in work/x03, x04); reproduces at most ~60% of the W1 hump."
+  },
+  {
+   "id": "H_ACC",
+   "predicted_signature": {
+    "B3": "variants [25.3, 29.9]",
+    "M1": "variants [16.9, 22.2] (>= 10)",
+    "M2": "variants [25.1, 34.3]",
+    "M3": "variants [48.7, 53.4] (>= 28)",
+    "OOS_gain_ACC60_minus_st3": "selftest [0.089, 0.163, 0.216] (>= 0.02)",
+    "S_late": "variants [0.4, 1.0] (persistence; grows with tau2)"
+   },
+   "statement": "High-bridge tie stock that ACCUMULATES during the hold: bridge effort above 0.6 builds a stock T2 (seeding*max(0, bridge-0.6)/0.4, decay tau2) that recruits BOTH communities while it lasts (simulate3 / 'acc'); fitted on the W1 rows only (tau2 30/60/150/1000 all fit W1: tail score 0.90-0.95 vs st3 0.70). a starts rising 15-25 steps into a bridge-1.0 campaign and keeps rising after it."
+  },
+  {
+   "id": "H_REL",
+   "predicted_signature": {
+    "M1": "variants [0.0, 0.0] + null drift (< 10)",
+    "M2": "variants [38.8, 40.6]",
+    "M3": "variants [38.8, 40.6] (>= 28)",
+    "S_late": "variants [1.5, 1.8]"
+   },
+   "statement": "High-bridge stock RELEASED only when the high-bridge hold ends ('rel'): nothing extra during the hold, a joint hump after the stop. Equally consistent with W1 (tail 0.93)."
+  }
+ ],
+ "information_only_reads": [
+  "M2",
+  "B3 (b share of the carry-over; the candidate fits tb2 either way)",
+  "S_late (persistence; feeds the candidate's pre-registered tau2 rule)"
+ ],
+ "mode": "fresh_reset",
+ "process_disclosures": [
+  "work/x03 and x04 printed per-run IN-SAMPLE fit scores of fitted variants on data/runs (fitting diagnostics, no gate folds, no gate.judge); a Round-7 lane must treat these as seen",
+  "no public score, ledger or leaderboard file was opened"
+ ],
+ "question": "Is the W1 post-bridge joint a/b rise (a +38.8 over t 1226-1270, st3 +8.6; b +39.2, st3 +16.7) caused by the bridge-1.0 campaign, and if so does the high-bridge effect ACCUMULATE during the hold (which drives test-like exposure and the long-hold risk) or only RELEASE after it? Tested by a fresh E102-box replicate of the W1 campaign (seeding 9, incentive 0, bridge 1.0), extended from 35 to 45 steps, with a 30-step r tail.",
+ "reads": "the incumbent st3 forecast from the SAME initial reading):\n    M3 = [mean a(76..80) - mean a(1..5)]_obs  - [same]_st3        total excess a (the bridge-caused carry-over)\n    M1 = [mean a(46..50) - mean a(21..25)]_obs - [same]_st3       in-block excess a rise (accumulation during the hold)\n    M2 = [mean a(76..80) - mean a(46..50)]_obs - [same]_st3       post-stop excess a rise\n    B3 = [mean b(76..80) - mean b(1..5)]_obs  - [same]_st3        total excess b (does the carry-over reach b too)\n    S_late = OLS slope of (obs - st3) for a over t 71..80          persistence read (information only)",
+ "reconciliation_W1_order": "The sealed W1 rule 3 (precedence R18) named W2-dose = extension from t=1271, 40 r + 30 x (9,0,0.8), 70 credits, 'to place bridge 0.8 between E102B and W1' for the in-block a gain. W1 already answered that read at the endpoint (G_a -1.43, inside the H0 real-anchored band): the rule fired only on the delayed carry-over clause (C_a 16.7 > 8). W2-dose has no post-stop tail, starts in the W1 rising transient, and its in-block read does not separate the hypotheses (work/x12_out.json: G_dose st3 +24.6, H_W +19.8..+23.8, H_ACC +16.5..+19.8, H_REL +6.6..+9.9). This design keeps the rule's purpose (resolve the ambiguous high-bridge a channel) and the W1 fallback protocol (fresh E102-box reset, 5 r head, seeding 9, incentive 0), and replaces the dose/extension with the replicate that can see the delayed response. This is a deviation from a sealed order; the main session approves or runs the literal W2-dose instead (README 'Alternatives').",
+ "reroll": {
+  "max_tries": 60,
+  "target": {
+   "adopters_a": [
+    44.0,
+    4.0
+   ],
+   "adopters_b": [
+    38.5,
+    5.5
+   ]
+  },
+  "tol": 1.0
+ },
+ "reroll_note": "the E102A/B initials box a [40,48], b [33,44] (W1 fallback precedent); census: 8.0% of 174 resets in the box (6.9% in the inscribed ellipse) -> P(hit within 60 free resets) 0.986-0.994; if missed, the closest reading is used and the reads stay valid (all are relative to st3 from the same reading)",
+ "schedule_segments": [
+  {
+   "action": {
+    "bridge_outreach": 0.0,
+    "incentive": 0.0,
+    "seeding": 0.0
+   },
+   "steps": 5,
+   "t": [
+    1,
+    5
+   ]
+  },
+  {
+   "action": {
+    "bridge_outreach": 1.0,
+    "incentive": 0.0,
+    "seeding": 9.0
+   },
+   "steps": 45,
+   "t": [
+    6,
+    50
+   ]
+  },
+  {
+   "action": {
+    "bridge_outreach": 0.0,
+    "incentive": 0.0,
+    "seeding": 0.0
+   },
+   "steps": 30,
+   "t": [
+    51,
+    80
+   ]
+  }
+ ],
+ "selftest": {
+  "file": "selftest_out.json",
+  "malformed_checks": {
+   "discontinuous_first_row": "INVALID",
+   "garbage": "INVALID",
+   "missing_initial": "INVALID",
+   "nan_observation": "INVALID",
+   "segment_format_same_verdict": {
+    "design": "HB_ACC",
+    "pass": true,
+    "segment": "HB_ACC"
+   },
+   "truncated_60_rows": "INVALID",
+   "wrong_actions": "INVALID"
+  },
+  "p_correct_build_decision": {
+   "H_ACC": 0.88,
+   "H_N": 1.0,
+   "H_REL": 0.964,
+   "H_W": 0.976
+  },
+  "p_correct_verdict": {
+   "H_ACC": 0.88,
+   "H_N": 0.988,
+   "H_REL": 0.892,
+   "H_W": 0.932
+  },
+  "p_resolve_mean": 0.9229999999999999,
+  "sha256": "fd9cd645d144faf25ca141f7bdb21d7d39e9f3df05926a44dd2e97f35de158cc",
+  "strength_sensitivity": {
+   "H_ACC@0.5": {
+    "HB_ACC": 45,
+    "HB_ACC_UNCONFIRMED": 1,
+    "HB_REL": 44,
+    "INVALID": 0,
+    "NULL": 19,
+    "WEAK": 91
+   },
+   "H_ACC@0.75": {
+    "HB_ACC": 153,
+    "HB_ACC_UNCONFIRMED": 14,
+    "HB_REL": 32,
+    "INVALID": 0,
+    "NULL": 0,
+    "WEAK": 1
+   },
+   "H_REL@0.5": {
+    "HB_ACC": 0,
+    "HB_ACC_UNCONFIRMED": 9,
+    "HB_REL": 10,
+    "INVALID": 0,
+    "NULL": 84,
+    "WEAK": 97
+   },
+   "H_REL@0.75": {
+    "HB_ACC": 0,
+    "HB_ACC_UNCONFIRMED": 19,
+    "HB_REL": 142,
+    "INVALID": 0,
+    "NULL": 1,
+    "WEAK": 38
+   }
+  }
+ },
+ "supersedes_long_run": {
+  "exp_id": "E103L",
+  "last_t": 1270,
+  "run_id": "yPghUeZYuJgS2Aaipp-tXKj5aTh0tHiS"
+ },
+ "system": "social_contagion"
+}
