@@ -153,6 +153,36 @@ def main():
     assert (gw.DATA / "reserve" / s / f"{rid2}.jsonl").exists() and len(l2v1.load_runs(s)) == n_before
     g.reconcile(s)
     print("ok  reserve data (extension segments, fresh reserve runs) invisible to the v1 loaders; reconcile counts it")
+
+    # 7. fallback fresh-reset designs (run-design): refused under the guard, strict box reroll, each runs at most once
+    f3 = FakeGateway()
+    g3 = gateway(f3)
+    s3 = "reservoir"
+    r3 = META[s3]["r"]
+    rid, _, _ = g3.run(s3, [dict(r3) for _ in range(20)], "E103L", "long", long=True)
+    guard(s3, rid)
+    n_v1 = len(l2v1.load_runs(s3))
+    o0 = META[s3]["observables"][0]
+    fb = {"design_id": "W1-reservoir-FB", "system": s3, "actions": [dict(r3) for _ in range(6)],
+          "reroll": {"accept": {o0: [2.0, 8.0]}, "max_tries": 50}}
+    fb["actions_sha256"] = gw.actions_sha256(fb["actions"])
+    before = f3.remaining[s3]
+    refused(lambda: g3.run_design(fb), "long run")                       # the guard blocks the reset
+    g3.release_long_run(s3, rid)
+    refused(lambda: g3.run_design(dict(fb, actions=[dict(r3) for _ in range(7)])), "sealed actions_sha256")
+    refused(lambda: g3.run_design(dict(fb, design_id="W1-x", reroll={"accept": {o0: [20.0, 30.0]}, "max_tries": 5})),
+            "REROLL FAILED")                                              # resets only, no step sent
+    assert f3.remaining[s3] == before
+    rid2, init, obs = g3.run_design(fb)
+    head = gw.read_jsonl(gw.DATA / "reserve" / s3 / f"{rid2}.jsonl")[0]
+    assert 2.0 <= init[o0] <= 8.0 and len(obs) == 6 and f3.remaining[s3] == before - 6
+    assert head["exp_id"] == "W1-reservoir-FB" and head["reroll"]["tries"] >= 1
+    refused(lambda: g3.run_design(fb), "never rerun")
+    fbt = dict(fb, design_id="W1-reservoir-FB2", reroll={"target": {o0: [5.0, 1.0]}, "tol": 1.0, "max_tries": 30})
+    g3.run_design(fbt)
+    assert f3.remaining[s3] == before - 12 and len(l2v1.load_runs(s3)) == n_v1
+    g3.reconcile(s3)
+    print("ok  run-design: refused under the guard / tampered / impossible box (0 charged); box + target rerolls; once only")
     print("ALL EXTEND TESTS PASSED")
 
 

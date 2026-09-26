@@ -23,6 +23,8 @@ CLI
   python src/gw.py fetch-static               # brief() + documents() for all 10 -> static/<sys>/
   python src/gw.py resume <system> <run_id>   # finish a crashed run from its WAL
   python src/gw.py extend <design.json> [--steps N]   # continue a guarded long run with a sealed design (N: probe)
+  python src/gw.py release-long-run <system> <run_id>  # lift the guard (only after an extension was refused)
+  python src/gw.py run-design <fallback.json>          # a sealed fresh-reset reserve design (fallback), data/reserve/
 """
 import hashlib
 import json
@@ -220,12 +222,23 @@ class Gateway:
             "purpose": purpose, "latency_s": round(time.monotonic() - t0, 3)})
         return res
 
-    def reroll(self, system, purpose, target=None, max_tries=60, tol=1.0):
+    def reroll(self, system, purpose, target=None, max_tries=60, tol=1.0, accept=None):
         """Reset until the initial observation is close to `target` = {obs: (center, scale)}.
 
         Each reset REPLACES the previous run, so best-of-N is impossible; instead accept the
         first draw whose normalized distance <= tol * (1 + 3k/max_tries) (loosens over the try budget).
+        accept = {obs: (lo, hi)} instead: a strict box, never loosened; if no draw lands inside it within max_tries,
+        raise SystemExit before any step is sent (resets are free).
         """
+        if accept:
+            for k in range(max_tries):
+                res = self.reset(system, purpose + ":reroll")
+                obs = res["observation"]
+                if all(lo <= float(obs[o]) <= hi for o, (lo, hi) in accept.items()):
+                    res["reroll"] = {"tries": k + 1, "accept": {o: list(b) for o, b in accept.items()}}
+                    return res
+            raise SystemExit(f"REROLL FAILED {system}: no initial observation inside {accept} in {max_tries} "
+                             f"resets; no step sent")
         if not target:
             return self.reset(system, purpose)
         for k in range(max_tries):
@@ -260,7 +273,7 @@ class Gateway:
         return res["observation"]
 
     def run(self, system, actions, exp_id, purpose, long=False, reroll_target=None, reroll_tol=1.0,
-            max_cumulative=None, reroll_max_tries=60, store="runs"):
+            max_cumulative=None, reroll_max_tries=60, store="runs", reroll_accept=None):
         """Execute a whole schedule from a fresh reset. Returns (run_id, initial, observations).
         store="reserve" logs the run under data/reserve/ (the reserve data version; see the module docstring)."""
         for a in actions:
@@ -273,7 +286,8 @@ class Gateway:
             if max_cumulative is not None and spent_after > max_cumulative:
                 raise SystemExit(f"REFUSED: {system} would reach {spent_after} > daily cap {max_cumulative}")
             self.reconcile(system, remaining)
-            res = self.reroll(system, f"{exp_id}:{purpose}", reroll_target, max_tries=reroll_max_tries, tol=reroll_tol)
+            res = self.reroll(system, f"{exp_id}:{purpose}", reroll_target, max_tries=reroll_max_tries, tol=reroll_tol,
+                              accept=reroll_accept)
             run_id, initial = res["run_id"], res["observation"]
             wal = self._wal(system, run_id, store)
             append_jsonl(wal, {
@@ -397,6 +411,29 @@ class Gateway:
             raise SystemExit(f"REFUSED: {run_id} is not the guarded long run on {system}")
         self._longrun_marker(system).unlink()
 
+    def run_design(self, design):
+        """Run a sealed fresh-reset reserve design (a Wave fallback) from a fresh reset, logged under data/reserve/.
+
+        design: {system, design_id, actions, actions_sha256, reroll} with reroll None, {"target": {obs: [center,
+        scale]}, "tol", "max_tries"} or {"accept": {obs: [lo, hi]}, "max_tries"}. The reset is refused while a
+        long-run guard is open (lift it with release_long_run only after the extension was refused). A design_id
+        runs at most once: a crashed run is finished with `resume`, never restarted."""
+        system, actions, design_id = design["system"], design["actions"], str(design["design_id"])
+        if actions_sha256(actions) != design.get("actions_sha256"):
+            raise SystemExit("REFUSED: design actions do not match their sealed actions_sha256")
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+", design_id):
+            raise SystemExit(f"REFUSED: bad design_id {design_id!r}")
+        for wal in (DATA / "reserve" / system).glob("*.jsonl"):
+            head = next((r for r in read_jsonl(wal) if r["kind"] == "header"), {})
+            if head.get("exp_id") == design_id:
+                raise SystemExit(f"REFUSED: {design_id} already has run {wal.stem}; finish it with `resume`, never rerun")
+        rr = design.get("reroll") or {}
+        target = {o: tuple(v) for o, v in rr["target"].items()} if rr.get("target") else None
+        accept = {o: tuple(v) for o, v in rr["accept"].items()} if rr.get("accept") else None
+        return self.run(system, actions, design_id, "reserve fresh-reset design", reroll_target=target,
+                        reroll_tol=float(rr.get("tol", 1.0)), reroll_max_tries=int(rr.get("max_tries", 60)),
+                        store="reserve", reroll_accept=accept)
+
     # ------------------------------------------------------------- accounting
     def logged_charged_steps(self, system):
         keys = set()
@@ -443,9 +480,16 @@ def main():
             obs = gw.extend(design, max_steps=steps)
             print(f"{design['system']}: {len(obs)} extension step(s) sent and logged; "
                   f"remaining={gw.budget(design['system'])}")
+            if obs:
+                print(f"  first observation: {json.dumps(obs[0])}\n  last observation:  {json.dumps(obs[-1])}")
         elif cmd == "release-long-run":
             gw.release_long_run(sys.argv[2], sys.argv[3])
             print(f"{sys.argv[2]}: long-run guard lifted for {sys.argv[3]}")
+        elif cmd == "run-design":
+            design = json.loads(Path(sys.argv[2]).read_text())
+            run_id, initial, obs = gw.run_design(design)
+            print(f"{design['system']}: {design['design_id']} run {run_id}: {len(obs)} step(s) from initial "
+                  f"{json.dumps(initial)}; remaining={gw.budget(design['system'])}")
         else:
             raise SystemExit(__doc__)
 
