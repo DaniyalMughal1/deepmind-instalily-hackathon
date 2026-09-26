@@ -1,0 +1,109 @@
+{
+ "base": "best_public st2 (PUBLIC_0925_0231_5d07eb0c.zip)",
+ "incumbent": "power_grid:best:st2",
+ "chain": [
+  "power_grid_satclamp",
+  "power_grid_tcl"
+ ],
+ "screen": {
+  "gain_hol": 0.024111862965209653,
+  "gain_hol_unweighted": 0.023194309715892758,
+  "gain_extrap": 0.026999270840960432,
+  "p_within_run": 1.0,
+  "gain_fc": 0.02339753356725723,
+  "hol_inc": 0.742170725874411,
+  "gain_hol_alt_seeds": 0.028972514401284954,
+  "screen_pass": true,
+  "fails": []
+ },
+ "hol_by_observable": {
+  "candidate": {
+   "load": 0.8462465943930595,
+   "frequency": 0.6186184851720684,
+   "renewable_share": 0.8339826869537341
+  },
+  "incumbent": {
+   "load": 0.7739110054974305,
+   "frequency": 0.6186184851720684,
+   "renewable_share": 0.8339826869537341
+  }
+ },
+ "hol_by_category": {
+  "candidate": {
+   "sustained": 0.680616020665976,
+   "recovery": 0.7955630658146683,
+   "composition": 0.8226686800382178
+  },
+  "incumbent": {
+   "sustained": 0.6802855118134921,
+   "recovery": 0.7565897970305682,
+   "composition": 0.7896368687791729
+  }
+ },
+ "layers": [
+  {
+   "kind": "power_grid_satclamp",
+   "d_sat": 105.0,
+   "ic_box": 0.44,
+   "d_max": 150.0,
+   "domain": "box_chord",
+   "bounds": {
+    "reserve_dispatch": [
+     0.0,
+     150.0
+    ],
+    "interconnector": [
+     0.0,
+     1.0
+    ]
+   },
+   "ref": {
+    "reserve_dispatch": 0.0,
+    "interconnector": 1.0
+   },
+   "y_default": 0.2455228981971928,
+   "n_rows": 531,
+   "active": true,
+   "a": 0.04217556092981805,
+   "b": 0.030677461629973143,
+   "ic_lo": 0.19999999999999996,
+   "ic_hi": 1.0,
+   "n_ic_levels": 7
+  },
+  {
+   "kind": "power_grid_tcl",
+   "n_loads": 400,
+   "bounds": [
+    0.0,
+    2.0
+   ],
+   "ref": 1.5,
+   "names": [
+    "B",
+    "P",
+    "A",
+    "Em",
+    "beta",
+    "tau_med",
+    "sig_tau",
+    "ko",
+    "rho"
+   ],
+   "n_rows": 1730,
+   "active": true,
+   "theta": [
+    62.28911859595022,
+    106.58809249736356,
+    2.8690125199137304,
+    3.758784930868329,
+    0.8406844387881041,
+    42.12233701247841,
+    0.34604972174339144,
+    0.4781148514842797,
+    0.8244311519769064
+   ],
+   "train_mae": 3.606212833943653,
+   "nit": 600
+  }
+ ]
+}

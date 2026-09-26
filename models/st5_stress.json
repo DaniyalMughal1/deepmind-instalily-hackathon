@@ -1,0 +1,12 @@
+{
+  "power_grid": {
+    "nonfinite": 0,
+    "late_drift": [],
+    "clip_rate": {
+      "load": 0.0,
+      "frequency": 0.0,
+      "renewable_share": 0.0
+    },
+    "projected_40_s": 0.59
+  }
+}
