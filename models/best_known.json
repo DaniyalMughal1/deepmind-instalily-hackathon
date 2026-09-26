@@ -143,9 +143,9 @@
   "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
   "best_receipt": "1100",
   "best_folder_sha": "547ea058585f066ff378bf2339846ba6e041c162a9ae303e026e3ff7f566002b",
-  "latest_score": 0.7553,
-  "latest_version": "st2",
-  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "latest_score": 0.7438,
+  "latest_version": "st5",
+  "latest_zip": "PUBLIC_0925_2233_f545a46d.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -181,6 +181,13 @@
     "score": 0.7553,
     "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
     "receipt": "1100"
+   },
+   {
+    "version": "st5",
+    "arch": "corridor",
+    "score": 0.7438,
+    "zip": "PUBLIC_0925_2233_f545a46d.zip",
+    "receipt": "1354"
    }
   ]
  },
