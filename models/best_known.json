@@ -48,15 +48,15 @@
   ]
  },
  "market": {
-  "best_score": 0.6796,
-  "best_version": "st2",
+  "best_score": 0.69,
+  "best_version": "st6",
   "best_arch": "corridor",
-  "best_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
-  "best_receipt": "1099",
-  "best_folder_sha": "0f60bbd1a83f092d526f53b2a94d1e4028d19b6752bd7248192df266c8222f2a",
-  "latest_score": 0.6796,
-  "latest_version": "st2",
-  "latest_zip": "PUBLIC_0925_0231_5d07eb0c.zip",
+  "best_zip": "PUBLIC_0926_1358_0b68b23f.zip",
+  "best_receipt": "1634",
+  "best_folder_sha": "70d9b75107c40b6c948e1b082b3a247b61064b0bd4d3c9425cdef88593739f14",
+  "latest_score": 0.69,
+  "latest_version": "st6",
+  "latest_zip": "PUBLIC_0926_1358_0b68b23f.zip",
   "history": [
    {
     "version": "T3 persistence",
@@ -92,6 +92,13 @@
     "score": 0.6796,
     "zip": "PUBLIC_0925_0231_5d07eb0c.zip",
     "receipt": "1099"
+   },
+   {
+    "version": "st6",
+    "arch": "corridor",
+    "score": 0.69,
+    "zip": "PUBLIC_0926_1358_0b68b23f.zip",
+    "receipt": "1634"
    }
   ]
  },
