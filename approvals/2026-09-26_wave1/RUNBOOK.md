@@ -1,6 +1,6 @@
 # Wave 1 reserve runbook (Saturday 2026-09-26)
 
-The sealed designs in this folder are byte-identical ports from Shadow commit `5337c5d90d8ada68e3ef798b3b9f643a3adb0dbb` (tag `wave1-designs-sealed-2026-09-26`). MANIFEST.json holds every hash. The evaluators (`reserve/wave1/<system>/evaluate_w1.py`, plus `precedence.json`) run in Shadow after a one-way sync.
+The sealed designs in this folder are byte-identical ports from Shadow commit `5337c5d90d8ada68e3ef798b3b9f643a3adb0dbb` (tag `wave1-designs-sealed-2026-09-26`); evaluators and precedence sealed at `9e3841a` (tag `wave1-evaluators-sealed-2026-09-26`). MANIFEST.json holds every hash. The evaluators (`reserve/wave1/<system>/evaluate_w1.py`, plus `precedence.json`) run in Shadow after a one-way sync.
 
 **Nothing below runs without the user's approval.** The approval covers the probe (§1). Wave 1 (§2–§3) continues only while every stop rule below stays green.
 
@@ -43,7 +43,7 @@ Anything else means STOP.
 
 ## 2. Probes for the other nine (1 credit each; each is step 1 of that system's own design)
 
-**Gate:** §2 starts only after every system's evaluator, probe rule and precedence rulings are verified and sealed. The seal is a Shadow commit plus tag, recorded as `evaluators_tag` in MANIFEST.json. The epidemic probe (§1) needs only epidemic's evaluator, which was verified at 01:20.
+**Gate (met 2026-09-26 06:40):** every system's evaluator, probe rule and precedence rulings are independently verified and sealed: Shadow `9e3841a`, tag `wave1-evaluators-sealed-2026-09-26`; hashes in MANIFEST.json. All 10 evaluators accept gw-produced segments (integration check).
 
 ```bash
 .venv/bin/python src/gw.py extend approvals/2026-09-26_wave1/power_grid/design.json --steps 1
