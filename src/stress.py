@@ -5,7 +5,9 @@ Per system: 10 schedules per category generator + up to 8 constant corner holds,
 Flags (prompts to inspect, not automatic rejections):
   nonfinite   any non-finite forecast
   clip_rate   share of forecasts sitting on the soft envelope (lo/hi) -- hard physical bounds excluded
-  late_drift  constant corner holds: |mean(3500:4000) - mean(1500:2000)| > 0.5 sigma_proxy
+  late_drift  constant corner holds: |mean(3500:4000) - mean(1500:2000)| > 0.5 sigma, per observable the model's own
+              sigma, else l2v0's metrics sigma_proxy, else the scoring scale (std over every real run, as
+              recipes.system_data); the source is reported in sigma_source
   runtime     projected seconds for 40 episodes
 """
 import argparse
@@ -31,6 +33,32 @@ def load_runtime(name):
     spec.loader.exec_module(L2)
 
 
+def score_sigma(system, obs):
+    """The scoring proxy scale: std of each observable over every real run (data/runs; as recipes.system_data)."""
+    import l2v1
+    runs = l2v1.load_runs(system)
+    return {o: float(np.std(np.concatenate([r["y"][o] for r in runs]))) for o in obs}
+
+
+def drift_sigma(system, model, metrics):
+    """Per-observable scale for the late-drift flag and where it came from. Never a silent 1.0: that fallback made
+    every rung whose metrics.json has no per-observable sigma_proxy (all but l2v0) flag any drift above 0.5 raw units
+    (e.g. reservoir st1 level, whose real scale is ~108)."""
+    sig, src, score = {}, {}, None
+    for o in model["obs"]:
+        m = metrics.get(o)
+        if model["obs"][o].get("sigma"):
+            sig[o], src[o] = float(model["obs"][o]["sigma"]), "model"
+        elif isinstance(m, dict) and m.get("sigma_proxy"):
+            sig[o], src[o] = float(m["sigma_proxy"]), "metrics"
+        else:
+            score = score or score_sigma(system, list(model["obs"]))
+            if not score[o] > 0:
+                raise SystemExit(f"{system}/{o}: no positive scale for the late-drift flag")
+            sig[o], src[o] = score[o], "score_sigma"
+    return sig, src
+
+
 def run(system, meta, model, metrics, seed=11):
     rng = np.random.default_rng(seed)
     scheds = [(k, category_mimic(meta, k, 4000, rng)) for k in ("sustained", "order", "recovery", "composition") for _ in range(10)]
@@ -38,7 +66,8 @@ def run(system, meta, model, metrics, seed=11):
     for _ in range(8):
         corner = {c: meta["bounds"][c][int(rng.integers(0, 2))] for c in controls}
         scheds.append(("corner_hold", [act(meta, **corner)] * 4000))
-    flags = {"nonfinite": 0, "late_drift": [], "clip_rate": {}}
+    sigma, sigma_source = drift_sigma(system, model, metrics)
+    flags = {"nonfinite": 0, "late_drift": [], "clip_rate": {}, "sigma_source": sigma_source}
     t0 = time.monotonic()
     clip_hits = {o: 0 for o in model["obs"]}
     total = 0
@@ -54,8 +83,7 @@ def run(system, meta, model, metrics, seed=11):
             clip_hits[o] += int(((np.abs(y - m["lo"]) < 1e-12) & soft_lo).sum() + ((np.abs(y - m["hi"]) < 1e-12) & soft_hi).sum())
             if kind == "corner_hold":
                 d = abs(y[3500:].mean() - y[1500:2000].mean())
-                sig = model["obs"][o].get("sigma") or metrics.get(o, {}).get("sigma_proxy", 1.0)
-                if d > 0.5 * sig:
+                if d > 0.5 * sigma[o]:
                     flags["late_drift"].append(o)
     elapsed = time.monotonic() - t0
     flags["clip_rate"] = {o: round(v / total, 4) for o, v in clip_hits.items()}
@@ -69,10 +97,11 @@ def main():
     ap.add_argument("--version", default="l2v0")
     ap.add_argument("--runtime", default="l2_predict.py")
     ap.add_argument("--systems", help="comma-separated subset (default: all 10); results merge into the stress file")
+    ap.add_argument("--out", help="write the stress file here instead of models/<version>_stress.json")
     args = ap.parse_args()
     load_runtime(args.runtime)
     meta = load()
-    path = ROOT / "models" / f"{args.version}_stress.json"
+    path = Path(args.out) if args.out else ROOT / "models" / f"{args.version}_stress.json"
     out = json.loads(path.read_text()) if args.systems and path.exists() else {}
     for s in (args.systems.split(",") if args.systems else SYSTEMS):
         d = ROOT / "models" / s / args.version
