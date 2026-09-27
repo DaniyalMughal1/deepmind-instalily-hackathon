@@ -2,12 +2,12 @@
 
   python public_top5/tools/mkvariant.py --base models/release/st4/hospital_queue \
       --out models/release/top5/R1/hospital_queue [--knob '{"ops":[...]}'] [--set structure.0.d=8] \
-      [--alt models/release/l1v0/wildlife] [--note "..."]
+      [--alt models/release/l1v0/wildlife[:alt2]] [--note "..."]
 
 --set PATH=VALUE edits model.json (dotted path; integer segments index lists; VALUE parsed as JSON).
 --knob appends the pub_knob layer source to predict.py (once) and a {"kind": "pub_knob", ...} entry to the
 model.json structure chain (a dict structure is wrapped in a list). --alt copies predict.py + model.json of another
-model into <out>/alt/ for blend_alt ops. Metadata goes to public_top5/variants/<round>__<system>.json (outside the ZIP).
+model into <out>/<name>/ (default name "alt"; repeatable, e.g. --alt path:alt2) for blend_alt ops (op "alt_dir"). Metadata goes to public_top5/variants/<round>__<system>.json (outside the ZIP).
 """
 import argparse
 import hashlib
@@ -84,7 +84,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--knob")
     ap.add_argument("--set", action="append", default=[])
-    ap.add_argument("--alt")
+    ap.add_argument("--alt", action="append", default=[])
     ap.add_argument("--note", default="")
     a = ap.parse_args()
     base, out = ROOT / a.base, ROOT / a.out
@@ -111,11 +111,13 @@ def main():
         chain.append(dict({"kind": "pub_knob"}, **knob))
         model["structure"] = chain
     (out / "model.json").write_text(json.dumps(model))
-    if a.alt:
-        (out / "alt").mkdir()
+    for spec in a.alt:
+        src, _, name = spec.partition(":")
+        name = name or "alt"
+        (out / name).mkdir()
         for f in ("predict.py", "model.json"):
-            shutil.copy2(ROOT / a.alt / f, out / "alt" / f)
-            (out / "alt" / f).chmod(0o644)
+            shutil.copy2(ROOT / src / f, out / name / f)
+            (out / name / f).chmod(0o644)
     parts = Path(a.out).parts
     meta = {"out": a.out, "base": a.base, "base_sha": folder_sha(base), "out_sha": folder_sha(out),
             "set": edits, "knob": knob, "alt": a.alt, "note": a.note}
