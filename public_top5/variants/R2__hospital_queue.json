@@ -1,0 +1,33 @@
+{
+ "out": "models/release/top5/R2/hospital_queue",
+ "base": "models/release/st4/hospital_queue",
+ "base_sha": "5f8ca4c399bc6769f99f0965a744cad41e069ca9bb1e5622f2c51ebdea7e1c2b",
+ "out_sha": "80af9942458b05449fe2eb4caaf08474b62afdab9c461a874d2c348a5820b4ff",
+ "set": [],
+ "knob": {
+  "ops": [
+   {
+    "obs": "queue",
+    "type": "ctrl_scale",
+    "control": "diagnostic_allocation",
+    "ref": 0.4,
+    "x0": 0.4,
+    "span": 0.3,
+    "c": 0.65,
+    "lo": 0.0
+   },
+   {
+    "obs": "wait_time",
+    "type": "ctrl_scale",
+    "control": "diagnostic_allocation",
+    "ref": 0.4,
+    "x0": 0.4,
+    "span": 0.3,
+    "c": 0.65,
+    "lo": 0.0
+   }
+  ]
+ },
+ "alt": null,
+ "note": "st4 + queue/wait dg<0.4 scale c=0.65 (R1 c=0.45 gave +0.0071)"
+}

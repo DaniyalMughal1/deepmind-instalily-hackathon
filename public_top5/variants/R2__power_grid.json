@@ -1,0 +1,21 @@
+{
+ "out": "models/release/top5/R2/power_grid",
+ "base": "models/release/best_public/power_grid",
+ "base_sha": "547ea058585f066ff378bf2339846ba6e041c162a9ae303e026e3ff7f566002b",
+ "out_sha": "8c25c4b53443949412b9a240348b2e410427d9b2bdfa81e5c834a191cef3c303",
+ "set": [],
+ "knob": {
+  "ops": [
+   {
+    "obs": "renewable_share",
+    "type": "cap_linear",
+    "control": "interconnector",
+    "ref": 1.0,
+    "a": 0.12,
+    "k": 0.36
+   }
+  ]
+ },
+ "alt": null,
+ "note": "st2 renewable_share <= 0.12+0.36*ic (a=0.16 gave +0.0008)"
+}

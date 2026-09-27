@@ -1,0 +1,19 @@
+{
+ "out": "models/release/top5/R2/market",
+ "base": "models/release/best_public/market",
+ "base_sha": "70d9b75107c40b6c948e1b082b3a247b61064b0bd4d3c9425cdef88593739f14",
+ "out_sha": "8b7ec01a594e6a9d725a4398f0b0cce09be8d4133faedd0c5f878e613066f631",
+ "set": [],
+ "knob": {
+  "ops": [
+   {
+    "obs": "price",
+    "type": "affine",
+    "a": 1.0,
+    "b": 4.0
+   }
+  ]
+ },
+ "alt": null,
+ "note": "st6 price +4.0 (b=2 gave +0.0042; 0/2/4 brackets the vertex)"
+}

@@ -1,0 +1,16 @@
+{
+ "out": "models/release/top5/R2/epidemic",
+ "base": "models/release/best_public/epidemic",
+ "base_sha": "fd4ca71ed91cbb2142ba1fcd53d959456477d187d8a02f437b0a85582449bb8c",
+ "out_sha": "159cf40ef1fc622d439d8391cbf3464f87c18dee16845b69f76f94e58f433422",
+ "set": [
+  {
+   "path": "structure.0.d",
+   "old": 7,
+   "new": 10
+  }
+ ],
+ "knob": null,
+ "alt": null,
+ "note": "st3 hospital delay d=10 (d=8 gave +0.0009)"
+}

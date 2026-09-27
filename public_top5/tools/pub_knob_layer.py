@@ -4,7 +4,8 @@
 # Appended verbatim by public_top5/tools/mkvariant.py. Per-observable post-hoc ops applied after every other layer.
 # Op types: affine (a*y + b), ctrl_scale (y * (1 - c * clip((x0 - x) / span, 0, 1))), floor, cap,
 # cap_linear (min(y, a + k*x)), blend_alt ((1 - w) * y + w * alt), where alt comes from ./alt/ (forecast, never predict).
-# Optional per op: gate {control, lo, hi, ref}, t_min (first step index), lo / hi (output clip).
+# Optional per op: gate {control, lo, hi, ref}, t_min (first step index), lo / hi (output clip),
+# only_root_rows (apply only where no earlier layer changed the root output of this observable).
 _PK_ALT = {}
 
 
@@ -42,6 +43,10 @@ def _pub_knob(st, actions, initial, out):
             continue
         y = np.asarray(out[k], dtype=float)
         mask = t >= int(op.get("t_min", 0))
+        if op.get("only_root_rows"):
+            if "_root" not in alt_cache:
+                alt_cache["_root"] = forecast(dict(_MODEL, structure=None), actions, initial)
+            mask = mask & (y == np.asarray(alt_cache["_root"][k], dtype=float))
         g = op.get("gate")
         if g:
             xg = _pk_ctrl(actions, g["control"], g.get("ref", 0.0))

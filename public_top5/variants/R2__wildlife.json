@@ -1,0 +1,37 @@
+{
+ "out": "models/release/top5/R2/wildlife",
+ "base": "models/release/top5/R1/wildlife",
+ "base_sha": "e4d275624a0308c09c96b7c817defec1faeb23639a9c81cde55badb56beab724",
+ "out_sha": "35f61367a1696d8c6247057c75e98d13f5e3ebf169936028d2b20ed3fdee5fb0",
+ "set": [],
+ "knob": {
+  "ops": [
+   {
+    "obs": "prey_north",
+    "type": "blend_alt",
+    "w": 1.0,
+    "gate": {
+     "control": "hunting_quota",
+     "lo": -1.0,
+     "hi": 4.999999,
+     "ref": 0.0
+    },
+    "lo": 0.0
+   },
+   {
+    "obs": "prey_south",
+    "type": "blend_alt",
+    "w": 1.0,
+    "gate": {
+     "control": "hunting_quota",
+     "lo": -1.0,
+     "hi": 4.999999,
+     "ref": 0.0
+    },
+    "lo": 0.0
+   }
+  ]
+ },
+ "alt": "models/release/l1v0/wildlife",
+ "note": "R1 WL-GATED + l1v0 prey on ALL q<5 rows (w=1; overrides rtail/restart there; q>=5 gated rows untouched)"
+}
