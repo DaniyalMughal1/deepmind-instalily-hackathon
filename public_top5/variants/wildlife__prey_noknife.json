@@ -1,0 +1,21 @@
+{
+ "out": "models/release/top5/cand/wildlife/prey_noknife",
+ "base": "models/release/top5/R2/wildlife",
+ "base_sha": "35f61367a1696d8c6247057c75e98d13f5e3ebf169936028d2b20ed3fdee5fb0",
+ "out_sha": "e78ceaaedb84bce2f1819bc95ffa1c550ad2b44e252254184afeecb6a911f744",
+ "set": [
+  {
+   "path": "structure.2.gmax.prey_north",
+   "old": 5.9854428475668575,
+   "new": -1000.0
+  },
+  {
+   "path": "structure.2.gmax.prey_south",
+   "old": 5.720266281002329,
+   "new": -1000.0
+  }
+ ],
+ "knob": null,
+ "alt": [],
+ "note": "R3 wildlife: gated quota-harvest prey law also on the knife-edge band rows (gmax moved out of range disables the |q-gmax|<0.2 band; params unchanged)"
+}

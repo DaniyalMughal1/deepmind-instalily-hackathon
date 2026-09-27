@@ -1,0 +1,27 @@
+{
+ "out": "models/release/top5/cand/power_grid/pg_cap10_disp",
+ "base": "models/release/top5/R2/power_grid",
+ "base_sha": "8c25c4b53443949412b9a240348b2e410427d9b2bdfa81e5c834a191cef3c303",
+ "out_sha": "86d6eaa98c249820662f4c83d7e41fead51513f1c6dac410c4026ca0fe3b81dc",
+ "set": [],
+ "knob": {
+  "ops": [
+   {
+    "obs": "renewable_share",
+    "type": "cap_linear",
+    "control": "interconnector",
+    "ref": 1.0,
+    "a": 0.1,
+    "k": 0.36,
+    "gate": {
+     "control": "reserve_dispatch",
+     "lo": 0.5,
+     "hi": 1000000000.0,
+     "ref": 0.0
+    }
+   }
+  ]
+ },
+ "alt": [],
+ "note": "R3 pg: renewable cap intercept 0.12->0.10 on reserve_dispatch>0 rows only (d=0 rows keep a=0.12)"
+}

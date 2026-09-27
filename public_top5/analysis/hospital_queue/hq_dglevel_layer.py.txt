@@ -1,0 +1,63 @@
+
+
+# ------------------------------------------------------------------ PUBLIC_TOP5 hq_dglevel_top5 (candidate-local layer)
+# hospital_queue at diagnostic_allocation < x0: saturated queue LEVEL law (Wave-2 verdict H_cap, form A), optionally
+# blended with the R1 dg scale knob. Applied to the st4 chain output (mbenv + rdrain); identity at dg >= x0.
+#   L(dg)  piecewise linear through (0.10, L1), (0.25, L2), (x0, L3)       [W1 B2 + W2 S1, W1 B1 fit, E103L dg-0.4 pin]
+#   Z      relaxed cap: on entry Z = max(q, L); then Z += (L - Z) / tau (tau_dn when L < Z, tau_up when L > Z)
+#   law    queue = min(q, Z); wait = w * (queue - FL) / (q - FL) on the capped rows (Little ratio); discharges untouched
+#   knob   y * (1 - c * clip((x0 - dg) / span, 0, 1)), floored at 0 (the R1 op on queue and wait)
+#   output (1 - w) * knob + w * law        (w = 1: law only; w = 0: bit-identical to the R1 knob)
+def _hq_dg_ctrl(actions, ref):
+    out = np.empty(len(actions), dtype=float)
+    for i, a in enumerate(actions):
+        try:
+            v = float(a.get("diagnostic_allocation", ref))
+        except (TypeError, ValueError, AttributeError):
+            v = float(ref)
+        out[i] = v if math.isfinite(v) else float(ref)
+    return out
+
+
+def _hq_dglevel_top5(st, actions, initial, out):
+    res = dict(out)
+    try:
+        n = len(actions)
+        q_in = np.asarray(out["queue"], dtype=float)
+        w_in = np.asarray(out["wait_time"], dtype=float)
+        if len(q_in) != n or len(w_in) != n or n == 0:
+            return res
+        x0, span = float(st.get("x0", 0.4)), float(st.get("span", 0.3))
+        c, wb, fl = float(st.get("c", 0.0)), float(st.get("w", 1.0)), float(st["FL"])
+        L1, L2, L3 = float(st["L1"]), float(st["L2"]), float(st["L3"])
+        tdn, tup = max(float(st["tau_dn"]), 1.0), max(float(st["tau_up"]), 1.0)
+        dg = _hq_dg_ctrl(actions, x0)
+        f = np.clip((x0 - dg) / span, 0.0, 1.0)
+        kq = np.maximum(q_in * (1.0 - c * f), 0.0)
+        kw = np.maximum(w_in * (1.0 - c * f), 0.0)
+        lq, lw = q_in.copy(), w_in.copy()
+        z = None
+        for t in range(n):
+            d = min(max(float(dg[t]), 0.1), 0.8)
+            if d >= x0:
+                z = None
+                continue
+            lev = L1 + (L2 - L1) * (d - 0.1) / 0.15 if d <= 0.25 else L2 + (L3 - L2) * (d - 0.25) / (x0 - 0.25)
+            qb = float(q_in[t])
+            if z is None:
+                z = max(qb, lev)
+            z = z + (lev - z) / (tdn if lev < z else tup)
+            if qb > z:
+                lq[t] = z
+                if qb > fl + 1e-9:
+                    lw[t] = float(w_in[t]) * max(z - fl, 0.0) / (qb - fl)
+        nq = (1.0 - wb) * kq + wb * lq
+        nw = (1.0 - wb) * kw + wb * lw
+        if np.all(np.isfinite(nq)) and np.all(np.isfinite(nw)):
+            res["queue"], res["wait_time"] = nq, nw
+    except Exception:
+        return dict(out)
+    return res
+
+
+_LAYERS["hq_dglevel_top5"] = _hq_dglevel_top5

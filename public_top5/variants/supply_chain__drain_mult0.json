@@ -1,0 +1,16 @@
+{
+ "out": "models/release/top5/cand/supply_chain/drain_mult0",
+ "base": "models/release/top5/R2/supply_chain",
+ "base_sha": "fc1a70799228a4d5a41cc18e7b4be0c7be6d3f386b5fb9f9f8fc1bb994dc7774",
+ "out_sha": "ca00d1ef74fbef4ff5580292300e1a96c767585d9a314d41035c84a187a2a678",
+ "set": [
+  {
+   "path": "structure.0.MULT",
+   "old": 1.5,
+   "new": 0.0
+  }
+ ],
+ "knob": null,
+ "alt": [],
+ "note": "order0 post-load clearing gate max(N0, MULT*L) -> fixed N0=80 (MULT 1.5 -> 0): W1 r-hold after a 243-step load cleared at +58, not +365"
+}
