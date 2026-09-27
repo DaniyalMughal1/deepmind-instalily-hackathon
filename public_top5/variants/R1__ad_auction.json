@@ -1,0 +1,24 @@
+{
+ "out": "models/release/top5/R1/ad_auction",
+ "base": "models/release/best_public/ad_auction",
+ "base_sha": "e703c3a632247d5202567e38bbaa90009965925de25409cb8f40963b9830c274",
+ "out_sha": "d6e80035bdee630af6183118a017b4201334895554fb82f5941335ee13c67bd2",
+ "set": [],
+ "knob": {
+  "ops": [
+   {
+    "obs": "win_rate",
+    "type": "floor",
+    "v": 0.1,
+    "gate": {
+     "control": "bid",
+     "lo": 0.75,
+     "hi": 1.25,
+     "ref": 0.0
+    }
+   }
+  ]
+ },
+ "alt": null,
+ "note": "st3 win_rate floor 0.10 when 0.75<=bid<=1.25 (W1 collapse regime)"
+}

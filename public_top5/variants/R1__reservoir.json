@@ -1,0 +1,16 @@
+{
+ "out": "models/release/top5/R1/reservoir",
+ "base": "models/release/best_public/reservoir",
+ "base_sha": "30b93c92526d1448bc11d6233f7110022639b1b83dc1c386b55c0a9efd09b5ba",
+ "out_sha": "0ff78f07eae1d035cd610726934f776ffadf50f17cf241cc2d4532a064f14af5",
+ "set": [
+  {
+   "path": "obs.quality.intercept",
+   "old": 0.9417399525436614,
+   "new": 0.9387399525436614
+  }
+ ],
+ "knob": null,
+ "alt": null,
+ "note": "st1 quality intercept -0.003"
+}

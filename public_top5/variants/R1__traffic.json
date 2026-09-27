@@ -1,0 +1,23 @@
+{
+ "out": "models/release/top5/R1/traffic",
+ "base": "models/release/best_public/traffic",
+ "base_sha": "f5cd9115cd7495952d1b7b892afc1d64874d15b289749d3225924abac86dd536",
+ "out_sha": "387645400273f9729f28036032fd49233c184536f9c68859fce602f0cc703ecf",
+ "set": [],
+ "knob": {
+  "ops": [
+   {
+    "obs": "speed_a",
+    "type": "floor",
+    "v": 20.0
+   },
+   {
+    "obs": "speed_b",
+    "type": "floor",
+    "v": 20.0
+   }
+  ]
+ },
+ "alt": null,
+ "note": "st4 speeds floored at 20 (flows untouched)"
+}

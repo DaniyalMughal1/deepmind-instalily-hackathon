@@ -1,0 +1,20 @@
+{
+ "out": "models/release/top5/R1/supply_chain",
+ "base": "models/release/best_public/supply_chain",
+ "base_sha": "ee9b4315353b05ac67a36107ea55fe02c7491a246f19e7db9d8cc2bb59885015",
+ "out_sha": "9b0ffa51fb6dd08a64d21021b8fd7d182bbc34701886b918b1c128ad96305990",
+ "set": [],
+ "knob": {
+  "ops": [
+   {
+    "obs": "inventory_retail",
+    "type": "affine",
+    "a": 0.85,
+    "b": 0.0,
+    "lo": 0.0
+   }
+  ]
+ },
+ "alt": null,
+ "note": "st2 retail x0.85"
+}

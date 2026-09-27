@@ -1,0 +1,86 @@
+{
+ "policy": "public-max, no margin (PUBLIC_TOP5_PUSH); best_known.json/best_known.py untouched as the historical registry",
+ "systems": {
+  "ad_auction": {
+   "score": 0.7685,
+   "version": "st3",
+   "folder_sha": "e703c3a632247d5202567e38bbaa90009965925de25409cb8f40963b9830c274",
+   "source": "models/release/best_public/ad_auction",
+   "receipt": "1149",
+   "zip": "PUBLIC_0925_1243_daa30abb.zip"
+  },
+  "epidemic": {
+   "score": 0.7257,
+   "version": "st3",
+   "folder_sha": "fd4ca71ed91cbb2142ba1fcd53d959456477d187d8a02f437b0a85582449bb8c",
+   "source": "models/release/best_public/epidemic",
+   "receipt": "1150",
+   "zip": "PUBLIC_0925_1243_daa30abb.zip"
+  },
+  "hospital_queue": {
+   "score": 0.6692,
+   "version": "st4",
+   "folder_sha": "5f8ca4c399bc6769f99f0965a744cad41e069ca9bb1e5622f2c51ebdea7e1c2b",
+   "source": "models/release/st4/hospital_queue",
+   "receipt": "1262",
+   "zip": "PUBLIC_0925_1839_4dc99db4.zip"
+  },
+  "market": {
+   "score": 0.69,
+   "version": "st6",
+   "folder_sha": "70d9b75107c40b6c948e1b082b3a247b61064b0bd4d3c9425cdef88593739f14",
+   "source": "models/release/best_public/market",
+   "receipt": "1634",
+   "zip": "PUBLIC_0926_1358_0b68b23f.zip"
+  },
+  "power_grid": {
+   "score": 0.7553,
+   "version": "st2",
+   "folder_sha": "547ea058585f066ff378bf2339846ba6e041c162a9ae303e026e3ff7f566002b",
+   "source": "models/release/best_public/power_grid",
+   "receipt": "1100",
+   "zip": "PUBLIC_0925_0231_5d07eb0c.zip"
+  },
+  "reservoir": {
+   "score": 0.8776,
+   "version": "st1",
+   "folder_sha": "30b93c92526d1448bc11d6233f7110022639b1b83dc1c386b55c0a9efd09b5ba",
+   "source": "models/release/best_public/reservoir",
+   "receipt": null,
+   "zip": "PUBLIC_0925_0118_54675f08.zip"
+  },
+  "social_contagion": {
+   "score": 0.6771,
+   "version": "st3",
+   "folder_sha": "8313fb8fcfd48d55bc8bae03d96c76e0419ce63fd5d667add679c12a4610ea1d",
+   "source": "models/release/best_public/social_contagion",
+   "receipt": "1151",
+   "zip": "PUBLIC_0925_1243_daa30abb.zip"
+  },
+  "supply_chain": {
+   "score": 0.7402,
+   "version": "st2",
+   "folder_sha": "ee9b4315353b05ac67a36107ea55fe02c7491a246f19e7db9d8cc2bb59885015",
+   "source": "models/release/best_public/supply_chain",
+   "receipt": "1101",
+   "zip": "PUBLIC_0925_0231_5d07eb0c.zip"
+  },
+  "traffic": {
+   "score": 0.7094,
+   "version": "st4",
+   "folder_sha": "f5cd9115cd7495952d1b7b892afc1d64874d15b289749d3225924abac86dd536",
+   "source": "models/release/best_public/traffic",
+   "receipt": "1263",
+   "zip": "PUBLIC_0925_1839_4dc99db4.zip"
+  },
+  "wildlife": {
+   "score": 0.6044,
+   "version": "st4",
+   "folder_sha": "013c5f6e72b1d82e52e1cd309929ba36eefc671ff4bfb9661e873def8d08f52b",
+   "source": "models/release/best_public/wildlife",
+   "receipt": "1264",
+   "zip": "PUBLIC_0925_1839_4dc99db4.zip"
+  }
+ },
+ "mean": 0.72174
+}
