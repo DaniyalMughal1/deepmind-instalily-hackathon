@@ -1,0 +1,43 @@
+[
+ {
+  "out": "models/release/top5/cand4/epidemic/r4_early_lag5",
+  "base": "models/release/top5/R3/epidemic",
+  "base_sha": "19a4f481a8224f927f6c77b9ac532e4e5cf4200fa1e902d6c747d45b3702213d",
+  "out_sha": "b5ec604f10ae4586a6f40b586bd13485c97c6ba8fdc91e7dc569e170c09af38f",
+  "set": [
+   {
+    "path": "structure.0.lag_early",
+    "old": null,
+    "new": 5.0
+   },
+   {
+    "path": "structure.0.lag_ramp",
+    "old": null,
+    "new": 100.0
+   }
+  ]
+ },
+ {
+  "out": "models/release/top5/cand4/epidemic/r4_s0c0",
+  "base": "models/release/top5/R3/epidemic",
+  "base_sha": "19a4f481a8224f927f6c77b9ac532e4e5cf4200fa1e902d6c747d45b3702213d",
+  "out_sha": "7e6a11e59c85022945e245679010ae4070eb8e846bc0c6cc3645de7d1d9b7280",
+  "set": [
+   {
+    "path": "structure.0.kind",
+    "old": "epidemic_seirs_hv2",
+    "new": "epidemic_seirs_hv2s0"
+   },
+   {
+    "path": "structure.0.s0_slope",
+    "old": null,
+    "new": -0.05
+   },
+   {
+    "path": "structure.0.s0_cref",
+    "old": null,
+    "new": 175.0
+   }
+  ]
+ }
+]

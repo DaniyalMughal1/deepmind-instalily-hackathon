@@ -1,0 +1,56 @@
+
+
+# ------------------------------------------------------------------ PUBLIC_TOP5 R4 hq_fillenv_r4 (candidate-local layer)
+# hospital_queue queue FILL lower envelope from the stock-flow identity Q_t = Q_{t-1} + N_t - D_t (N = admissions).
+# The fitted chain fills the queue slowly after a switch into overload (only the pulse direction is in its training
+# support) and can settle below the overflow plateau. This layer runs an independent conservative mass balance from
+# the floor and lifts the queue to it where the chain is lower, only while diagnostic_allocation >= dg_min:
+#   q_t  = min(max(q_{t-1} + A0 - loss_hi(q) + el_t * phi_lo(q) - C_hi(u_t), FL), PIN)
+#   loss_hi(q)  high door-loss curve (q75 of local routine losses by queue bin)
+#   phi_lo(q)   elective admission fraction (1 while the queue is short, 0 from ~210; local el=20 rows)
+#   C_hi(u)     kappa * s * g_hi(dg) * (1 + b_hi(dg) * ot), an upper service-capacity law (max local productivity)
+#   PIN         mbenv pin_lo (lowest settled overflow plateau - 5); at dg < 0.4 the top is the dglevel level L(dg)
+# Verified on every local run (kappa 1.2): envelope <= truth + 6.0 at every step. Wait and discharges untouched.
+def _hq_fe_ctrl(actions, name, ref, lo, hi):
+    out = np.empty(len(actions), dtype=float)
+    for i, a in enumerate(actions):
+        try:
+            v = float(a.get(name, ref))
+        except (TypeError, ValueError, AttributeError):
+            v = float(ref)
+        out[i] = min(max(v, lo), hi) if math.isfinite(v) else float(ref)
+    return out
+
+
+def _hq_fillenv_r4(st, actions, initial, out):
+    res = dict(out)
+    try:
+        n = len(actions)
+        q_in = np.asarray(out["queue"], dtype=float)
+        if len(q_in) != n or n == 0:
+            return res
+        fl, pin, a0, kap = float(st["FL"]), float(st["PIN"]), float(st["A0"]), float(st["kappa"])
+        dg_min = float(st.get("dg_min", 0.4))
+        s = _hq_fe_ctrl(actions, "staffing", 20.0, 1.0, 20.0)
+        el = _hq_fe_ctrl(actions, "elective_scheduling", 0.0, 0.0, 20.0)
+        dg = _hq_fe_ctrl(actions, "diagnostic_allocation", 0.4, 0.1, 0.8)
+        ot = _hq_fe_ctrl(actions, "overtime", 0.0, 0.0, 1.0)
+        cap = kap * s * np.interp(dg, st["g_knots"], st["g"]) * (1.0 + np.interp(dg, [0.4, 0.75], st["b"]) * ot)
+        lq, lv = np.asarray(st["loss_q"], float), np.asarray(st["loss_v"], float)
+        pq, pv = np.asarray(st["phi_q"], float), np.asarray(st["phi_v"], float)
+        top = np.where(dg >= float(st["L_dg"][-1]), pin, np.minimum(pin, np.interp(dg, st["L_dg"], st["L_v"])))
+        q = fl
+        env = np.empty(n)
+        for t in range(n):
+            nadm = a0 - float(np.interp(q, lq, lv)) + el[t] * float(np.interp(q, pq, pv))
+            q = min(max(q + nadm - float(cap[t]), fl), float(top[t]))
+            env[t] = q
+        nq = np.where(dg >= dg_min, np.maximum(q_in, env), q_in)
+        if np.all(np.isfinite(nq)):
+            res["queue"] = nq
+    except Exception:
+        return dict(out)
+    return res
+
+
+_LAYERS["hq_fillenv_r4"] = _hq_fillenv_r4

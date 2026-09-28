@@ -1,0 +1,18 @@
+{
+ "base": "models/release/top5/R3/power_grid",
+ "base_sha": "86d6eaa98c249820662f4c83d7e41fead51513f1c6dac410c4026ca0fe3b81dc",
+ "candidates": {
+  "r4_load_pd": {
+   "sha": "5d1c0e561ea02647ed034955171a080922ea3fdc17cc12861c04e181c855e29d",
+   "edit": "append pg_load_pd layer + structure entry"
+  },
+  "r4_cap08": {
+   "sha": "02729a6ca7e998e3435660da925b147c8619bbe19524d38f44bf986990c46b10",
+   "edit": "structure.2.ops.0.a 0.10 -> 0.08"
+  },
+  "r4_d0cap16": {
+   "sha": "3db77c55efe94e761d7d43be8cac5dae09aed62a50bef9ccadc76996cffbbbd0",
+   "edit": "structure.1: a=0.12 op gated to dispatch>=0.5; new op a=0.16 on dispatch<0.5"
+  }
+ }
+}

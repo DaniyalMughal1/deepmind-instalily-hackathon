@@ -1,0 +1,61 @@
+
+
+# ------------------------------------------------------------------ PUBLIC_TOP5 R4 hq_s5ext_r4 (candidate-local layer)
+# hospital_queue below the training staffing floor. Every fitted part of the chain sees staffing < S0 as S0 (v1 feature
+# clip at the training minimum 5; mbenv s_lo = 5), so discharges and wait at staffing 1-5 are the staffing-5 values.
+# Mechanism: service capacity is proportional to staffing (E103L t877: 20 -> 5 gives D 3.06 = 25% of ~12.2 at once;
+# capacity law C = s g(dg) (1 + b ot) fits every saturated local segment within ~10%). Below S0:
+#   m_D  = min(s, S0) / S0, instant on decreases, first-order orientation lag tau_o on increases (staff changes need
+#          orientation before staff are fully effective)
+#   D    = D_chain * m_D
+#   W    = W_chain / E(m_D), E = EMA with tau_w (Little's law with lagged throughput: W ~ c (Q - FL) / EMA_tau(D))
+#   queue untouched (overloaded either way). Bit-identical to the chain whenever staffing >= S0 throughout.
+def _hq_s5_staff(actions, ref):
+    out = np.empty(len(actions), dtype=float)
+    for i, a in enumerate(actions):
+        try:
+            v = float(a.get("staffing", ref))
+        except (TypeError, ValueError, AttributeError):
+            v = float(ref)
+        out[i] = min(max(v, 1.0), 20.0) if math.isfinite(v) else float(ref)
+    return out
+
+
+def _hq_s5ext_r4(st, actions, initial, out):
+    res = dict(out)
+    try:
+        n = len(actions)
+        d_in = np.asarray(out["discharges"], dtype=float)
+        w_in = np.asarray(out["wait_time"], dtype=float)
+        if len(d_in) != n or len(w_in) != n or n == 0:
+            return res
+        s0 = float(st.get("S0", 5.0))
+        tau_o = max(float(st.get("tau_o", 10.0)), 1.0)
+        tau_w = max(float(st.get("tau_w", 30.0)), 1.0)
+        wmax = float(st.get("w_mult_max", 5.0))
+        s = _hq_s5_staff(actions, 20.0)
+        if not np.any(s < s0):
+            return res
+        md = np.empty(n)
+        mw = np.empty(n)
+        m, e = 1.0, 1.0
+        for t in range(n):
+            tgt = min(s[t], s0) / s0
+            m = tgt if tgt < m else m + (tgt - m) / tau_o
+            if tgt >= 1.0 and m > 1.0 - 1e-3:
+                m = 1.0
+            e = e + (m - e) / tau_w
+            if m >= 1.0 and e > 1.0 - 1e-3:
+                e = 1.0
+            md[t] = m
+            mw[t] = min(1.0 / max(e, 1e-6), wmax)
+        nd = d_in * md
+        nw = w_in * mw
+        if np.all(np.isfinite(nd)) and np.all(np.isfinite(nw)):
+            res["discharges"], res["wait_time"] = nd, nw
+    except Exception:
+        return dict(out)
+    return res
+
+
+_LAYERS["hq_s5ext_r4"] = _hq_s5ext_r4
