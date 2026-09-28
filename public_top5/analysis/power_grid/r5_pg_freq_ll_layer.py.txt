@@ -1,0 +1,54 @@
+
+
+# ------------------------------------------------------------------ R5 PUBLIC_TOP5 power_grid layer (pg_freq_ll)
+# Frequency law driven by the load law. Frequency is a governor-damped response to the supply/demand imbalance; on
+# local data it tracks the true load at about -0.02 Hz per load unit within a control regime. The frequency channel is
+# re-forecast by a frequency-only modal output-error model whose inputs are the st2 phi columns (u, u^2 of all four
+# controls) PLUS the upstream load forecast (out["load"], i.e. the pg_load_pd demand law, standardised). Fitted with
+# the src/l1.py loss on every local row (public_top5/analysis/power_grid/r5_freq_ll_deploy.py). Out of sample
+# (t <= 1150 fit) it matches st2 on W1 and beats it on W2. Median over members, clipped to the frequency envelope;
+# optional weight w blends it with the incoming (st2) frequency: (1 - w) * st2 + w * law (w absent = 1).
+def _pg_freq_ll(st, actions, initial, out):
+    n = len(actions)
+    if n == 0 or "load" not in out or "frequency" not in out:
+        return out
+    cols = []
+    for c, lo, hi in zip(st["controls"], st["u_lo"], st["u_hi"]):
+        ref = float(st["r"][c])
+        v = np.empty(n, dtype=float)
+        for i, a in enumerate(actions):
+            x = a.get(c) if isinstance(a, dict) else None
+            try:
+                x = ref if x is None else float(x)
+            except (TypeError, ValueError):
+                x = ref
+            v[i] = x if math.isfinite(x) else ref
+        cols.append(np.clip((v - lo) / (hi - lo if hi > lo else 1.0), -0.5, 1.5))
+    U = np.column_stack(cols)
+    L = (np.asarray(out["load"], dtype=float) - float(st["l_mu"])) / float(st["l_sd"])
+    if len(L) != n or not np.all(np.isfinite(L)):
+        return out
+    Phi = np.hstack([U, U * U, L[:, None]])
+    ys = []
+    for m in st["members"]:
+        lam = np.array(m["lam_re"], dtype=float) + 1j * np.array(m["lam_im"], dtype=float)
+        B = np.array(m["B_re"], dtype=float) + 1j * np.array(m["B_im"], dtype=float)
+        b = np.array(m["b_re"], dtype=float) + 1j * np.array(m["b_im"], dtype=float)
+        xb = np.array(m["xbar_re"], dtype=float) + 1j * np.array(m["xbar_im"], dtype=float)
+        C = np.array(m["C_re"], dtype=float) + 1j * np.array(m["C_im"], dtype=float)
+        V = (Phi @ B.T + b) * (1.0 - np.abs(lam))
+        Z = np.column_stack([filt(lam[j], V[:, j], xb[j]) for j in range(len(lam))])
+        ys.append(((Z @ C.T).real + Phi @ np.array(m["D"], dtype=float).T + np.array(m["d"], dtype=float))[:, 0])
+    y = st["mu"] + st["sd"] * np.median(np.stack(ys), axis=0)
+    y = np.clip(y, st["lo"], st["hi"])
+    if len(y) != n or not np.all(np.isfinite(y)):
+        return out
+    w = float(st.get("w", 1.0))
+    if w < 1.0:
+        y = (1.0 - w) * np.asarray(out["frequency"], dtype=float) + w * y
+    new = dict(out)
+    new["frequency"] = y
+    return new
+
+
+_LAYERS["pg_freq_ll"] = _pg_freq_ll

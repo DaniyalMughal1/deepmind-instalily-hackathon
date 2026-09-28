@@ -1,0 +1,29 @@
+[
+ {
+  "name": "r6_cap08_alone",
+  "base": "models/release/top5/R4/power_grid",
+  "base_sha": "5d1c0e561ea02647ed034955171a080922ea3fdc17cc12861c04e181c855e29d",
+  "sha": "ddb539ecc3ae50949d8cb5b8f110e4e20921fdbd29c1e183f3b394bf163085c9",
+  "edits": [
+   "structure.2.ops.0.a 0.10 -> 0.08"
+  ]
+ },
+ {
+  "name": "r5_freq_ll_w50",
+  "base": "models/release/top5/R4/power_grid",
+  "base_sha": "5d1c0e561ea02647ed034955171a080922ea3fdc17cc12861c04e181c855e29d",
+  "sha": "ec4360fe38b62dcfffbb82db9d13f31ce376cb238f4644568d606f0af00dc613",
+  "edits": [
+   "append pg_freq_ll w=0.5"
+  ]
+ },
+ {
+  "name": "r6_cap08_onA",
+  "base": "models/release/top5/cand5/power_grid/r5_freq_ll_w50",
+  "base_sha": "ec4360fe38b62dcfffbb82db9d13f31ce376cb238f4644568d606f0af00dc613",
+  "sha": "7172030d82a5b31f61094e12e927c5d1f5b25dd6c0f7c68468758a8894a67fa0",
+  "edits": [
+   "structure.2.ops.0.a 0.10 -> 0.08"
+  ]
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "out": "models/release/top5/cand5/epidemic/r5_s0c0",
+  "base": "models/release/top5/R4/epidemic",
+  "base_sha": "b5ec604f10ae4586a6f40b586bd13485c97c6ba8fdc91e7dc569e170c09af38f",
+  "out_sha": "1a4ab99e3a6c949e525e246054827ac79446fce836a90c4fb105757a5d125daf"
+ },
+ {
+  "out": "models/release/top5/cand5/epidemic/r6_d825_onA",
+  "base": "models/release/top5/cand5/epidemic/r5_s0c0",
+  "base_sha": "1a4ab99e3a6c949e525e246054827ac79446fce836a90c4fb105757a5d125daf",
+  "out_sha": "b5209269a711c08d47d924db83e73126f16b54e1b39cb1613cdce98f5c6c013c"
+ },
+ {
+  "out": "models/release/top5/cand5/epidemic/r6_d825_alone",
+  "base": "models/release/top5/R4/epidemic",
+  "base_sha": "b5ec604f10ae4586a6f40b586bd13485c97c6ba8fdc91e7dc569e170c09af38f",
+  "out_sha": "f3b24abff0be770fb745b305f92c84de5aca801839f37d2b7540b5984f91e9e5"
+ }
+]

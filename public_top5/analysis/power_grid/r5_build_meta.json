@@ -1,0 +1,20 @@
+[
+ {
+  "name": "r5_freq_ll",
+  "base": "models/release/top5/R4/power_grid",
+  "base_sha": "5d1c0e561ea02647ed034955171a080922ea3fdc17cc12861c04e181c855e29d",
+  "sha": "265457fa8e5607ec8519d52f3a657ec115d307d1461af91c48874451e95771bb"
+ },
+ {
+  "name": "r6_d0cap16_onA",
+  "base": "models/release/top5/cand5/power_grid/r5_freq_ll",
+  "base_sha": "265457fa8e5607ec8519d52f3a657ec115d307d1461af91c48874451e95771bb",
+  "sha": "33163ef6b3fc697c6ba881b96e2165ad110946024efbd8d82ca02d4211b2a58e"
+ },
+ {
+  "name": "r6_d0cap16_alone",
+  "base": "models/release/top5/R4/power_grid",
+  "base_sha": "5d1c0e561ea02647ed034955171a080922ea3fdc17cc12861c04e181c855e29d",
+  "sha": "094db726fd47448e778214da0a39952b5ee117fbe224ae8ccdfbcc3b9cb7bf05"
+ }
+]

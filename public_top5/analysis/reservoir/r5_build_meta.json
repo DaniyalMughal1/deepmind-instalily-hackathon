@@ -1,0 +1,20 @@
+[
+ {
+  "out": "models/release/top5/cand5/reservoir/r5_qv_qaer02",
+  "base": "models/release/top5/R3/reservoir",
+  "base_sha": "8e9ff46b8d43254fe741c1b7a1c3c3410bcd9f956fbee35f3c769f4cf41b91ea",
+  "out_sha": "226a2559da4ec7b9f426be828c362d6a632fc370969fd033f7b850e46f40d471"
+ },
+ {
+  "out": "models/release/top5/cand5/reservoir/r6_bankret_onA",
+  "base": "models/release/top5/cand5/reservoir/r5_qv_qaer02",
+  "base_sha": "226a2559da4ec7b9f426be828c362d6a632fc370969fd033f7b850e46f40d471",
+  "out_sha": "896866f6b7a19239d98c8825b63ec3522ba2824afa2b1220f6af46d489ef19d9"
+ },
+ {
+  "out": "models/release/top5/cand5/reservoir/r6_bankret_alone",
+  "base": "models/release/top5/R3/reservoir",
+  "base_sha": "8e9ff46b8d43254fe741c1b7a1c3c3410bcd9f956fbee35f3c769f4cf41b91ea",
+  "out_sha": "3a1cd882c46c11cb4323d5a1a3c77b4b00e3292c34328b3f59b3d6226e974dc6"
+ }
+]

@@ -1,0 +1,66 @@
+
+
+# ------------------------------------------------------------------ PUBLIC_TOP5 R6 hq_wguard_r6 (candidate-local layer)
+# hospital_queue wait LOWER guard from Little's law with lagged throughput. A saturated queue means patients wait:
+# settled local holds give W * D / (Q - FL) = 1.14-1.26 (E103L t121-420, t986-1150, late t1211-1300), but the fitted
+# chain's wait collapses to 0-35 on long overtime / low-staffing holds while its own queue sits at 160-330.
+#   C(u)  capacity law (as in the dcap / dfloor layers); E = EMA_tau(C) from C(r)
+#   T     = c * max(Q_chain - FL, 0) / max(E, emin), capped at wmax
+#   W_L   follows T with relaxation exp(-1/tw) and rises at most r_up per step (waits cannot grow faster than time)
+#   where Q_chain >= qmin: W = max(W_chain, (1 - dlo) W_L); elsewhere untouched (never lowers the chain's wait).
+def _hq_wg_ctrl(actions, name, ref, lo, hi):
+    out = np.empty(len(actions), dtype=float)
+    for i, a in enumerate(actions):
+        try:
+            v = float(a.get(name, ref))
+        except (TypeError, ValueError, AttributeError):
+            v = float(ref)
+        out[i] = min(max(v, lo), hi) if math.isfinite(v) else float(ref)
+    return out
+
+
+def _hq_wguard_r6(st, actions, initial, out):
+    res = dict(out)
+    try:
+        n = len(actions)
+        q_in = np.asarray(out["queue"], dtype=float)
+        w_in = np.asarray(out["wait_time"], dtype=float)
+        if len(q_in) != n or len(w_in) != n or n == 0:
+            return res
+        s = _hq_wg_ctrl(actions, "staffing", 20.0, 1.0, 20.0)
+        dg = _hq_wg_ctrl(actions, "diagnostic_allocation", 0.4, 0.1, 0.8)
+        ot = _hq_wg_ctrl(actions, "overtime", 0.0, 0.0, 1.0)
+        tau_o = max(float(st.get("tau_o", 10.0)), 1.0)
+        gk, gv, bv = st["g_knots"], st["g"], st["b"]
+        cap = np.empty(n)
+        x = 20.0
+        for t in range(n):
+            x = s[t] if s[t] < x else x + (s[t] - x) / tau_o
+            cap[t] = x
+        cap = cap * np.interp(dg, gk, gv) * (1.0 + np.interp(dg, [0.4, 0.75], bv) * ot)
+        fl, c, tau = float(st["FL"]), float(st["c"]), max(float(st["tau"]), 1.0)
+        emin, wmax, r_up = float(st["emin"]), float(st["wmax"]), float(st["r_up"])
+        a = math.exp(-1.0 / max(float(st["tw"]), 1.0))
+        e = 20.0 * float(np.interp(0.4, gk, gv))
+        try:
+            wl = float(initial.get("wait_time", w_in[0]))
+        except (TypeError, ValueError, AttributeError):
+            wl = float(w_in[0])
+        if not math.isfinite(wl):
+            wl = float(w_in[0])
+        lo = np.empty(n)
+        for t in range(n):
+            e += (cap[t] - e) / tau
+            tg = min(c * max(float(q_in[t]) - fl, 0.0) / max(e, emin), wmax)
+            nx = a * wl + (1.0 - a) * tg
+            wl = min(nx, wl + r_up) if nx > wl else nx
+            lo[t] = (1.0 - float(st["dlo"])) * wl
+        nw = np.where(q_in >= float(st["qmin"]), np.maximum(w_in, lo), w_in)
+        if np.all(np.isfinite(nw)):
+            res["wait_time"] = nw
+    except Exception:
+        return dict(out)
+    return res
+
+
+_LAYERS["hq_wguard_r6"] = _hq_wguard_r6

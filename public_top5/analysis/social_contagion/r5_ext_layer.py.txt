@@ -1,0 +1,157 @@
+
+
+# ---- soc_r5_ext (PUBLIC_TOP5 R5/R6 candidate): social_contagion_compartments (st3, identical code path) plus two
+# optional extensions carried in the entry's theta; absent keys reproduce st3 exactly.
+#   bridge ties amplifying word of mouth (R5): a second relationship stock T2 += s * br**g - T2 / tau2 (capped at T2max,
+#     the largest stock reached in the observed pure-bridge campaigns) adds u * T2 * Ma / 100 to community a's and
+#     v * T2 * Mb / 100 to community b's recruitment flow.
+#   member tenure (probe only): members graduate to an established cohort at rate 1 / tauS; established churn at rho * d.
+#   reconsideration (R6): a fraction phi of the refractory outflow R / tauR re-enters the onboarding queue directly.
+# Applied after the incumbent layer; any failure or non-finite value leaves the incumbent output in place.
+def _make_soc_r5_ext():
+    import math
+
+    import numpy as np
+
+    OBS = ("adopters_a", "adopters_b")
+
+    CONTROLS = ("seeding", "incentive", "bridge_outreach")
+
+    NAMES = ("Na", "Nb", "sa", "sb", "wa", "wb", "xab", "xba", "tb", "tauT", "W", "k0", "k1", "da", "db", "tauR", "dH",
+             "tauE", "kE")
+
+    BOUNDS = {"seeding": (0.0, 10.0), "incentive": (0.0, 2.0), "bridge_outreach": (0.0, 1.0)}
+
+    def simulate(th, U, y0, K=3, pnorm=2.0):
+        Na, Nb, sa, sb = th["Na"], th["Nb"], th["sa"], th["sb"]
+        wa, wb, xab, xba, tb, tauT = th["wa"], th["wb"], th["xab"], th["xba"], th["tb"], th["tauT"]
+        u, v = float(th.get("u", 0.0)), float(th.get("v", 0.0))
+        tau2, g, T2max = float(th.get("tau2", 100.0)), float(th.get("g", 1.0)), float(th.get("T2max", 1e12))
+        rho, gS = float(th.get("rho", 1.0)), 1.0 / float(th.get("tauS", 100.0))
+        phi = float(th.get("phi", 0.0))
+        rate = min(1.0, K / th["W"])
+        k0, k1, da, db, tauR = th["k0"], th["k1"], th["da"], th["db"], th["tauR"]
+        dH, aE, kE = th["dH"], 1.0 / th["tauE"], th["kE"]
+        Ma, Mb = float(y0[0]), float(y0[1])
+        Sa = Sb = 0.0
+        Ha = Hb = Pa = Pb = 0.0
+        Qa = [0.0] * K
+        Qb = [0.0] * K
+        Ra = Rb = T = E = T2 = 0.0
+        n = len(U)
+        out = np.empty((n, 2))
+        half = 1.0 / pnorm
+        for t in range(n):
+            s, inc, br = U[t, 0], U[t, 1], U[t, 2]
+            L = s * (1.0 - br)
+            B = s * br
+            fa = 1.0 - (Ma + sum(Qa) + Ra) / Na
+            fb = 1.0 - (Mb + sum(Qb) + Rb) / Nb
+            fa = fa if fa > 0.0 else 0.0
+            fb = fb if fb > 0.0 else 0.0
+            Ja = fa * (sa * L + wa * Ma + xba * Mb + u * T2 * Ma / 100.0)
+            Jb = fb * (sb * L + wb * Mb + xab * Ma + tb * T + v * T2 * Mb / 100.0)
+            T += B - T / tauT
+            T2 += s * (br ** g) - T2 / tau2
+            T2 = T2 if T2 < T2max else T2max
+            ra = Qa[K - 1] * rate
+            rb = Qb[K - 1] * rate
+            for k in range(K - 1, 0, -1):
+                Qa[k] += (Qa[k - 1] - Qa[k]) * rate
+                Qb[k] += (Qb[k - 1] - Qb[k]) * rate
+            Qa[0] += Ja + phi * Ra / tauR - Qa[0] * rate
+            Qb[0] += Jb + phi * Rb / tauR - Qb[0] * rate
+            conv = k0 + k1 * inc - kE * E
+            conv = 1.0 if conv > 1.0 else (0.0 if conv < 0.0 else conv)
+            oa = ra * conv
+            ob = rb * conv
+            pa = Pa / Ha if Ha > 1e-9 else 0.0
+            pb = Pb / Hb if Hb > 1e-9 else 0.0
+            ga = pa - inc
+            gb = pb - inc
+            ha = dH * Ha * half * ga if ga > 0.0 else 0.0
+            hb = dH * Hb * half * gb if gb > 0.0 else 0.0
+            na = Ma - Sa
+            nb = Mb - Sb
+            ca = da * (na + rho * Sa) + ha
+            cb = db * (nb + rho * Sb) + hb
+            la = da * Ha + ha
+            lb = db * Hb + hb
+            Pa -= pa * la
+            Pb -= pb * lb
+            Ha -= la
+            Hb -= lb
+            if inc > 0.0:
+                Ha += oa
+                Hb += ob
+                Pa += oa * inc
+                Pb += ob * inc
+            if rho != 1.0:
+                Sa += gS * (na - da * na) - rho * da * Sa
+                Sb += gS * (nb - db * nb) - rho * db * Sb
+            Ma += oa - ca
+            Mb += ob - cb
+            if rho != 1.0:
+                Sa = min(max(Sa, 0.0), max(Ma, 0.0))
+                Sb = min(max(Sb, 0.0), max(Mb, 0.0))
+            Ra += ca - Ra / tauR
+            Rb += cb - Rb / tauR
+            E += (inc - E) * aE
+            out[t, 0] = Ma
+            out[t, 1] = Mb
+        return out
+
+    def _num(v, default):
+        try:
+            x = float(v)
+        except (TypeError, ValueError):
+            return default
+        return x if math.isfinite(x) else default
+
+    def controls(actions):
+        n = len(actions)
+        U = np.zeros((n, 3))
+        for i, a in enumerate(actions):
+            for j, c in enumerate(CONTROLS):
+                v = a.get(c, 0.0) if isinstance(a, dict) else 0.0
+                lo, hi = BOUNDS[c]
+                x = _num(v, 0.0)
+                U[i, j] = lo if x < lo else (hi if x > hi else x)
+        return U
+
+    def _reading(initial, o, st):
+        try:
+            y0 = float((initial or {}).get(o, st["y0_bar"][o]))
+        except (TypeError, ValueError, AttributeError):
+            y0 = st["y0_bar"][o]
+        if not math.isfinite(y0):
+            y0 = st["y0_bar"][o]
+        return min(max(y0, st["y0_lo"][o]), st["y0_hi"][o])
+
+    def apply(st, actions, initial, out):
+        res = dict(out) if isinstance(out, dict) else {}
+        try:
+            U = controls(actions)
+            n = len(U)
+            if n == 0:
+                return res
+            th = st["theta"]
+            for k in list(NAMES) + [k for k in ("u", "v", "tau2", "g", "T2max", "rho", "tauS", "phi") if k in th]:
+                x = th.get(k)
+                if not isinstance(x, (int, float)) or not math.isfinite(x) or x < 0.0:
+                    return res
+            if th.get("tau2", 1.0) <= 0.0 or th.get("tauS", 1.0) <= 0.0:
+                return res
+            y0 = np.array([_reading(initial, o, st) for o in OBS])
+            P = simulate(th, U, y0, K=int(st.get("K", 3)), pnorm=float(st.get("pnorm", 2.0)))
+            if P.shape != (n, 2) or not np.all(np.isfinite(P)):
+                return res
+            for j, o in enumerate(OBS):
+                res[o] = np.clip(P[:, j], 0.0, float(st["hi"][o]))
+        except Exception:
+            return dict(out) if isinstance(out, dict) else {}
+        return res
+    return apply
+
+
+_LAYERS['soc_r5_ext'] = _make_soc_r5_ext()

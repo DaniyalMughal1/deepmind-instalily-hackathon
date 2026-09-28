@@ -1,0 +1,53 @@
+
+
+# ------------------------------------------------------------------ PUBLIC_TOP5 R5 hq_dfloor_r5 (candidate-local layer)
+# hospital_queue discharges cannot fall below service capacity while the queue is saturated (work is always available,
+# so every server is busy). Mirror of the R4 capacity cap: the fitted chain drifts D below capacity on long holds
+# (linear root: D -> 0 at staffing 5-10 with electives 20, dg 0.6-0.8; D 2.3 on a 1,500-step s10 el20 dg0.4 hold whose
+# real 75-step level is 4.4-5.3). Capacity law (r4_capmean2_f0.json, saturated local segment means within ~12%):
+#   C(u) = s_eff * g(dg) * (1 + b(dg) * ot), s_eff instant on decreases, orientation lag tau_o on increases.
+# Where the chain queue >= qsat: D = max(D_chain, (1 - dfl) C). Queue and wait untouched.
+def _hq_df_ctrl(actions, name, ref, lo, hi):
+    out = np.empty(len(actions), dtype=float)
+    for i, a in enumerate(actions):
+        try:
+            v = float(a.get(name, ref))
+        except (TypeError, ValueError, AttributeError):
+            v = float(ref)
+        out[i] = min(max(v, lo), hi) if math.isfinite(v) else float(ref)
+    return out
+
+
+def _hq_df_capacity(st, actions):
+    n = len(actions)
+    s = _hq_df_ctrl(actions, "staffing", 20.0, 1.0, 20.0)
+    dg = _hq_df_ctrl(actions, "diagnostic_allocation", 0.4, 0.1, 0.8)
+    ot = _hq_df_ctrl(actions, "overtime", 0.0, 0.0, 1.0)
+    tau_o = max(float(st.get("tau_o", 10.0)), 1.0)
+    se = np.empty(n)
+    x = 20.0
+    for t in range(n):
+        x = s[t] if s[t] < x else x + (s[t] - x) / tau_o
+        se[t] = x
+    return se * np.interp(dg, st["g_knots"], st["g"]) * (1.0 + np.interp(dg, [0.4, 0.75], st["b"]) * ot)
+
+
+def _hq_dfloor_r5(st, actions, initial, out):
+    res = dict(out)
+    try:
+        n = len(actions)
+        q_in = np.asarray(out["queue"], dtype=float)
+        d_in = np.asarray(out["discharges"], dtype=float)
+        if len(q_in) != n or len(d_in) != n or n == 0:
+            return res
+        cap = _hq_df_capacity(st, actions)
+        lo = (1.0 - float(st["dfl"])) * cap
+        nd = np.where(q_in >= float(st["qsat"]), np.maximum(d_in, lo), d_in)
+        if np.all(np.isfinite(nd)):
+            res["discharges"] = nd
+    except Exception:
+        return dict(out)
+    return res
+
+
+_LAYERS["hq_dfloor_r5"] = _hq_dfloor_r5
