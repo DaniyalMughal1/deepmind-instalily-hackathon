@@ -1,0 +1,42 @@
+
+
+# ------------------------------------------------------------------ R6 PUBLIC_TOP5 power_grid layer (pg_govlag_ren)
+# Post-dispatch governor lag on the renewable share. While reserve dispatch over-supplies the grid (forecast frequency
+# above f0) conventional output backs down; when the dispatch is withdrawn the conventional fleet lags (finite governor
+# response), so for ~5-20 steps renewables carry a larger share of delivered generation. State: x_t = max(f_t - f0, 0)
+# * min(d_t / 150, 1) with f = incoming frequency forecast, d = reserve_dispatch; g_t = max(x_t, a g_{t-1}),
+# a = exp(-1 / tau); deficit D_t = g_t - x_t (zero at dispatch onset and in holds). renewable_share += k D_t, clipped.
+# Fit (public_top5/analysis/power_grid/r6b_govlag_deploy.py) on E103L t <= 1150 + P1 + E101A/B; out of run E102A/B
+# and late W2 (t 1326-1340) both improve. Frequency and load are unchanged.
+def _pg_govlag_ren(st, actions, initial, out):
+    n = len(actions)
+    if n == 0 or "frequency" not in out or "renewable_share" not in out:
+        return out
+    f = np.asarray(out["frequency"], dtype=float)
+    y = np.asarray(out["renewable_share"], dtype=float)
+    if len(f) != n or len(y) != n or not np.all(np.isfinite(f)):
+        return out
+    d = np.empty(n, dtype=float)
+    for i, a in enumerate(actions):
+        v = a.get("reserve_dispatch") if isinstance(a, dict) else None
+        try:
+            v = 0.0 if v is None else float(v)
+        except (TypeError, ValueError):
+            v = 0.0
+        d[i] = v if math.isfinite(v) else 0.0
+    x = np.maximum(f - float(st["f0"]), 0.0) * np.clip(d / float(st["d_max"]), 0.0, 1.0)
+    lam = math.exp(-1.0 / max(float(st["tau"]), 0.5))
+    g = np.empty(n, dtype=float)
+    s = 0.0
+    for i in range(n):
+        s = max(x[i], lam * s)
+        g[i] = s
+    z = np.clip(y + float(st["k"]) * (g - x), float(st["lo"]), float(st["hi"]))
+    if not np.all(np.isfinite(z)):
+        return out
+    new = dict(out)
+    new["renewable_share"] = z
+    return new
+
+
+_LAYERS["pg_govlag_ren"] = _pg_govlag_ren

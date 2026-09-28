@@ -1,0 +1,22 @@
+[
+ {
+  "out": "models/release/top5/cand6/epidemic/r6_d825",
+  "base": "models/release/top5/R5/epidemic",
+  "base_sha": "1a4ab99e3a6c949e525e246054827ac79446fce836a90c4fb105757a5d125daf",
+  "out_sha": "b5209269a711c08d47d924db83e73126f16b54e1b39cb1613cdce98f5c6c013c",
+  "copy_of": "models/release/top5/cand5/epidemic/r6_d825_onA",
+  "copy_sha": "b5209269a711c08d47d924db83e73126f16b54e1b39cb1613cdce98f5c6c013c"
+ },
+ {
+  "out": "models/release/top5/cand6/epidemic/r7_vacpress_onA",
+  "base": "models/release/top5/cand6/epidemic/r6_d825",
+  "base_sha": "b5209269a711c08d47d924db83e73126f16b54e1b39cb1613cdce98f5c6c013c",
+  "out_sha": "1d0a9d8d0df1f5cb775330826feff632b698e6e6ce5ad6ecc20d6a9a0d408c85"
+ },
+ {
+  "out": "models/release/top5/cand6/epidemic/r7_vacpress_alone",
+  "base": "models/release/top5/R5/epidemic",
+  "base_sha": "1a4ab99e3a6c949e525e246054827ac79446fce836a90c4fb105757a5d125daf",
+  "out_sha": "a063a08bf7cd9d8c550660779c0e880e2b82ca6d403462a7ae4a5ec47c480c1d"
+ }
+]

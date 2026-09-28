@@ -1,0 +1,22 @@
+[
+ {
+  "out": "models/release/top5/cand6/reservoir/r6_capaer",
+  "base": "models/release/top5/R5/reservoir",
+  "base_sha": "226a2559da4ec7b9f426be828c362d6a632fc370969fd033f7b850e46f40d471",
+  "out_sha": "e7eb48f4d21f6724d75d635ebbb327bbfe0760d937096f8b960866dd86bd821f"
+ },
+ {
+  "out": "models/release/top5/cand6/reservoir/r7_bankret_onA",
+  "base": "models/release/top5/cand6/reservoir/r6_capaer",
+  "base_sha": "e7eb48f4d21f6724d75d635ebbb327bbfe0760d937096f8b960866dd86bd821f",
+  "out_sha": "11bf5faf65e11b1c79073b70c62a8de3ae2d5c8ca762b0f729c9c80bd1297b2a"
+ },
+ {
+  "out": "models/release/top5/cand6/reservoir/r7_bankret_alone",
+  "base": "models/release/top5/R5/reservoir",
+  "base_sha": "226a2559da4ec7b9f426be828c362d6a632fc370969fd033f7b850e46f40d471",
+  "out_sha": "896866f6b7a19239d98c8825b63ec3522ba2824afa2b1220f6af46d489ef19d9",
+  "copy_of": "models/release/top5/cand5/reservoir/r6_bankret_onA",
+  "copy_sha": "896866f6b7a19239d98c8825b63ec3522ba2824afa2b1220f6af46d489ef19d9"
+ }
+]
