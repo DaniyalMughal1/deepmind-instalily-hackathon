@@ -1,0 +1,30 @@
+[
+ {
+  "name": "r7_d0a14_cap08",
+  "base": "models/release/top5/R6/power_grid",
+  "base_sha": "1698f5df29ffe6700a2c8dc3033d423ecba12106ce554728aca88fd33e7c924e",
+  "sha": "4620b6664112b07028fffa77e53766fc1cc6917a6a9ea32ecfc06af14ba90f46",
+  "note": "R7 A: R6 + dispatch-0 renewable line a 0.12->0.14 + gated (dispatch>=0.5) cap a 0.10->0.08"
+ },
+ {
+  "name": "r7_d0a14",
+  "base": "models/release/top5/R6/power_grid",
+  "base_sha": "1698f5df29ffe6700a2c8dc3033d423ecba12106ce554728aca88fd33e7c924e",
+  "sha": "80eba352899bea30fb9b5c784b4eeac578038afe7e1baaf22327d9aebeaa7737",
+  "note": "R7 A-alt: R6 + dispatch-0 renewable line a 0.12->0.14 only"
+ },
+ {
+  "name": "r8_d0chg_onA",
+  "base": "models/release/top5/R6/power_grid",
+  "base_sha": "1698f5df29ffe6700a2c8dc3033d423ecba12106ce554728aca88fd33e7c924e",
+  "sha": "286759cd5e70baefd53324b0beebff0fb235a63bc77c017e8f4dd39b6488a275",
+  "note": "R8 B on A: dispatch-0 line a=0.16 where charging<0.5, 0.14 where charging>=0.5; gated cap a 0.08"
+ },
+ {
+  "name": "r8_d0chg_alone",
+  "base": "models/release/top5/R6/power_grid",
+  "base_sha": "1698f5df29ffe6700a2c8dc3033d423ecba12106ce554728aca88fd33e7c924e",
+  "sha": "14959d5c9f25e6f47dab25dcdb6688966af25af52942882e9fca47c4c22b20ce",
+  "note": "R8 B alone on R6: dispatch-0 line a=0.16 where charging<0.5, 0.12 (R6) where charging>=0.5"
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "name": "r8_fw100_onA",
+  "base": "models/release/top5/cand7/power_grid/r7_d0a14_cap08",
+  "base_sha": "4620b6664112b07028fffa77e53766fc1cc6917a6a9ea32ecfc06af14ba90f46",
+  "sha": "3acfed4faee50a45a0dcbf2282931b754b9aac1da6499628ad724e2e19c78745"
+ },
+ {
+  "name": "r8_fw100_alone",
+  "base": "models/release/top5/R6/power_grid",
+  "base_sha": "1698f5df29ffe6700a2c8dc3033d423ecba12106ce554728aca88fd33e7c924e",
+  "sha": "10cf8ea16eb32f895a2582e75812db905f17dc8ab518b8d22053cc4bc1d6537a"
+ }
+]
