@@ -2,13 +2,13 @@
  "policy": "public-max, no margin (PUBLIC_TOP5_PUSH); best_known.json/best_known.py untouched as the historical registry",
  "systems": {
   "ad_auction": {
-   "score": 0.8945,
-   "version": "top5-R6",
-   "folder_sha": "5910e5f03af39cf85e873f366167f565339af3d2939ef37565f16b79040c80df",
-   "source": "models/release/top5/R6/ad_auction",
-   "receipt": "3027",
-   "zip": "PUBLIC_0928_1232_36380ef5.zip",
-   "change": "r6_ad_spendregime: R5 plus two new layers.\n\n- ad_spend_r6_stash (inserted twice, right after ad_auction_reach, keys 'ref' and 'pulse'). Each reuses the ad_auction_reach code with its own parameters and stashes the whole-episode spend path  (exp +0.0120 [+0.0040,+0.0250])"
+   "score": 0.8947,
+   "version": "top5-R8",
+   "folder_sha": "d6e8a1c8dd3cfdbbc58a9caa4b5037ade831f56277636cb75167818bf2afa583",
+   "source": "models/release/top5/R8/ad_auction",
+   "receipt": "3633",
+   "zip": "PUBLIC_0929_0210_05852a5d.zip",
+   "change": "R6 + ad_win_r8_return: win return after non-reference holds (restores R6 funnel) (exp +0.0003 vs best)"
   },
   "epidemic": {
    "score": 0.7303,
@@ -20,22 +20,22 @@
    "change": "r6_d825: Adopted pre-built follow-up, byte-identical copy of cand5/epidemic/r6_d825_onA: hv2 hospital admission lag d 8 -> 8.25 (fractional), everything else R5. (exp +0.0003 [-0.0005,+0.0010])"
   },
   "hospital_queue": {
-   "score": 0.6889,
-   "version": "top5-R7",
-   "folder_sha": "f80f2f08a8d8c12e6f2e1d2b60ae4522c3f3da969ff8150b87f827675f5e69b0",
-   "source": "models/release/top5/R7/hospital_queue",
-   "receipt": "3625",
-   "zip": "PUBLIC_0929_0201_5c102f32.zip",
-   "change": "r7_wcap: New layer hq_wcap_r7, appended last: an upper Little's-law guard on wait for settled holds. A row is covered when the action is constant for at least a0=25 steps, the chain's queue is stationary (|Q_t - Q_{t-20}| <= 12), (exp +0.0025 [-0.0030,+0.0080])"
+   "score": 0.6899,
+   "version": "top5-R8",
+   "folder_sha": "fe116fddc2f32375e5d2de9f3fe3cec797fc87594e2898f3845e641f644002c8",
+   "source": "models/release/top5/R8/hospital_queue",
+   "receipt": "3634",
+   "zip": "PUBLIC_0929_0210_05852a5d.zip",
+   "change": "R7 + hq_wfloor_r8: settled-hold lower Little guard on wait (dg<=0.6) (exp +0.0015)"
   },
   "market": {
-   "score": 0.7049,
-   "version": "top5-R7",
-   "folder_sha": "cacc3514b24c65c2581aa66db5dcfda5d11f60e636f6d40f6d495a56e5dc76ab",
-   "source": "models/release/top5/R7/market",
-   "receipt": "3626",
-   "zip": "PUBLIC_0929_0201_5c102f32.zip",
-   "change": "r7_volspike_alone: The pre-built candidate, adopted as is (no price candidate beat it). It adds the market_volume_despike_r7 layer on top of R5. Volume is capped at a centred \u00b120-step median + 0.15 and then smoothed with a causal EMA of 4, (exp +0.0007 [-0.0004,+0.0020])"
+   "score": 0.7093,
+   "version": "top5-R8",
+   "folder_sha": "127c6043969cb02a91659778f172fe133103c3c4f725d03e33f8d77acd3a9b91",
+   "source": "models/release/top5/R8/market",
+   "receipt": "3635",
+   "zip": "PUBLIC_0929_0210_05852a5d.zip",
+   "change": "R7 + market_price_lead_r8: price q = p + 0.15(p - EMA150(p)) for t>100 (exp +0.0005)"
   },
   "power_grid": {
    "score": 0.7705,
@@ -47,31 +47,31 @@
    "change": "r7_d0a14_cap08: JSON-only edit; predict.py is a byte copy of R6. structure[1] pub_knob cap_linear a 0.12->0.14 binds only on dispatch<0.5 rows (dispatch-0 renewable line 0.14+0.36*ic). structure[2] gated (dispatch>=0.5) cap a 0.10->0.08 (exp +0.0009 [-0.0008,+0.0028])"
   },
   "reservoir": {
-   "score": 0.8823,
-   "version": "top5-R7",
-   "folder_sha": "7af4fe871a57f2025f712df50c6e6031cb4d8660240c4f33f4352a0421170102",
-   "source": "models/release/top5/R7/reservoir",
-   "receipt": "3628",
-   "zip": "PUBLIC_0929_0201_5c102f32.zip",
-   "change": "r7_qstart: R5 plus a new layer res_qstart_r7, appended last after res_qaer. It changes quality only. quality += (a1 + b1 x) exp(-s/t1) + (a2 + b2 x) exp(-s/t2), where x = clip(q0 - 0.85, -0.10, +0.08), q0 is the initial quality rea (exp +0.0003 [-0.0002,+0.0008])"
+   "score": 0.8827,
+   "version": "top5-R8",
+   "folder_sha": "246f85506e2d6e85e25dceb247648b0b9526d4b07cd9bd77e825dfc8dd538346",
+   "source": "models/release/top5/R8/reservoir",
+   "receipt": "3637",
+   "zip": "PUBLIC_0929_0210_05852a5d.zip",
+   "change": "R7 + res_bankret: inflow bank return during drawdown (exp +0.0001)"
   },
   "social_contagion": {
-   "score": 0.6772,
-   "version": "top5-R5",
-   "folder_sha": "eaaed18ab1a12bb14a5974441cfe3e7fa1cd9357259e2075bc4a6fdf8d82ad5c",
-   "source": "models/release/top5/R5/social_contagion",
-   "receipt": "2986",
-   "zip": "PUBLIC_0928_1202_3af0615e.zip",
-   "change": "r5_bridge_wom: New structure layer soc_r5_ext, applied after the incumbent compartment layer. It re-runs the st3 code path with a second relationship stock T2 += s*br^g - T2/tau2, capped at T2max = 350 (the largest stock reached in the (exp +0.0060 [-0.0040,+0.0200])"
+   "score": 0.6874,
+   "version": "top5-R8",
+   "folder_sha": "63f536836e869be84316e36889fc8685472f84834fc425d3bf75e4fe838ed97f",
+   "source": "models/release/top5/R8/social_contagion",
+   "receipt": "3638",
+   "zip": "PUBLIC_0929_0210_05852a5d.zip",
+   "change": "R5 + soc_r8_srcconv: campaign recruits convert with k1c 0.338 (source split) (exp +0.002)"
   },
   "supply_chain": {
-   "score": 0.7765,
-   "version": "top5-R7",
-   "folder_sha": "3910e9647883f65609da59abe2ccbcfd8ceedda765e910d9a49758158cfbf21e",
-   "source": "models/release/top5/R7/supply_chain",
-   "receipt": "3630",
-   "zip": "PUBLIC_0929_0201_5c102f32.zip",
-   "change": "r7_retpost_alone: R5 plus sc_ret_post, placed before the retail x0.70 pub_knob. On every order-0 step after a load, retail follows the stock balance R_t = max(0, R_{t-1} + model shipments - 27.7), starting from the model's retail at the l (exp +0.0015 [-0.0010,+0.0050])"
+   "score": 0.7767,
+   "version": "top5-R8",
+   "folder_sha": "84af1984edb31d870ce1a9646fff06264cb7c5fbb8ce36347f4dd74b0eac3ee7",
+   "source": "models/release/top5/R8/supply_chain",
+   "receipt": "3639",
+   "zip": "PUBLIC_0929_0210_05852a5d.zip",
+   "change": "R7 + sc_ship_burst: post low-receiving-pulse shipment burst (exp +0.0012)"
   },
   "traffic": {
    "score": 0.8055,
@@ -92,12 +92,12 @@
    "change": "r7_noknife_early_onA: R6 plus two changes. (1) Knife band removed from wildlife_gated_qh (gmax -> -1000, same as the pre-built cand6 r7_noknife_onA). (2) New layer wl_gqh_early_r7, inserted right after wildlife_gated_qh so the predator laws s (exp +0.0035 [-0.0040,+0.0120])"
   }
  },
- "mean": 0.76822,
+ "mean": 0.76986,
  "latest": {
   "ad_auction": {
-   "folder_sha": "99258817ef329a3c2dcbb6adab23ed92b65ddf60134e6044f907bc1ef4f5c2b8",
-   "score": 0.8927,
-   "zip": "PUBLIC_0929_0201_5c102f32.zip"
+   "folder_sha": "d6e8a1c8dd3cfdbbc58a9caa4b5037ade831f56277636cb75167818bf2afa583",
+   "score": 0.8947,
+   "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "epidemic": {
    "folder_sha": "b5209269a711c08d47d924db83e73126f16b54e1b39cb1613cdce98f5c6c013c",
@@ -105,34 +105,34 @@
    "zip": "PUBLIC_0928_1232_36380ef5.zip"
   },
   "hospital_queue": {
-   "folder_sha": "f80f2f08a8d8c12e6f2e1d2b60ae4522c3f3da969ff8150b87f827675f5e69b0",
-   "score": 0.6889,
-   "zip": "PUBLIC_0929_0201_5c102f32.zip"
+   "folder_sha": "fe116fddc2f32375e5d2de9f3fe3cec797fc87594e2898f3845e641f644002c8",
+   "score": 0.6899,
+   "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "market": {
-   "folder_sha": "cacc3514b24c65c2581aa66db5dcfda5d11f60e636f6d40f6d495a56e5dc76ab",
-   "score": 0.7049,
-   "zip": "PUBLIC_0929_0201_5c102f32.zip"
+   "folder_sha": "127c6043969cb02a91659778f172fe133103c3c4f725d03e33f8d77acd3a9b91",
+   "score": 0.7093,
+   "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "power_grid": {
-   "folder_sha": "6b3f5de7e3fa4a2b8a9abf1a7788ccb8532f21319d0c9739c0ce1146f9545ade",
-   "score": 0.7705,
-   "zip": "PUBLIC_0929_0201_5c102f32.zip"
+   "folder_sha": "4dd1fe81a568139fcb08d96ba398274adf6e7500b1f0b1c225cd8eed1cf010f0",
+   "score": 0.7687,
+   "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "reservoir": {
-   "folder_sha": "7af4fe871a57f2025f712df50c6e6031cb4d8660240c4f33f4352a0421170102",
-   "score": 0.8823,
-   "zip": "PUBLIC_0929_0201_5c102f32.zip"
+   "folder_sha": "246f85506e2d6e85e25dceb247648b0b9526d4b07cd9bd77e825dfc8dd538346",
+   "score": 0.8827,
+   "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "social_contagion": {
-   "folder_sha": "eaaed18ab1a12bb14a5974441cfe3e7fa1cd9357259e2075bc4a6fdf8d82ad5c",
-   "score": 0.6772,
-   "zip": "PUBLIC_0929_0201_5c102f32.zip"
+   "folder_sha": "63f536836e869be84316e36889fc8685472f84834fc425d3bf75e4fe838ed97f",
+   "score": 0.6874,
+   "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "supply_chain": {
-   "folder_sha": "3910e9647883f65609da59abe2ccbcfd8ceedda765e910d9a49758158cfbf21e",
-   "score": 0.7765,
-   "zip": "PUBLIC_0929_0201_5c102f32.zip"
+   "folder_sha": "84af1984edb31d870ce1a9646fff06264cb7c5fbb8ce36347f4dd74b0eac3ee7",
+   "score": 0.7767,
+   "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "traffic": {
    "folder_sha": "278492861ef90ca1912213e8f1c9230be1816c79e239204fb24ea20f87989966",
@@ -140,10 +140,10 @@
    "zip": "PUBLIC_0929_0201_5c102f32.zip"
   },
   "wildlife": {
-   "folder_sha": "205be7eb1524a8d22a662589009e4c9c43d83e828be1e98c9a881b1b6cba0c49",
-   "score": 0.7516,
-   "zip": "PUBLIC_0929_0201_5c102f32.zip"
+   "folder_sha": "95abe5c1a19d257a311663037da6e4bc6cbc06f72f512aa634c883915056c1b3",
+   "score": 0.7495,
+   "zip": "PUBLIC_0929_0210_05852a5d.zip"
   }
  },
- "latest_mean": 0.76804
+ "latest_mean": 0.76947
 }
