@@ -80,5 +80,11 @@ Base = public-max per system at upload time (public_top5/state.json; no margin).
 | R8 | social_contagion | R5 + soc_r8_srcconv: campaign recruits convert with k1c 0.338 (source split) (exp +0.002) | 0.6772 | 0.6874 | +0.0102 | +1.51% | WIN campaign-source conversion split k1c 0.338 +0.0102 (exp +0.002) | 3638 | R9 per lane plan / audit findings |
 | R8 | supply_chain | R7 + sc_ship_burst: post low-receiving-pulse shipment burst (exp +0.0012) | 0.7765 | 0.7767 | +0.0002 | +0.03% | WIN post-pulse shipment burst +0.0002 (exp +0.0012) | 3639 | R9 per lane plan / audit findings |
 | R8 | wildlife | R7 + wl_pred_hunt_r8: predators respond to quota changes under a closed corridor (exp +0.001) | 0.7516 | 0.7495 | -0.0021 | -0.28% | LOSS predator hunt-onset response -0.0021 (exp +0.001) | 3640 | R9 per lane plan / audit findings |
+| R9 | hospital_queue | R8 + pub_knob cap queue <= 327 (saturated plateau; 334.8 was the noisy local max) (exp +0.001) | 0.6899 | 0.6939 | +0.0040 | +0.58% | WIN saturated queue cap 327 +0.0040 (exp +0.001) | 3770 |  |
+| R9 | power_grid | R7 + pub_knob floor load >= 63 (physical minimum load) (exp +0.0005) | 0.7705 | 0.7712 | +0.0007 | +0.09% | WIN load floor 63 +0.0007 (exp +0.0005; restores) | 3771 |  |
+| R9 | traffic | R7 + traffic_over_drain (fast route): after overloaded loads the under-capacity route relaxes to v_empty from drain clock 24, flow 0 from 23 (exp +0.015 [-0.004,+0.045]) | 0.8055 | 0.8079 | +0.0024 | +0.30% | WIN over-drain fast route +0.0024 (exp +0.015) | 3772 |  |
+| R9 | wildlife | R7 + second wildlife_rtail after the l1v0 blend: reference-hold prey tails return to fitted plateau 121.16/96.80 (was pinned 122.55/98.31) (exp +0.003) | 0.7516 | 0.7563 | +0.0047 | +0.63% | WIN reference-hold prey plateau +0.0047 (exp +0.003) | 3773 |  |
+| R9b | market | R8 + price lead k 0.15 -> 0.50 (tau 150; public proxy optimum 0.7-1.0; local -0.0055, W1 +0.093) (exp +0.005 [-0.004,+0.009]) | 0.7093 | 0.7082 | -0.0011 | -0.16% | LOSS price lead k0.50 -0.0011 (exp +0.005): optimum between 0.15 and 0.5 | 3775 |  |
+| R9b | social_contagion | R8 + k1c 0.338 -> 0.30 (campaign-recruit incentive conversion; second point on the axis) (exp +0.0025 [-0.002,+0.0065]) | 0.6874 | 0.6917 | +0.0043 | +0.63% | WIN k1c 0.30 +0.0043 (exp +0.0025): optimum further along | 3776 |  |
 
-Public-max mean: **0.76986**. Mean of latest uploads (what the leaderboard shows): **0.76947**.
+Public-max mean: **0.77147**. Mean of latest uploads (what the leaderboard shows): **0.77136**.

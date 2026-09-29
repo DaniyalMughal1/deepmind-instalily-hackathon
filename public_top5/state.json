@@ -20,13 +20,13 @@
    "change": "r6_d825: Adopted pre-built follow-up, byte-identical copy of cand5/epidemic/r6_d825_onA: hv2 hospital admission lag d 8 -> 8.25 (fractional), everything else R5. (exp +0.0003 [-0.0005,+0.0010])"
   },
   "hospital_queue": {
-   "score": 0.6899,
-   "version": "top5-R8",
-   "folder_sha": "fe116fddc2f32375e5d2de9f3fe3cec797fc87594e2898f3845e641f644002c8",
-   "source": "models/release/top5/R8/hospital_queue",
-   "receipt": "3634",
-   "zip": "PUBLIC_0929_0210_05852a5d.zip",
-   "change": "R7 + hq_wfloor_r8: settled-hold lower Little guard on wait (dg<=0.6) (exp +0.0015)"
+   "score": 0.6939,
+   "version": "top5-R9",
+   "folder_sha": "523444ebdfc8c0aee37eac7b4c4ed5c7a3b491f43f18735a9d26cc15d222a348",
+   "source": "models/release/top5/R9/hospital_queue",
+   "receipt": "3770",
+   "zip": "PUBLIC_0929_0234_500cf429.zip",
+   "change": "R8 + pub_knob cap queue <= 327 (saturated plateau; 334.8 was the noisy local max) (exp +0.001)"
   },
   "market": {
    "score": 0.7093,
@@ -38,13 +38,13 @@
    "change": "R7 + market_price_lead_r8: price q = p + 0.15(p - EMA150(p)) for t>100 (exp +0.0005)"
   },
   "power_grid": {
-   "score": 0.7705,
-   "version": "top5-R7",
-   "folder_sha": "6b3f5de7e3fa4a2b8a9abf1a7788ccb8532f21319d0c9739c0ce1146f9545ade",
-   "source": "models/release/top5/R7/power_grid",
-   "receipt": "3627",
-   "zip": "PUBLIC_0929_0201_5c102f32.zip",
-   "change": "r7_d0a14_cap08: JSON-only edit; predict.py is a byte copy of R6. structure[1] pub_knob cap_linear a 0.12->0.14 binds only on dispatch<0.5 rows (dispatch-0 renewable line 0.14+0.36*ic). structure[2] gated (dispatch>=0.5) cap a 0.10->0.08 (exp +0.0009 [-0.0008,+0.0028])"
+   "score": 0.7712,
+   "version": "top5-R9",
+   "folder_sha": "39393054bd7df07b26d196a6854bed0d786b1158848a31413b31758af1ebc75e",
+   "source": "models/release/top5/R9/power_grid",
+   "receipt": "3771",
+   "zip": "PUBLIC_0929_0234_500cf429.zip",
+   "change": "R7 + pub_knob floor load >= 63 (physical minimum load) (exp +0.0005)"
   },
   "reservoir": {
    "score": 0.8827,
@@ -56,13 +56,13 @@
    "change": "R7 + res_bankret: inflow bank return during drawdown (exp +0.0001)"
   },
   "social_contagion": {
-   "score": 0.6874,
-   "version": "top5-R8",
-   "folder_sha": "63f536836e869be84316e36889fc8685472f84834fc425d3bf75e4fe838ed97f",
-   "source": "models/release/top5/R8/social_contagion",
-   "receipt": "3638",
-   "zip": "PUBLIC_0929_0210_05852a5d.zip",
-   "change": "R5 + soc_r8_srcconv: campaign recruits convert with k1c 0.338 (source split) (exp +0.002)"
+   "score": 0.6917,
+   "version": "top5-R9b",
+   "folder_sha": "a506b724e0220b1b1e67b4124e9538ee1dc1694def8290dc81d0b72765117cb6",
+   "source": "models/release/top5/R9b/social_contagion",
+   "receipt": "3776",
+   "zip": "PUBLIC_0929_0250_962f8df9.zip",
+   "change": "R8 + k1c 0.338 -> 0.30 (campaign-recruit incentive conversion; second point on the axis) (exp +0.0025 [-0.002,+0.0065])"
   },
   "supply_chain": {
    "score": 0.7767,
@@ -74,25 +74,25 @@
    "change": "R7 + sc_ship_burst: post low-receiving-pulse shipment burst (exp +0.0012)"
   },
   "traffic": {
-   "score": 0.8055,
-   "version": "top5-R7",
-   "folder_sha": "278492861ef90ca1912213e8f1c9230be1816c79e239204fb24ea20f87989966",
-   "source": "models/release/top5/R7/traffic",
-   "receipt": "3631",
-   "zip": "PUBLIC_0929_0201_5c102f32.zip",
-   "change": "r6_relax_sfd: Adds the 'drain' part of traffic_hold_relax. A ramp == 0 run that starts right after a TR-S1-qualifying step relaxes both speeds to v_empty (48.895 / 48.891) with lag 12 and tau 3, and flows to 0 with lag 11 and tau 2, f (exp +0.0060 [-0.0030,+0.0180])"
+   "score": 0.8079,
+   "version": "top5-R9",
+   "folder_sha": "4e051443d9183df539a6e0b61ec1132deef076ed2737617091548ab183f6778e",
+   "source": "models/release/top5/R9/traffic",
+   "receipt": "3772",
+   "zip": "PUBLIC_0929_0234_500cf429.zip",
+   "change": "R7 + traffic_over_drain (fast route): after overloaded loads the under-capacity route relaxes to v_empty from drain clock 24, flow 0 from 23 (exp +0.015 [-0.004,+0.045])"
   },
   "wildlife": {
-   "score": 0.7516,
-   "version": "top5-R7",
-   "folder_sha": "205be7eb1524a8d22a662589009e4c9c43d83e828be1e98c9a881b1b6cba0c49",
-   "source": "models/release/top5/R7/wildlife",
-   "receipt": "3632",
-   "zip": "PUBLIC_0929_0201_5c102f32.zip",
-   "change": "r7_noknife_early_onA: R6 plus two changes. (1) Knife band removed from wildlife_gated_qh (gmax -> -1000, same as the pre-built cand6 r7_noknife_onA). (2) New layer wl_gqh_early_r7, inserted right after wildlife_gated_qh so the predator laws s (exp +0.0035 [-0.0040,+0.0120])"
+   "score": 0.7563,
+   "version": "top5-R9",
+   "folder_sha": "7ad6807bae5a1c9e6eb66a677864ca1ac1458c69fbfdf1d9874d2b8fa93dff4e",
+   "source": "models/release/top5/R9/wildlife",
+   "receipt": "3773",
+   "zip": "PUBLIC_0929_0234_500cf429.zip",
+   "change": "R7 + second wildlife_rtail after the l1v0 blend: reference-hold prey tails return to fitted plateau 121.16/96.80 (was pinned 122.55/98.31) (exp +0.003)"
   }
  },
- "mean": 0.76986,
+ "mean": 0.77147,
  "latest": {
   "ad_auction": {
    "folder_sha": "d6e8a1c8dd3cfdbbc58a9caa4b5037ade831f56277636cb75167818bf2afa583",
@@ -105,19 +105,19 @@
    "zip": "PUBLIC_0928_1232_36380ef5.zip"
   },
   "hospital_queue": {
-   "folder_sha": "fe116fddc2f32375e5d2de9f3fe3cec797fc87594e2898f3845e641f644002c8",
-   "score": 0.6899,
-   "zip": "PUBLIC_0929_0210_05852a5d.zip"
+   "folder_sha": "523444ebdfc8c0aee37eac7b4c4ed5c7a3b491f43f18735a9d26cc15d222a348",
+   "score": 0.6939,
+   "zip": "PUBLIC_0929_0234_500cf429.zip"
   },
   "market": {
-   "folder_sha": "127c6043969cb02a91659778f172fe133103c3c4f725d03e33f8d77acd3a9b91",
-   "score": 0.7093,
-   "zip": "PUBLIC_0929_0210_05852a5d.zip"
+   "folder_sha": "be105fc57ea4dfd5489ff7486ac74083e72cfd5c66f30c9188283f14bf6034c0",
+   "score": 0.7082,
+   "zip": "PUBLIC_0929_0250_962f8df9.zip"
   },
   "power_grid": {
-   "folder_sha": "4dd1fe81a568139fcb08d96ba398274adf6e7500b1f0b1c225cd8eed1cf010f0",
-   "score": 0.7687,
-   "zip": "PUBLIC_0929_0210_05852a5d.zip"
+   "folder_sha": "39393054bd7df07b26d196a6854bed0d786b1158848a31413b31758af1ebc75e",
+   "score": 0.7712,
+   "zip": "PUBLIC_0929_0234_500cf429.zip"
   },
   "reservoir": {
    "folder_sha": "246f85506e2d6e85e25dceb247648b0b9526d4b07cd9bd77e825dfc8dd538346",
@@ -125,9 +125,9 @@
    "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "social_contagion": {
-   "folder_sha": "63f536836e869be84316e36889fc8685472f84834fc425d3bf75e4fe838ed97f",
-   "score": 0.6874,
-   "zip": "PUBLIC_0929_0210_05852a5d.zip"
+   "folder_sha": "a506b724e0220b1b1e67b4124e9538ee1dc1694def8290dc81d0b72765117cb6",
+   "score": 0.6917,
+   "zip": "PUBLIC_0929_0250_962f8df9.zip"
   },
   "supply_chain": {
    "folder_sha": "84af1984edb31d870ce1a9646fff06264cb7c5fbb8ce36347f4dd74b0eac3ee7",
@@ -135,15 +135,15 @@
    "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "traffic": {
-   "folder_sha": "278492861ef90ca1912213e8f1c9230be1816c79e239204fb24ea20f87989966",
-   "score": 0.8055,
-   "zip": "PUBLIC_0929_0201_5c102f32.zip"
+   "folder_sha": "4e051443d9183df539a6e0b61ec1132deef076ed2737617091548ab183f6778e",
+   "score": 0.8079,
+   "zip": "PUBLIC_0929_0234_500cf429.zip"
   },
   "wildlife": {
-   "folder_sha": "95abe5c1a19d257a311663037da6e4bc6cbc06f72f512aa634c883915056c1b3",
-   "score": 0.7495,
-   "zip": "PUBLIC_0929_0210_05852a5d.zip"
+   "folder_sha": "7ad6807bae5a1c9e6eb66a677864ca1ac1458c69fbfdf1d9874d2b8fa93dff4e",
+   "score": 0.7563,
+   "zip": "PUBLIC_0929_0234_500cf429.zip"
   }
  },
- "latest_mean": 0.76947
+ "latest_mean": 0.77136
 }
