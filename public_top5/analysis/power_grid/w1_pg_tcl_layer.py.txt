@@ -1,0 +1,85 @@
+
+
+# ------------------------------------------------------------------ W1 PUBLIC_TOP5 power_grid layer (pg_tcl_load)
+# Thermostatic cooling-load population law for load (kit brief: price shifts thermostat bands; each load warms while
+# off, cools while on and switches at separate upper and lower limits; a price pulse synchronises loads and causes a
+# later rebound; every reset starts from the asynchronous population at reference price 0.8). A deterministic
+# heterogeneous population (nt time constants x np phases, lognormal tau) runs on the price path only: temperature
+# th += ((1 - m) - th) * (1 - exp(-1/tau)); band centre s0 + k * price, half width h; on -> off at th <= lower limit,
+# off -> on at th >= upper limit. load_tcl = lag_beta(base - e * price + P * fraction_on). This reproduces the
+# post-pulse floor (all loads off), the delayed synchronised rebound and the ~47-step damped oscillation that the linear
+# demand law smooths out. Output: load = (1 - w g) * load_in + w g * load_tcl, g = 1 on the H steps after a price rise
+# of >= dp to >= p_gate (while price stays >= p_gate; H = 0 means everywhere). Fit: public_top5/analysis/power_grid/
+# w1_tcl_fit.py (validated leave-E103L-out). Frequency / renewable_share are unchanged by this layer.
+def _pg_tcl_erfinv(x):
+    a = 0.147
+    ln = np.log(1.0 - x * x)
+    t1 = 2.0 / (math.pi * a) + ln / 2.0
+    return np.sign(x) * np.sqrt(np.sqrt(t1 * t1 - ln / a) - t1)
+
+
+def _pg_tcl_load(st, actions, initial, out):
+    n = len(actions)
+    if n == 0 or "load" not in out:
+        return out
+    ref = float(st.get("p_ref", 1.5))
+    pr = np.empty(n, dtype=float)
+    for i, a in enumerate(actions):
+        x = a.get("price_signal") if isinstance(a, dict) else None
+        try:
+            x = ref if x is None else float(x)
+        except (TypeError, ValueError):
+            x = ref
+        pr[i] = min(max(x if math.isfinite(x) else ref, float(st.get("p_lo", 0.0))), float(st.get("p_hi", 2.0)))
+    s0, k, h = float(st["s0"]), float(st["k"]), float(st["h"])
+    nt, nph = int(st.get("nt", 16)), int(st.get("np", 24))
+    z = (np.arange(nt) + 0.5) / nt
+    tau = np.repeat(math.exp(float(st["lt0"])) * np.exp(float(st["sg"]) * math.sqrt(2.0) * _pg_tcl_erfinv(2.0 * z - 1.0)), nph)
+    al = 1.0 - np.exp(-1.0 / tau)
+    ph = np.tile((np.arange(nph) + 0.5) / nph, nt)
+    c = s0 + k * float(st.get("p_init", 0.8))
+    lo_, hi_ = min(max(c - h, 1e-3), 0.999), min(max(c + h, 2e-3), 0.9995)
+    toff = tau * np.log((1.0 - lo_) / (1.0 - hi_))
+    ton = tau * np.log(hi_ / lo_)
+    tp = ph * (toff + ton)
+    off = tp < toff
+    th = np.where(off, 1.0 - (1.0 - lo_) * np.exp(-tp / tau), hi_ * np.exp(-(tp - toff) / tau))
+    m = (~off).astype(float)
+    frac = np.empty(n, dtype=float)
+    for t in range(n):
+        c = s0 + k * pr[t]
+        th = th + ((1.0 - m) - th) * al
+        m = np.where((m > 0.5) & (th <= c - h), 0.0, np.where((m < 0.5) & (th >= c + h), 1.0, m))
+        frac[t] = m.mean()
+    tgt = float(st["base"]) - float(st["e"]) * pr + float(st["P"]) * frac
+    beta = 1.0 / (1.0 + math.exp(-float(st["lb"])))
+    y = np.empty(n, dtype=float)
+    v = tgt[0]
+    for t in range(n):
+        v = tgt[t] if t == 0 else v + (tgt[t] - v) * beta
+        y[t] = v
+    w = float(st.get("w", 1.0))
+    x0 = np.asarray(out["load"], dtype=float)
+    if len(x0) != n:
+        return out
+    H, pg, dp = int(st.get("H", 0)), float(st.get("p_gate", 1.2)), float(st.get("dp", 0.5))
+    if H > 0:
+        g = np.zeros(n, dtype=float)
+        last = -10 ** 9
+        for t in range(1, n):
+            if pr[t] - pr[t - 1] >= dp and pr[t] >= pg:
+                last = t
+            if pr[t] < pg:
+                last = -10 ** 9
+            if t - last < H:
+                g[t] = 1.0
+        w = w * g
+    y = np.clip((1.0 - w) * x0 + w * y, float(st.get("lo", 0.0)), float(st.get("hi", 1e9)))
+    if not np.all(np.isfinite(y)):
+        return out
+    new = dict(out)
+    new["load"] = y
+    return new
+
+
+_LAYERS["pg_tcl_load"] = _pg_tcl_load

@@ -1,0 +1,28 @@
+{
+ "base": "models/release/top5/R8/market",
+ "base_sha": "127c6043969cb02a91659778f172fe133103c3c4f725d03e33f8d77acd3a9b91",
+ "built": [
+  {
+   "out": "models/release/top5/candW/market/w1_lead_k30",
+   "sha": "5022c5e4a9f7864ad47f677d49bd49d75e87683342e429df04da410349c2ab48",
+   "set": {
+    "structure.8.k": [
+     0.15,
+     0.3
+    ]
+   }
+  },
+  {
+   "out": "models/release/top5/candW/market/w2_leadtilt_onA",
+   "sha": "ac1e1a26fc4025cf117229ce6cacc0803ea6d5558355ecd2fd294d40e4adc567",
+   "k_up": 0.4,
+   "k_dn": 0.2
+  },
+  {
+   "out": "models/release/top5/candW/market/w2_leadtilt_alone",
+   "sha": "d7587b9f0a596add152a7e07f6b0e0ce87b57afd7658de2e4c224cab0aa10248",
+   "k_up": 0.3,
+   "k_dn": 0.15
+  }
+ ]
+}

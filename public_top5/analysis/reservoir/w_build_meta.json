@@ -1,0 +1,23 @@
+[
+ {
+  "out": "models/release/top5/candW/reservoir/w1_capaer040",
+  "base": "models/release/top5/R8/reservoir",
+  "base_sha": "246f85506e2d6e85e25dceb247648b0b9526d4b07cd9bd77e825dfc8dd538346",
+  "out_sha": "9000fd5cea05ca8b6a37c3ef32dfe308fc7e2cc786e21170321a578f7c693969",
+  "sha_algo": "mkvariant.folder_sha (ledger)"
+ },
+ {
+  "out": "models/release/top5/candW/reservoir/w2_inlow_onA",
+  "base": "models/release/top5/candW/reservoir/w1_capaer040",
+  "base_sha": "9000fd5cea05ca8b6a37c3ef32dfe308fc7e2cc786e21170321a578f7c693969",
+  "out_sha": "de6aa0090368e0945583458ded26c7fccf98df29ff47f6a19743b12116c93adb",
+  "sha_algo": "mkvariant.folder_sha (ledger)"
+ },
+ {
+  "out": "models/release/top5/candW/reservoir/w2_inlow_alone",
+  "base": "models/release/top5/R8/reservoir",
+  "base_sha": "246f85506e2d6e85e25dceb247648b0b9526d4b07cd9bd77e825dfc8dd538346",
+  "out_sha": "a8aa8eb3b53a5d1b0678fd211dfa33b8d0affdbac518e1970b99c050bc3b4ccc",
+  "sha_algo": "mkvariant.folder_sha (ledger)"
+ }
+]

@@ -1,0 +1,49 @@
+
+
+# ------------------------------------------------------------------ PUBLIC_TOP5 hq_dident_w1 (candidate-local layer)
+# hospital_queue throughput identity at the queue floor.  Conservation Q(t) = Q(t-1) + A(u) - D(t) means that while the
+# queue sits at its floor (chain queue <= FL + eps at t and t-1) discharges equal the arrival rate.  With no electives
+# (elective_scheduling at r = 0) and full follow-up capacity (followup_capacity at r = 1) the arrival rate is the
+# reference rate, whatever staffing / diagnostics / urgent priority / overtime are:  local truth at the floor under r
+# 11.53 (210 rows, E103L + P1), under urgent_priority 1 11.46 (15 rows).  Rows: discharges = dref.  Queue and wait
+# untouched.  Gate staffing >= smin (full staffing keeps service capacity above the arrival rate).
+def _hq_di_ctrl(actions, name, ref):
+    out = np.empty(len(actions), dtype=float)
+    for i, a in enumerate(actions):
+        try:
+            v = float(a.get(name, ref))
+        except (TypeError, ValueError, AttributeError):
+            v = float(ref)
+        out[i] = v if math.isfinite(v) else float(ref)
+    return out
+
+
+def _hq_dident_w1(st, actions, initial, out):
+    res = dict(out)
+    try:
+        n = len(actions)
+        q = np.asarray(out["queue"], dtype=float)
+        d = np.asarray(out["discharges"], dtype=float)
+        if len(q) != n or len(d) != n or n < 2:
+            return res
+        el = _hq_di_ctrl(actions, "elective_scheduling", 0.0)
+        fu = _hq_di_ctrl(actions, "followup_capacity", 1.0)
+        sf = _hq_di_ctrl(actions, "staffing", 20.0)
+        at = q <= float(st["FL"]) + float(st["eps"])
+        k = max(int(st.get("k", 2)), 1)
+        m = at.copy()
+        for j in range(1, k):
+            m[j:] &= at[:-j]
+            m[:j] = False
+        m &= (np.abs(el - float(st.get("el_ref", 0.0))) <= float(st.get("el_tol", 1e-9)))
+        m &= (np.abs(fu - float(st.get("fu_ref", 1.0))) <= float(st.get("fu_tol", 1e-9)))
+        m &= sf >= float(st.get("smin", 0.0))
+        nd = np.where(m, float(st["dref"]), d)
+        if np.all(np.isfinite(nd)):
+            res["discharges"] = nd
+    except Exception:
+        return dict(out)
+    return res
+
+
+_LAYERS["hq_dident_w1"] = _hq_dident_w1
