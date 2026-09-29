@@ -1,0 +1,18 @@
+{
+ "out": "models/release/top5/cand9/hospital_queue/r9_qsatcap_onR8",
+ "base": "models/release/top5/R8/hospital_queue",
+ "base_sha": "fe116fddc2f32375e5d2de9f3fe3cec797fc87594e2898f3845e641f644002c8",
+ "out_sha": "523444ebdfc8c0aee37eac7b4c4ed5c7a3b491f43f18735a9d26cc15d222a348",
+ "set": [],
+ "knob": {
+  "ops": [
+   {
+    "obs": "queue",
+    "type": "cap",
+    "v": 327.0
+   }
+  ]
+ },
+ "alt": [],
+ "note": "R8 hq (wait floor) + queue cap 327 (audit: 334.8 pin is the single noisy max of local truth; truth median 327.2 where R7>=332)"
+}
