@@ -2,13 +2,13 @@
  "policy": "public-max, no margin (PUBLIC_TOP5_PUSH); best_known.json/best_known.py untouched as the historical registry",
  "systems": {
   "ad_auction": {
-   "score": 0.8947,
-   "version": "top5-R8",
-   "folder_sha": "d6e8a1c8dd3cfdbbc58a9caa4b5037ade831f56277636cb75167818bf2afa583",
-   "source": "models/release/top5/R8/ad_auction",
-   "receipt": "3633",
-   "zip": "PUBLIC_0929_0210_05852a5d.zip",
-   "change": "R6 + ad_win_r8_return: win return after non-reference holds (restores R6 funnel) (exp +0.0003 vs best)"
+   "score": 0.899,
+   "version": "top5-T3",
+   "folder_sha": "ace96f09508ca5da2b9ca4d7a9f32769f256b7957a4fa55dc6abc7a8d4bcf9f4",
+   "source": "models/release/top5/T3/ad_auction",
+   "receipt": "3941",
+   "zip": "PUBLIC_0929_1343_3ce9a373.zip",
+   "change": "w1_ad_refgate_plat: Two spend-only changes; win_rate and conversions are bit-identical to R8.\n(a) ad_spend_r6_swap 'ref' rule gate budget_cap widened from [20,20] to [0,100] (JSON only). Rows with bid 1.5 and breadth 0.5 (exp +0.0030 [-0.0005,+0.0080])"
   },
   "epidemic": {
    "score": 0.7303,
@@ -47,13 +47,13 @@
    "change": "R7 + pub_knob floor load >= 63 (physical minimum load) (exp +0.0005)"
   },
   "reservoir": {
-   "score": 0.8827,
-   "version": "top5-R8",
-   "folder_sha": "246f85506e2d6e85e25dceb247648b0b9526d4b07cd9bd77e825dfc8dd538346",
-   "source": "models/release/top5/R8/reservoir",
-   "receipt": "3637",
-   "zip": "PUBLIC_0929_0210_05852a5d.zip",
-   "change": "R7 + res_bankret: inflow bank return during drawdown (exp +0.0001)"
+   "score": 0.8831,
+   "version": "top5-T3",
+   "folder_sha": "9000fd5cea05ca8b6a37c3ef32dfe308fc7e2cc786e21170321a578f7c693969",
+   "source": "models/release/top5/T3/reservoir",
+   "receipt": "3943",
+   "zip": "PUBLIC_0929_1343_3ce9a373.zip",
+   "change": "w1_capaer040: R8 with structure[0] reservoir_sf replaced by res_sf_capaer, the R6 layer code copied verbatim, with every fitted parameter unchanged and the R6 knobs scaled to s=0.40: a0 0.35->0.14, g_a 1.2->0.48, t (exp +0.0025 [-0.0015,+0.0056])"
   },
   "social_contagion": {
    "score": 0.6917,
@@ -65,13 +65,13 @@
    "change": "R8 + k1c 0.338 -> 0.30 (campaign-recruit incentive conversion; second point on the axis) (exp +0.0025 [-0.002,+0.0065])"
   },
   "supply_chain": {
-   "score": 0.7767,
-   "version": "top5-R8",
-   "folder_sha": "84af1984edb31d870ce1a9646fff06264cb7c5fbb8ce36347f4dd74b0eac3ee7",
-   "source": "models/release/top5/R8/supply_chain",
-   "receipt": "3639",
-   "zip": "PUBLIC_0929_0210_05852a5d.zip",
-   "change": "R7 + sc_ship_burst: post low-receiving-pulse shipment burst (exp +0.0012)"
+   "score": 0.7782,
+   "version": "top5-T3",
+   "folder_sha": "8f9d1226d6de9832a7106eb0f9fddb603c44ff16a75794cc677b0599d720f3f0",
+   "source": "models/release/top5/T3/supply_chain",
+   "receipt": "3944",
+   "zip": "PUBLIC_0929_1343_3ce9a373.zip",
+   "change": "w1_retload_j60: R8 + new layer sc_ret_load appended after the pub_knob, so it works in truth units. The original predict.py is kept byte-identical as a prefix, with the layer source appended. Only inventory_retail ch (exp +0.0030 [-0.0040,+0.0120])"
   },
   "traffic": {
    "score": 0.8079,
@@ -92,17 +92,17 @@
    "change": "R7 + second wildlife_rtail after the l1v0 blend: reference-hold prey tails return to fitted plateau 121.16/96.80 (was pinned 122.55/98.31) (exp +0.003)"
   }
  },
- "mean": 0.77147,
+ "mean": 0.77209,
  "latest": {
   "ad_auction": {
-   "folder_sha": "d6e8a1c8dd3cfdbbc58a9caa4b5037ade831f56277636cb75167818bf2afa583",
-   "score": 0.8947,
-   "zip": "PUBLIC_0929_0210_05852a5d.zip"
+   "folder_sha": "ace96f09508ca5da2b9ca4d7a9f32769f256b7957a4fa55dc6abc7a8d4bcf9f4",
+   "score": 0.899,
+   "zip": "PUBLIC_0929_1343_3ce9a373.zip"
   },
   "epidemic": {
-   "folder_sha": "6a3e47f64a59ba5e7ec6bfe00c1a9a4e3656dee6bf91f59c5c3f29088482806f",
-   "score": 0.7262,
-   "zip": "PUBLIC_0929_0948_2281bfa9.zip"
+   "folder_sha": "d4b4eaa65fdfab8fa2e0a5a8429602d18a5926d36681a2d0e32810c9a05b57e6",
+   "score": 0.7298,
+   "zip": "PUBLIC_0929_1343_3ce9a373.zip"
   },
   "hospital_queue": {
    "folder_sha": "523444ebdfc8c0aee37eac7b4c4ed5c7a3b491f43f18735a9d26cc15d222a348",
@@ -120,9 +120,9 @@
    "zip": "PUBLIC_0929_0234_500cf429.zip"
   },
   "reservoir": {
-   "folder_sha": "246f85506e2d6e85e25dceb247648b0b9526d4b07cd9bd77e825dfc8dd538346",
-   "score": 0.8827,
-   "zip": "PUBLIC_0929_0210_05852a5d.zip"
+   "folder_sha": "9000fd5cea05ca8b6a37c3ef32dfe308fc7e2cc786e21170321a578f7c693969",
+   "score": 0.8831,
+   "zip": "PUBLIC_0929_1343_3ce9a373.zip"
   },
   "social_contagion": {
    "folder_sha": "a506b724e0220b1b1e67b4124e9538ee1dc1694def8290dc81d0b72765117cb6",
@@ -130,9 +130,9 @@
    "zip": "PUBLIC_0929_0250_962f8df9.zip"
   },
   "supply_chain": {
-   "folder_sha": "84af1984edb31d870ce1a9646fff06264cb7c5fbb8ce36347f4dd74b0eac3ee7",
-   "score": 0.7767,
-   "zip": "PUBLIC_0929_0210_05852a5d.zip"
+   "folder_sha": "8f9d1226d6de9832a7106eb0f9fddb603c44ff16a75794cc677b0599d720f3f0",
+   "score": 0.7782,
+   "zip": "PUBLIC_0929_1343_3ce9a373.zip"
   },
   "traffic": {
    "folder_sha": "6a80800a049a93813e754495ac89a52b3ec749f595fefeee4a74e42c9c95ccb0",
@@ -145,5 +145,5 @@
    "zip": "PUBLIC_0929_0234_500cf429.zip"
   }
  },
- "latest_mean": 0.77095
+ "latest_mean": 0.77193
 }
