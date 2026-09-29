@@ -110,5 +110,9 @@ Base = public-max per system at upload time (public_top5/state.json; no margin).
 | W1 | power_grid | w1_tcl_load: R9 plus a new pg_tcl_load layer, appended last, so only load changes. predict.py is R9 plus the appended layer code; the source is public_top5/analysis/power_grid/w1_pg_tcl_layer.py.txt. Parameters co (exp +0.0030 [-0.0010,+0.0080]) | 0.7712 | pending |  |  |  |  |  |
 | W1 | social_contagion | w1_k1c025: JSON-only change. In the last structure entry (soc_r8_srcconv), campaign-source incentive sensitivity k1c goes from 0.30 to 0.25. Campaign recruits (sa*L, sb*L, tb*T) convert at k0 + 0.25*inc - kE*E.  (exp +0.0022 [-0.0010,+0.0042]) | 0.6917 | pending |  |  |  |  |  |
 | W1 | wildlife | w1_refuge_pinC: R9 + wl_refuge_w1 appended last (after wl_food_r7). On north prey rows pinned on the gated-law floor 8.771 with q>=5, output follows the refuge-harvest law from the last unpinned value: z += z(r0 - dh (exp +0.0020 [-0.0020,+0.0060]) | 0.7563 | pending |  |  |  |  |  |
+| RESTORE | epidemic | restore R6 byte-identical (0.7303) | 0.7303 | 0.7303 | +0.0000 | +0.00% | RESTORED R6 0.7303 (byte-identical; deterministic) | 3945 |  |
+| W2e | ad_auction | w2_ad_ageblend_onA: T3 + spend age-blend on interior mid-breadth holds (exp +0.001) | 0.8990 | pending |  |  |  |  |  |
+| W2e | reservoir | w2_inlow_onA: T3 + low-level inflow excess +0.08 below level 600-700 (exp +0.0005) | 0.8831 | pending |  |  |  |  |  |
+| W2e | supply_chain | w2_retloadJ_onA: T3 with retail load-stock horizon J 60 -> 120 (exp +0.001) | 0.7782 | pending |  |  |  |  |  |
 
-Public-max mean: **0.77209**. Mean of latest uploads (what the leaderboard shows): **0.77193**.
+Public-max mean: **0.77209**. Mean of latest uploads (what the leaderboard shows): **0.77198**.
