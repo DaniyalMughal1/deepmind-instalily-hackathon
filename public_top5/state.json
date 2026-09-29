@@ -100,9 +100,9 @@
    "zip": "PUBLIC_0929_0210_05852a5d.zip"
   },
   "epidemic": {
-   "folder_sha": "b5209269a711c08d47d924db83e73126f16b54e1b39cb1613cdce98f5c6c013c",
-   "score": 0.7303,
-   "zip": "PUBLIC_0928_1232_36380ef5.zip"
+   "folder_sha": "6a3e47f64a59ba5e7ec6bfe00c1a9a4e3656dee6bf91f59c5c3f29088482806f",
+   "score": 0.7262,
+   "zip": "PUBLIC_0929_0948_2281bfa9.zip"
   },
   "hospital_queue": {
    "folder_sha": "523444ebdfc8c0aee37eac7b4c4ed5c7a3b491f43f18735a9d26cc15d222a348",
@@ -145,5 +145,5 @@
    "zip": "PUBLIC_0929_0234_500cf429.zip"
   }
  },
- "latest_mean": 0.77136
+ "latest_mean": 0.77095
 }

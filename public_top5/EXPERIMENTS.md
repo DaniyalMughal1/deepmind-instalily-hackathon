@@ -89,7 +89,7 @@ Base = public-max per system at upload time (public_top5/state.json; no margin).
 | R10t | traffic | R9 + traffic_drain_free: v_empty drain law on drains after non-qualifying non-overloaded loads (exp +0.004 [-0.003,+0.015]) | 0.8079 | 0.8079 | +0.0000 | +0.00% | TIE drain_free 0.0000 exactly: regime absent publicly | 3778 |  |
 | E1 | epidemic | e1_endblend: R6 predict.py plus a new epidemic_endblend layer appended. structure[0] becomes kind epidemic_endblend with base_kind epidemic_seirs_hv2s0, so the incumbent layer is called unchanged.
 - Pass 1 is R6.
- (exp +0.0015 [-0.0020,+0.0060]) | 0.7303 | pending |  |  |  |  |  |
+ (exp +0.0015 [-0.0020,+0.0060]) | 0.7303 | 0.7262 | -0.0041 | -0.56% | LOSS endemic re-parameterisation -0.0041 (exp +0.0015): public endemic dynamics closer to R6 | 3939 |  |
 | W1 | ad_auction | w1_ad_refgate_plat: Two spend-only changes; win_rate and conversions are bit-identical to R8.
 (a) ad_spend_r6_swap 'ref' rule gate budget_cap widened from [20,20] to [0,100] (JSON only). Rows with bid 1.5 and breadth 0.5 (exp +0.0030 [-0.0005,+0.0080]) | 0.8947 | pending |  |  |  |  |  |
 | W1 | hospital_queue | w1_dident: R9 plus a new layer, hq_dident_w1, inserted just before the final pub_knob. predict.py is R9 byte-for-byte plus the appended layer (source in public_top5/analysis/hospital_queue/dident_layer.py.txt).  (exp +0.0040 [-0.0010,+0.0110]) | 0.6939 | pending |  |  |  |  |  |
@@ -99,5 +99,6 @@ Base = public-max per system at upload time (public_top5/state.json; no margin).
 | W1 | social_contagion | w1_k1c025: JSON-only change. In the last structure entry (soc_r8_srcconv), campaign-source incentive sensitivity k1c goes from 0.30 to 0.25. Campaign recruits (sa*L, sb*L, tb*T) convert at k0 + 0.25*inc - kE*E.  (exp +0.0022 [-0.0010,+0.0042]) | 0.6917 | pending |  |  |  |  |  |
 | W1 | supply_chain | w1_retload_j60: R8 + new layer sc_ret_load appended after the pub_knob, so it works in truth units. The original predict.py is kept byte-identical as a prefix, with the layer source appended. Only inventory_retail ch (exp +0.0030 [-0.0040,+0.0120]) | 0.7767 | pending |  |  |  |  |  |
 | W1 | wildlife | w1_refuge_pinC: R9 + wl_refuge_w1 appended last (after wl_food_r7). On north prey rows pinned on the gated-law floor 8.771 with q>=5, output follows the refuge-harvest law from the last unpinned value: z += z(r0 - dh (exp +0.0020 [-0.0020,+0.0060]) | 0.7563 | pending |  |  |  |  |  |
+| W1 | traffic | w1_slowplat: R9 + traffic_over_drain slow part (slow-route plateau 46.3 from drain clock 33, flow 0 from 34) (exp +0.005 [-0.015,+0.03]) | 0.8079 | pending |  |  |  |  |  |
 
-Public-max mean: **0.77147**. Mean of latest uploads (what the leaderboard shows): **0.77136**.
+Public-max mean: **0.77147**. Mean of latest uploads (what the leaderboard shows): **0.77095**.
