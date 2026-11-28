@@ -90,34 +90,21 @@ against the **noiseless** truth $`y^{\star}`$, with a fixed per-observable scale
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph EXP["1 · Experiments: 2,000 paid steps per system"]
-        direction TB
-        GW["Gateway client<br/>idempotent keys, write-ahead log,<br/>budget reconciliation"]
-        CEN["Census<br/>60 free resets per system"]
-        P1["Pilot<br/>rest → stress → rest"]
-        P2["Contrasts<br/>pre-registered A/B arms"]
-        P3["Long run<br/>1,150 steps, one reset"]
-        EXT["Extensions<br/>sealed forecasts first"]
-        GW --> CEN --> P1 --> P2 --> P3 --> EXT
+        direction LR
+        CEN["Census<br/>60 free resets"] --> P1["Pilot<br/>rest → stress → rest"] --> P2["Contrasts<br/>pre-registered A/B"] --> P3["Long run<br/>1,150 steps"] --> EXT["Extensions<br/>sealed forecasts"]
     end
     subgraph MOD["2 · Model ladder"]
-        direction TB
-        L0["Persistence<br/>floor"]
-        L2["Ridge filter bank<br/>L2"]
-        L1["Modal state-space<br/>L1"]
-        ST["Mechanistic layers<br/>SEIRS, stock-flow, queues"]
-        L0 --> L2 --> L1 --> ST
+        direction LR
+        L0["Persistence<br/>floor"] --> L2["Ridge<br/>filter bank"] --> L1["Modal<br/>state-space"] --> ST["Mechanistic layers<br/>SEIRS, stock-flow, queues"]
     end
     subgraph VAL["3 · Validation and release"]
-        direction TB
-        GATE["Local gate<br/>hold out the long run,<br/>forward-chaining folds"]
-        HAR["Offline harness<br/>pinned Python 3.12,<br/>59 cases per system"]
-        AB["Public A/B upload<br/>3 slots per system per day"]
-        GATE --> HAR --> AB
+        direction LR
+        GATE["Local gate<br/>held-out long run"] --> HAR["Offline harness<br/>pinned Python 3.12"] --> AB["Public A/B upload<br/>3 per system per day"]
     end
     EXP --> MOD --> VAL
-    AB -- "score → ledger" --> MOD
+    AB -. "score → ledger" .-> MOD
 ```
 
 **1. Talk to the simulators without wasting a credit.** [`src/gw.py`](src/gw.py) wraps the research API. Every step carries a deterministic idempotency key, so a retried request is never charged twice. Every request is written to a write-ahead log before it is sent. After each session the server's remaining budget must equal 2,000 minus the logged steps, or the client refuses to continue. A 2-credit API test confirmed the semantics before any real spending: replays are free, a conflicting payload gets HTTP 409, and an out-of-bounds action gets HTTP 422 and is not charged.
