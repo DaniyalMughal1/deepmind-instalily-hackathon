@@ -45,9 +45,9 @@ Each simulator is a hidden dynamical system: an epidemic, a market, a traffic ne
 
 This is **system identification**: learning a model of a dynamical system from input-output experiments. In general form,
 
-$$
+```math
 x_{t+1} = f(x_t, u_t), \qquad y_t = g(x_t) + \varepsilon_t ,
-$$
+```
 
 where $`u_t`$ are the control inputs (for example school closures or toll prices), $`x_t`$ is a hidden state of unknown size, and $`y_t`$ are noisy readings. The task is to learn enough of $`f`$ and $`g`$ to simulate the system forward.
 
@@ -79,9 +79,9 @@ where $`u_t`$ are the control inputs (for example school closures or toll prices
 
 **Scoring.** For every observable and tick, the leaderboard awards
 
-$$
+```math
 s = \frac{1}{1 + |\hat y - y^{\star}| / \sigma}
-$$
+```
 
 against the **noiseless** truth $`y^{\star}`$, with a fixed per-observable scale $`\sigma`$ that is not disclosed. Scores are averaged over ticks, observables and episodes. The overall score is the mean over all ten systems, and a missing system scores zero.
 
@@ -150,9 +150,9 @@ One model family could not cover all of these. The approach was a shared ladder 
 
 The first model treats each output as a linear readout of exponentially filtered inputs, so the response to a step change is a sum of exponentials with fixed time constants. In the pilot-only version (**L2 v0**, [`runtime/l2_predict.py`](runtime/l2_predict.py), [`src/l2.py`](src/l2.py)), the controls are first projected onto one "corridor" coordinate $`\lambda_t`$: the normalized distance between the rest action and the stress action. That coordinate is then filtered at six time scales:
 
-$$
+```math
 f^{(\tau)}_t = \tfrac{1}{\tau}\,\lambda_t + \left(1 - \tfrac{1}{\tau}\right) f^{(\tau)}_{t-1}, \qquad \tau \in \{1, 3, 10, 30, 100, 300\}.
-$$
+```
 
 The features are:
 
@@ -163,9 +163,12 @@ The features are:
 
 The readout is ridge regression on standardized features, with heavier penalties on the product terms:
 
-$$
-\hat y_t = \bar y + z_t^{\top}\beta, \qquad \beta = \arg\min_\beta \lVert y - \bar y - Z\beta \rVert^2 + \alpha\, \beta^{\top} \mathrm{diag}(\pi)\, \beta, \qquad \pi \in \{1, 4\}.
-$$
+```math
+\begin{aligned}
+\hat y_t &= \bar y + z_t^{\top}\beta \\
+\beta &= \arg\min_\beta\ \lVert y - \bar y - Z\beta \rVert^2 + \alpha\, \beta^{\top} \mathrm{diag}(\pi)\, \beta, \qquad \pi_j \in \{1, 4\}
+\end{aligned}
+```
 
 The penalty $`\alpha`$ and the variant are selected per observable by forward-chaining inside the pilot: fit on the first $`k`$ steps, forecast the rest open-loop, and score with the competition formula.
 
@@ -185,15 +188,13 @@ It is used only where it beat v0 on held-out folds by at least 0.01, with a boot
 
 L1 ([`src/l1.py`](src/l1.py), [`runtime/l1_predict.py`](runtime/l1_predict.py)) is a linear state-space model in diagonal (modal) form. It has three complex modes, driven by normalized controls $`\tilde u_t`$ and their squares:
 
-$$
-z_t = \Lambda z_{t-1} + (I - |\Lambda|)\,(B\phi_t + b), \qquad
-\hat y_t = \mathrm{Re}(C z_t) + D\phi_t + d, \qquad
-\phi_t = [\tilde u_t,\ \tilde u_t^{2}],
-$$
-
-$$
-\lambda_j = r_{\max}\, \sigma(\nu_j)\, e^{i\theta_j}, \qquad r_{\max} = 1 - 1/300 .
-$$
+```math
+\begin{aligned}
+z_t &= \Lambda z_{t-1} + (I - |\Lambda|)\,(B\phi_t + b), \qquad \phi_t = [\tilde u_t,\ \tilde u_t^{2}] \\
+\hat y_t &= \mathrm{Re}(C z_t) + D\phi_t + d \\
+\lambda_j &= r_{\max}\, \sigma(\nu_j)\, e^{i\theta_j}, \qquad r_{\max} = 1 - 1/300
+\end{aligned}
+```
 
 - **Stability for any schedule.** The parameterization keeps every eigenvalue inside the disk of radius $`1 - 1/300`$, so the longest time constant is 300 steps. Because the update is a convex-type combination, each mode stays bounded by $`\max(|z_0|, \sup_t |B\phi_t + b|)`$. No input schedule can make the rollout blow up, however long it is.
 - **Initial state.** The hidden state starts from the observed initial reading, $`z_0 = \bar x + K s_0`$, where $`s_0`$ is the standardized initial reading clipped to the range seen in training.
@@ -208,26 +209,28 @@ Once the long-run data showed *where* the general models failed, each failure wa
 
 **Epidemic: SEIRS with vaccination and a hospital-bed path** ([`src/layers/epidemic_seirs.py`](src/layers/epidemic_seirs.py)). This is a discrete-time compartment model with 11 parameters, fitted by multi-start bounded least squares in log space:
 
-$$
-\beta_t = \beta_0 (1 - k_m\,\text{mask}_t)(1 - k_c\,\text{closure}_t), \qquad
-\text{inf}_t = \min\{\beta_t S_t (I_t + \iota),\ S_t\}, \qquad
-\text{vac}_t = \min\{k_v v_t S_t,\ S_t - \text{inf}_t\}
-$$
-
-$$
+```math
 \begin{aligned}
-S_{t+1} &= S_t - \text{inf}_t - \text{vac}_t + \omega R_t, &
-E_{t+1} &= E_t + \text{inf}_t - \sigma E_t, \\
-I_{t+1} &= I_t + \sigma E_t - \gamma I_t, &
-R_{t+1} &= R_t + \gamma I_t - \omega R_t + V_t, \qquad V_{t+1} = \text{vac}_t,
+\beta_t &= \beta_0\,(1 - k_m\,\text{mask}_t)(1 - k_c\,\text{closure}_t) \\
+\text{inf}_t &= \min\{\beta_t S_t (I_t + \iota),\ S_t\} \\
+\text{vac}_t &= \min\{k_v v_t S_t,\ S_t - \text{inf}_t\}
 \end{aligned}
-$$
+```
+
+```math
+\begin{aligned}
+S_{t+1} &= S_t - \text{inf}_t - \text{vac}_t + \omega R_t \\
+E_{t+1} &= E_t + \text{inf}_t - \sigma E_t \\
+I_{t+1} &= I_t + \sigma E_t - \gamma I_t \\
+R_{t+1} &= R_t + \gamma I_t - \omega R_t + V_t, \qquad V_{t+1} = \text{vac}_t
+\end{aligned}
+```
 
 with daily cases $`= N\sigma E_t`$. The fitted model says masks cut transmission by about 37% and school closures by about 11%. Hospital beds follow a delayed, capacity-limited stock fed by past cases:
 
-$$
+```math
 H_t = \min\{(1 - 1/T) H_{t-1} + a\,C_{t-1-d} + W_{t-1},\ H_{\text{cap}}\}
-$$
+```
 
 Overflow above $`H_{\text{cap}}`$ waits in a queue $`W`$. The fractional admission lag ($`d = 8.25`$ steps) was set by public A/B.
 
