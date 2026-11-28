@@ -10,3 +10,12 @@ __MACOSX/
 # transient
 data/locks/
 build/_harness_tmp/
+.pytest_cache/
+# excluded from publication (see docs/DATA.md)
+data/
+kit/
+subs/zips/
+static/*/brief.json
+static/*/documents.json
+# local build outputs
+*.zip
