@@ -166,7 +166,7 @@ The readout is ridge regression on standardized features, with heavier penalties
 ```math
 \begin{aligned}
 \hat y_t &= \bar y + z_t^{\top}\beta \\
-\beta &= \arg\min_\beta\ \lVert y - \bar y - Z\beta \rVert^2 + \alpha\, \beta^{\top} \mathrm{diag}(\pi)\, \beta, \qquad \pi_j \in \{1, 4\}
+\beta &= \arg\min_\beta\ \| y - \bar y - Z\beta \|_2^2 + \alpha\, \beta^{\top} \mathrm{diag}(\pi)\, \beta, \qquad \pi_j \in \{1, 4\}
 \end{aligned}
 ```
 
