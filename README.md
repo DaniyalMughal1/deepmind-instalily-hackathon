@@ -104,7 +104,7 @@ flowchart TB
         GATE["Local gate<br/>held-out long run"] --> HAR["Offline harness<br/>pinned Python 3.12"] --> AB["Public A/B upload<br/>3 per system per day"]
     end
     EXP --> MOD --> VAL
-    AB -. "score → ledger" .-> MOD
+    VAL -. "public score → ledger → next candidate" .-> MOD
 ```
 
 **1. Talk to the simulators without wasting a credit.** [`src/gw.py`](src/gw.py) wraps the research API. Every step carries a deterministic idempotency key, so a retried request is never charged twice. Every request is written to a write-ahead log before it is sent. After each session the server's remaining budget must equal 2,000 minus the logged steps, or the client refuses to continue. A 2-credit API test confirmed the semantics before any real spending: replays are free, a conflicting payload gets HTTP 409, and an out-of-bounds action gets HTTP 422 and is not charged.
